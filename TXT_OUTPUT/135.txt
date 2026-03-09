@@ -1,0 +1,28 @@
+RESET      |RESET NO.4|          |          |          |          |
+CON        |+5V(PS-02)|          |          |          |          |
+screen     |44        |IN KEY    |          |          |OK        |
+screen     |82        |IN KEY    |          |          |OK        |
+CMD_3210381|          |          |          |          |          |
+CMD_3210382|          |          |          |          |          |
+CON        |A-J7/21(SR|          |          |          |          |
+CMD_3210383|          |          |          |          |          |
+CON        |A-J7/33(SR|          |          |          |          |
+CMD_3210384|          |          |          |          |          |
+CON        |A-J7/47(SR|          |          |          |          |
+CMD_3210385|          |          |          |          |          |
+CON_PS_HP  |24V       |V-4Hi/4Lo |V/GND     |4A        |          |
+CMD_3210386|          |          |          |          |          |
+CMD_3210387|          |          |          |          |          |
+run        |elomanak  |0         |0         |0         |          |
+CMD_3210388|          |          |          |          |          |
+CMD_3210389|          |          |          |          |          |
+screen     |49        |IN KEY    |          |          |OK        |
+DCON_PS_HP |          |          |          |          |          |
+RESET      |RESET NO.4|          |          |          |          |
+CMD_3210390|          |          |          |          |          |
+DISCON     |+5V(PS-02)|          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |B :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+CMD_3210391|          |          |          |          |          |
+dummy      |          |          |          |          |          |

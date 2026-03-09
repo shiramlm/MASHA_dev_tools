@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp files
+temp_*
+nul
+
+# PDFs (large manuals)
+*.pdf
+
+# OTM installation & binaries
+OTM/
+Orion/
+AUTOMATION_CLAUDE/
+
+# Keep DB template as example
+!Orion/OTM/
+!Orion/OTM/DB/
+!Orion/OTM/DB/Templates/
+!Orion/OTM/DB/Templates/TestsDefinitions.data
+
+# Driver binaries
+OTM_Drivers/
+DriverTest/
+
+# Legacy source data
+GPATS/
+RADA/
+masha tpg/
+
+# Build output
+MASHA_Wrapper/bin/
+MASHA_Wrapper/obj/
+
+# Visual Studio
+*.suo
+*.user
+*.vs/
+.vs/
+
+# Reports archive (keep main reports only)
+reports/archive/
+reports/__pycache__/
+
+# Misc
+*.png
+sequence_mapping.txt
+sequence_names_mapping.json
+compare_dbs.ps1
+deploy.bat
+MASHA.sln

@@ -1,0 +1,157 @@
+test       |23        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |I N P U T S|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |PORT 3A80 |          |          |          |          |
+CON        |A-J2/21(SR|          |          |          |          |
+CON        |A-J2/60(SR|          |          |          |          |
+CON        |A-J5/64(SR|          |          |          |          |
+remark     |----------------------|          |          |          |          |
+remark     |PORT 3A80 inputs|          |          |          |          |
+CON        |A-J2/55(SR|          |          |          |          |
+DISCON     |A-J5/52   |          |          |          |          |
+CON        |A-J5/24   |          |          |          |          |
+DISCON     |A-J5/12   |          |          |          |          |
+remark     |----------|          |          |          |          |
+CON        |A-J5/54(SR|          |          |          |          |
+CON        |A-J2/54(SR|          |          |          |          |
+DISCON     |A-J5/15   |          |          |          |          |
+remark     |----------|          |          |          |          |
+CON        |A-J2/59(SR|          |          |          |          |
+DISCON     |A-J2/51(SR|          |          |          |          |
+DISCON     |A-J4/04(SR|          |          |          |          |
+remark     |----------|          |          |          |          |
+set        |MASK      |$FFFF     |          |          |          |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D4     |$3A80     |MASK      |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00D4     |$3A80     |MASK      |MEASURED  |$F2AA     |
+remark     |Invert inputs|          |          |          |          |
+DISCON     |A-J2/55(SR|          |          |          |          |
+CON        |A-J5/52   |          |          |          |          |
+DISCON     |A-J5/24   |          |          |          |          |
+CON        |A-J5/12   |          |          |          |          |
+remark     |----------|          |          |          |          |
+DISCON     |A-J5/54(SR|          |          |          |          |
+DISCON     |A-J2/54(SR|          |          |          |          |
+CON        |A-J5/15   |          |          |          |          |
+remark     |----------|          |          |          |          |
+DISCON     |A-J2/59(SR|          |          |          |          |
+CON        |A-J2/51(SR|          |          |          |          |
+CON        |A-J4/04(SR|          |          |          |          |
+remark     |----------|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D4     |$3A80     |MASK      |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00D4     |$3A80     |MASK      |MEASURED  |$F975     |
+DISCON     |A-J2/21(SR|          |          |          |          |
+DISCON     |A-J2/60(SR|          |          |          |          |
+DISCON     |A-J5/64(SR|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D4     |$3A80     |MASK      |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00D4     |$3A80     |MASK      |MEASURED  |$FF7F     |
+remark     |******************************************************|          |          |          |          |
+remark     |PORT 3880 |          |          |          |          |
+remark     |PORT      |          |          |          |          |
+WR_DIGITAL |A-J2/18   |1         |1         |          |          |
+WR_DIGITAL |A-J5/63   |1         |0         |          |          |
+WR_DIGITAL |A-J5/76   |1         |1         |          |          |
+WR_DIGITAL |A-J2/36   |1         |1         |          |          |
+WR_DIGITAL |A-J2/20   |1         |0         |          |          |
+WR_DIGITAL |A-J2/49   |1         |0         |          |          |
+WR_DIGITAL |A-J2/13   |1         |1         |          |          |
+WR_DIGITAL |A-J2/34   |1         |0         |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+WR_DIGITAL |A-J1/52DIO|1         |1         |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+WR_DIGITAL |A-J2/23   |1         |0         |          |          |
+WR_DIGITAL |A-J2/16   |1         |1         |          |          |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D4     |$3880     |MASK      |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00D4     |$3880     |MASK      |MEASURED  |$ABDD     |
+remark     |Invert inputs|          |          |          |          |
+WR_DIGITAL |A-J2/18   |1         |0         |          |          |
+WR_DIGITAL |A-J5/63   |1         |1         |          |          |
+WR_DIGITAL |A-J5/76   |1         |0         |          |          |
+WR_DIGITAL |A-J2/36   |1         |0         |          |          |
+WR_DIGITAL |A-J2/20   |1         |1         |          |          |
+WR_DIGITAL |A-J2/49   |1         |1         |          |          |
+WR_DIGITAL |A-J2/13   |1         |0         |          |          |
+WR_DIGITAL |A-J2/34   |1         |1         |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+WR_DIGITAL |A-J1/52DIO|1         |0         |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+WR_DIGITAL |A-J2/23   |1         |1         |          |          |
+WR_DIGITAL |A-J2/16   |1         |0         |          |          |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D4     |$3880     |MASK      |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00D4     |$3880     |MASK      |MEASURED  |$57EA     |
+remark     |******************************************************|          |          |          |          |
+remark     |PORT 3980 |          |          |          |          |
+remark     |PORT      |          |          |          |          |
+WR_DIGITAL |A-J5/13   |1         |1         |          |          |
+WR_DIGITAL |A-J5/20   |1         |0         |          |          |
+WR_DIGITAL |A-J5/74   |1         |1         |          |          |
+WR_DIGITAL |A-J5/85   |1         |0         |          |          |
+WR_DIGITAL |A-J5/83   |1         |1         |          |          |
+CON        |A-J5/92(SR|          |          |          |          |
+WR_DIGITAL |A-J2/56   |1         |0         |          |          |
+WR_DIGITAL |A-J5/73   |1         |1         |          |          |
+WR_DIGITAL |A-J5/99   |1         |0         |          |          |
+DISCON     |A-J5/82(SR|          |          |          |          |
+WR_DIGITAL |A-J2/09   |1         |0         |          |          |
+WR_DIGITAL |A-J2/30   |1         |1         |          |          |
+WR_DIGITAL |A-J2/44   |1         |0         |          |          |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D4     |$3980     |MASK      |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00D4     |$3980     |MASK      |MEASURED  |$55D5     |
+delay      |MIL       |200       |          |          |          |
+remark     |Invert inputs|          |          |          |          |
+WR_DIGITAL |A-J5/13   |1         |0         |          |          |
+WR_DIGITAL |A-J5/20   |1         |1         |          |          |
+WR_DIGITAL |A-J5/74   |1         |0         |          |          |
+WR_DIGITAL |A-J5/85   |1         |1         |          |          |
+WR_DIGITAL |A-J5/83   |1         |0         |          |          |
+DISCON     |A-J5/92(SR|          |          |          |          |
+WR_DIGITAL |A-J2/56   |1         |1         |          |          |
+WR_DIGITAL |A-J5/73   |1         |0         |          |          |
+WR_DIGITAL |A-J5/99   |1         |1         |          |          |
+CON        |A-J5/82(SR|          |          |          |          |
+WR_DIGITAL |A-J2/09   |1         |1         |          |          |
+WR_DIGITAL |A-J2/30   |1         |0         |          |          |
+WR_DIGITAL |A-J2/44   |1         |1         |          |          |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D4     |$3980     |MASK      |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00D4     |$3980     |MASK      |MEASURED  |$ABEA     |
+remark     |------------------------------------------------------|          |          |          |          |
+CON        |A-J5/64(SR|          |          |          |          |
+remark     |----------|          |          |          |          |
+DISCON     |A-J2/55(SR|          |          |          |          |
+DISCON     |A-J5/52   |          |          |          |          |
+DISCON     |A-J5/24   |          |          |          |          |
+DISCON     |A-J5/12   |          |          |          |          |
+remark     |----------|          |          |          |          |
+DISCON     |A-J5/54(SR|          |          |          |          |
+DISCON     |A-J2/54(SR|          |          |          |          |
+DISCON     |A-J5/15   |          |          |          |          |
+remark     |----------|          |          |          |          |
+DISCON     |A-J2/60(SR|          |          |          |          |
+DISCON     |A-J2/21(SR|          |          |          |          |
+remark     |----------|          |          |          |          |
+DISCON     |A-J2/59(SR|          |          |          |          |
+DISCON     |A-J2/51(SR|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+DISCON     |A-J4/04(SR|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

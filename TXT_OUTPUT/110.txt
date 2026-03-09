@@ -1,0 +1,428 @@
+test       |21        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |PORT 108AH-בדיקת ה|          |          |          |          |
+remark     |PORT 1088H-בדיקת ה|          |          |          |          |
+remark     |INPUTS בדיקות|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+set        |MASK-1מונה|$FF80     |          |          |          |
+set        |MASK-2מונה|$FFFF     |          |          |          |
+remark     |***********        1 בדיקת מונה            ***********|          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$0000     |-         |OK        |
+delay      |MIL       |400       |          |          |          |
+remark     |----------|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+WR_DIGITAL |SET A     |1         |0         |          |          |
+WR_DIGITAL |SET Q     |1         |1         |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |----------|          |          |          |          |
+remark     |Write to PORT 108A|          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$1800     |-         |OK        |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |$0000     |
+TST_YAHAB  |$00C4     |$1088     |MASK-2מונה|-         |$0000     |
+remark     |----------|          |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |1         |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |OK        |
+case       |MEAS=PAR 4|LABEL     |L110-1    |$FF80     |          |
+SET_DG_PLS |SET A     |1         |1         |1         |          |
+label      |L110-1    |          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |$FF80     |
+TST_YAHAB  |$00C4     |$1088     |MASK-2מונה|-         |$FFFF     |
+remark     |----------|          |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |170       |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |OK        |
+case       |MEAS=PAR 4|LABEL     |L110-2    |$AA80     |          |
+SET_DG_PLS |SET A     |1         |1         |170       |          |
+label      |L110-2    |          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |$AA80     |
+remark     |----------|          |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |171       |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |OK        |
+case       |MEAS=PAR 4|LABEL     |L110-3    |$5500     |          |
+SET_DG_PLS |SET A     |1         |1         |171       |          |
+label      |L110-3    |          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |$5500     |
+remark     |----------|          |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |170       |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |OK        |
+case       |MEAS=PAR 4|LABEL     |L110-4    |$0000     |          |
+SET_DG_PLS |SET A     |1         |1         |170       |          |
+label      |L110-4    |          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |$0000     |
+remark     |::::::::::::::::::::::::::::::::|          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$0800     |-         |OK        |
+WR_DIGITAL |SET Q     |1         |0         |          |          |
+TST_YAHAB  |$00C5     |$108A     |$1800     |-         |OK        |
+SET_DG_PLS |SET A     |1         |1         |1         |          |
+SET_DG_PLS |SET A     |1         |1         |1         |          |
+remark     |----------|          |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |170       |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |OK        |
+case       |MEAS=PAR 4|LABEL     |L110-6    |$0000     |          |
+SET_DG_PLS |SET A     |1         |1         |170       |          |
+label      |L110-6    |          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |$5500     |
+remark     |----------|          |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |171       |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |OK        |
+case       |MEAS=PAR 4|LABEL     |L110-7    |$0000     |          |
+SET_DG_PLS |SET A     |1         |1         |171       |          |
+label      |L110-7    |          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |$AA80     |
+remark     |----------|          |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |170       |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |OK        |
+case       |MEAS=PAR 4|LABEL     |L110-8    |$0000     |          |
+SET_DG_PLS |SET A     |1         |1         |170       |          |
+label      |L110-8    |          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |$FF80     |
+remark     |----------|          |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |2         |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |OK        |
+case       |MEAS=PAR 4|LABEL     |L110-9    |$0000     |          |
+SET_DG_PLS |SET A     |1         |1         |2         |          |
+label      |L110-9    |          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |$0000     |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |***********        2 בדיקת מונה            ***********|          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$0000     |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+WR_DIGITAL |SET A     |1         |0         |          |          |
+WR_DIGITAL |SET Q     |1         |0         |          |          |
+remark     |----------|          |          |          |          |
+label      |L110-10   |          |          |          |          |
+remark     |1 של מונה RESET|          |          |          |          |
+remark     |Sent RESET via Port 1980 of the card I/O_INT|          |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |$0100     |-         |OK        |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |0         |-         |OK        |
+remark     |+++++++++++++++++++++|          |          |          |          |
+delay      |SEC       |25        |          |          |          |
+remark     |+++++++++++++++++++++|          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$1800     |-         |OK        |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |OK        |
+case       |MEAS=PAR 4|LABEL     |L110-5    |$0000     |          |
+SET_DG_PLS |SET Q     |1         |1         |1         |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |OK        |
+case       |MEAS=PAR 4|LABEL     |L110-5    |$0000     |          |
+SET_DG_PLS |SET Q     |1         |1         |1         |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |$0000     |
+label      |L110-5    |          |          |          |          |
+remark     |2 של מונה RESET|          |          |          |          |
+remark     |"ZERO_SW_IN"|          |          |          |          |
+CON        |A-J5/22(SR|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+DISCON     |A-J5/22(SR|          |          |          |          |
+TST_YAHAB  |$00C4     |$1088     |MASK-2מונה|-         |$0000     |
+remark     |----------|          |          |          |          |
+delay      |SEC       |5         |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+remark     |------    |          |          |          |          |
+TST_YAHAB  |$00C4     |$1088     |MASK-2מונה|-         |OK        |
+case       |MEAS/PAR 4|LABEL     |L110-10   |$000F     |          |
+remark     |------    |          |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |880       |          |
+delay      |MIL       |50        |          |          |          |
+TST_YAHAB  |$00C4     |$1088     |MASK-2מונה|-         |$AA       |
+remark     |++++++++++|          |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |1000      |          |
+delay      |MIL       |50        |          |          |          |
+SET_DG_PLS |SET Q     |1         |1         |994       |          |
+delay      |MIL       |50        |          |          |          |
+TST_YAHAB  |$00C4     |$1088     |MASK-2מונה|-         |$155      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |1 של מונה RESET|          |          |          |          |
+remark     |Sent RESET via Port 1980 of the card I/O_INT|          |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |$0100     |-         |OK        |
+TST_YAHAB  |$00D5     |$1980     |0         |-         |OK        |
+remark     |+++++++++++++++++++++|          |          |          |          |
+delay      |SEC       |25        |          |          |          |
+remark     |+++++++++++++++++++++|          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$0000     |-         |OK        |
+remark     |"D13" בדיקת|          |          |          |          |
+remark     |WRITE     |          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$2000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$0000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$2000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$0000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$2000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$0000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$2000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$0000     |-         |OK        |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |$100      |
+remark     |"D14" בדיקת|          |          |          |          |
+remark     |WRITE     |          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$4000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$0000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$4000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$0000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$4000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$0000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$4000     |-         |OK        |
+TST_YAHAB  |$00C5     |$108A     |$0000     |-         |OK        |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK-1מונה|-         |$200      |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |Connect "SET A"|          |          |          |          |
+CON        |A-J9/05(SR|          |          |          |          |
+CON        |A-J9/06(SR|          |          |          |          |
+remark     |Connect "SET Q"|          |          |          |          |
+CON        |A-J5/71(SR|          |          |          |          |
+CON        |A-J5/72(SR|          |          |          |          |
+WR_DIGITAL |SET A     |1         |0         |          |          |
+WR_DIGITAL |SET Q     |1         |0         |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |"TEST INTERLOCK" (D0=1: in the OUT > D1=1)|          |          |          |          |
+DISCON     |A-J7/17(SR|          |          |          |          |
+remark     |----------|          |          |          |          |
+remark     |"ZERO_SW_IN"     (D6=1: in the OUT > D6=1)|          |          |          |          |
+DISCON     |A-J5/22(SR|          |          |          |          |
+remark     |----------|          |          |          |          |
+set        |MASK      |$0042     |          |          |          |
+remark     |READ PORT $108A|          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK      |-         |$42       |
+delay      |MIL       |200       |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |Invert settings|          |          |          |          |
+remark     |"TEST INTERLOCK"  (D0=0)|          |          |          |          |
+CON        |A-J7/17(SR|          |          |          |          |
+remark     |----------|          |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |"ZERO_SW_IN"      (D6=0)|          |          |          |          |
+CON        |A-J5/22(SR|          |          |          |          |
+remark     |----------|          |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |READ PORT $108A|          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK      |-         |$0000     |
+remark     |-------------------------------------------|          |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |WRITE to PORT $108A:|          |          |          |          |
+remark     |D10=0; D11=1; D12=1(EN for IC U32)|          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$1800     |-         |OK        |
+remark     |----------|          |          |          |          |
+set        |MASK      |$002F     |          |          |          |
+delay      |MIL       |500       |          |          |          |
+WR_DIGITAL |SET Q     |1         |1         |          |          |
+remark     |READ PORT $108A|          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK      |-         |$20       |
+remark     |----------|          |          |          |          |
+remark     |WRITE to PORT $108A|          |          |          |          |
+remark     |D10=1; D11=0; D12=0(DISABLE for IC U32)|          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$0800     |-         |OK        |
+remark     |READ PORT $108A|          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK      |-         |$0000     |
+remark     |----------|          |          |          |          |
+remark     |D10=0; D11=1; D12=1(EN for IC U32)|          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$1800     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+remark     |READ PORT $108A|          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK      |-         |$20       |
+remark     |----------|          |          |          |          |
+WR_DIGITAL |SET Q     |1         |0         |          |          |
+remark     |READ PORT $108A|          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK      |-         |$0000     |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Write D10=1; D11=0|          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$1400     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+set        |MASK      |$003E     |          |          |          |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK      |-         |$1C       |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |(BIT1) "D0" בדיקת|          |          |          |          |
+remark     |WRITE     |          |          |          |          |
+TST_YAHAB  |$00C5     |$108C     |$0020     |-         |OK        |
+set        |MASK      |$0001     |          |          |          |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK      |-         |$1        |
+delay      |MIL       |200       |          |          |          |
+remark     |WRITE     |          |          |          |          |
+TST_YAHAB  |$00C5     |$108C     |$0000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK      |-         |$0000     |
+remark     |******************************************************|          |          |          |          |
+remark     |PORT 108C-בדיקת ה|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |INPUTS בדיקות|          |          |          |          |
+remark     |"KOAH GND"|          |          |          |          |
+CON        |A-J5/64(SR|          |          |          |          |
+remark     |PORT      |          |          |          |          |
+DISCON     |A-J5/32(SR|          |          |          |          |
+CON        |A-J5/45(SR|          |          |          |          |
+DISCON     |A-J5/42(SR|          |          |          |          |
+CON        |A-J5/55(SR|          |          |          |          |
+WR_DIGITAL |A-J3/43   |1         |1         |          |          |
+WR_DIGITAL |A-J1/10   |1         |0         |          |          |
+WR_DIGITAL |A-J6/39   |1         |1         |          |          |
+WR_DIGITAL |A-J6/31   |1         |0         |          |          |
+WR_DIGITAL |A-J5/23   |1         |1         |          |          |
+delay      |MIL       |200       |          |          |          |
+set        |MASK      |$FFFF     |          |          |          |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$108C     |MASK      |-         |$7D55     |
+remark     |הצב ערכים הפוכים|          |          |          |          |
+CON        |A-J5/32(SR|          |          |          |          |
+DISCON     |A-J5/45(SR|          |          |          |          |
+CON        |A-J5/42(SR|          |          |          |          |
+DISCON     |A-J5/55(SR|          |          |          |          |
+WR_DIGITAL |A-J3/43   |1         |0         |          |          |
+WR_DIGITAL |A-J1/10   |1         |1         |          |          |
+WR_DIGITAL |A-J6/39   |1         |0         |          |          |
+WR_DIGITAL |A-J6/31   |1         |1         |          |          |
+WR_DIGITAL |A-J5/23   |1         |0         |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$108C     |MASK      |-         |$5E6A     |
+remark     |KOAH GND" J5-64 בדיקת פין|          |          |          |          |
+CON        |A-J5/32(SR|          |          |          |          |
+CON        |A-J5/45(SR|          |          |          |          |
+CON        |A-J5/42(SR|          |          |          |          |
+CON        |A-J5/55(SR|          |          |          |          |
+set        |MASK      |$000F     |          |          |          |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$108C     |MASK      |-         |$0000     |
+DISCON     |A-J5/64(SR|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$108C     |MASK      |-         |$F        |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |הצב ערכים הפוכים|          |          |          |          |
+remark     |WRITE     |          |          |          |          |
+TST_YAHAB  |$00C5     |$108C     |$014A     |-         |OK        |
+remark     |READ      |          |          |          |          |
+set        |MASK      |$8000     |          |          |          |
+TST_YAHAB  |$00C4     |$1086     |MASK      |-         |$0000     |
+set        |MASK      |$0001     |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK      |-         |$0000     |
+set        |MASK      |$8080     |          |          |          |
+TST_YAHAB  |$00C4     |$108C     |MASK      |-         |$80       |
+set        |MASK      |$8000     |          |          |          |
+TST_YAHAB  |$00C4     |$108E     |MASK      |-         |$8000     |
+remark     |----------|          |          |          |          |
+RD_DIGITAL |A-J4/24   |0         |          |          |LOW       |
+RD_DIGITAL |A-J4/05   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J4/06   |0         |          |          |LOW       |
+RD_DIGITAL |A-J5/77   |1         |          |          |HIGH      |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+CON_READ   |A-J4/04   |A-J4/28GND|          |          |"1"       |
+DMM_SETUP  |R-2-WIRES |AUTO-DMM  |AUTO-DMM  |          |          |
+CON_MAT    |DMM-1     |A-J4/04   |A-J5/100  |          |          |
+DMM_READ   |          |          |          |          |OPEN      |
+DISCON_MAT |DMM-1     |A-J4/04   |A-J5/100  |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |PORT 108EH-בדיקת ה|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |"EL.SWITCH"|          |          |          |          |
+WR_DIGITAL |A-J3/18   |1         |0         |          |          |
+remark     |"C CLOCK" |          |          |          |          |
+DISCON     |A-J5/92(SR|          |          |          |          |
+remark     |"G CLOCK" |          |          |          |          |
+CON        |A-J5/82(SR|          |          |          |          |
+remark     |"UP"(SPARE)|          |          |          |          |
+DISCON     |A-J5/46(SR|          |          |          |          |
+remark     |"BIT7"    |          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$0000     |-         |OK        |
+remark     |"AZ_SWITCH"|          |          |          |          |
+WR_DIGITAL |A-J3/17   |1         |0         |          |          |
+remark     |"VER SENSE INTERLOCK"|          |          |          |          |
+WR_DIGITAL |A-J6/24   |1         |1         |          |          |
+remark     |"EXISTING"|          |          |          |          |
+WR_DIGITAL |A-J4/19   |1         |0         |          |          |
+remark     |"BIT8"    |          |          |          |          |
+TST_YAHAB  |$00C5     |$108C     |$2000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+set        |MASK      |$FFFF     |          |          |          |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$108E     |MASK      |-         |$3EFA     |
+remark     |הצב ערכים הפוכים|          |          |          |          |
+WR_DIGITAL |A-J3/18   |1         |1         |          |          |
+CON        |A-J5/92(SR|          |          |          |          |
+DISCON     |A-J5/82(SR|          |          |          |          |
+CON        |A-J5/46(SR|          |          |          |          |
+WR_DIGITAL |A-J3/17   |1         |1         |          |          |
+WR_DIGITAL |A-J6/24   |1         |0         |          |          |
+WR_DIGITAL |A-J4/19   |1         |1         |          |          |
+remark     |"BIT7"    |          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$0080     |-         |OK        |
+remark     |"BIT8"    |          |          |          |          |
+TST_YAHAB  |$00C5     |$108C     |$0000     |-         |OK        |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$108E     |MASK      |-         |$DF75     |
+remark     |******************************************************|          |          |          |          |
+remark     |PORT 1086H-בדיקת ה|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+DISCON     |A-J4/04(SR|          |          |          |          |
+WR_DIGITAL |A-J4/25   |1         |0         |          |          |
+WR_DIGITAL |A-J4/07   |1         |1         |          |          |
+WR_DIGITAL |A-J6/09   |1         |0         |          |          |
+WR_DIGITAL |A-J6/34   |1         |1         |          |          |
+TST_YAHAB  |$00C5     |$108C     |$0008     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+set        |MASK      |$FF00     |          |          |          |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$1086     |MASK      |-         |$5D00     |
+delay      |MIL       |200       |          |          |          |
+CON        |A-J4/04(SR|          |          |          |          |
+WR_DIGITAL |A-J4/25   |1         |1         |          |          |
+WR_DIGITAL |A-J4/07   |1         |0         |          |          |
+WR_DIGITAL |A-J6/09   |1         |1         |          |          |
+WR_DIGITAL |A-J6/34   |1         |0         |          |          |
+TST_YAHAB  |$00C5     |$108C     |$0000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$1086     |MASK      |-         |$BA00     |
+remark     |------------------------------------------------------|          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

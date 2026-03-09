@@ -1,0 +1,157 @@
+test       |1         |          |          |          |          |
+screen     |50        |NO STOP   |          |          |OK        |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+delay      |SEC       |1         |          |          |          |
+DMM_SETUP  |R-2-WIRES |AUTO-DMM  |MID       |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |GND       |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/25   |A-J8/C;D  |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/25   |A-J8/C;D  |          |          |
+remark     |-------------------------------|          |          |          |          |
+remark     |GND       |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/32   |A-J8/C;D  |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/32   |A-J8/C;D  |          |          |
+remark     |-------------------------------|          |          |          |          |
+remark     |GND       |          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/07   |A-J8/C;D  |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J5/07   |A-J8/C;D  |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |GND       |          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/93   |A-J8/C;D  |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J5/93   |A-J8/C;D  |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |GND 5V    |          |          |          |          |
+CON_MAT    |DMM-1     |A-J8/C;D  |A-J2/57   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J2/57   |A-J8/C;D  |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |MIRR.TACHO.LO|          |          |          |          |
+CON_MAT    |DMM-1     |A-J3/54   |A-J8/C;D  |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J3/54   |A-J8/C;D  |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |TXDA_2    |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/27   |A-J7/04   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/27   |A-J7/04   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |RXDA_2    |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/28   |A-J7/18   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/28   |A-J7/18   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |GAL A+    |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/15   |A-J2/12   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/15   |A-J2/12   |          |          |
+remark     |          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/15   |A-J5/62   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/15   |A-J5/62   |          |          |
+remark     |          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/15   |A-J7/27   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/15   |A-J7/27   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |GAL A-    |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/14   |A-J2/06   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/14   |A-J2/08   |          |          |
+remark     |          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/14   |A-J5/51   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/14   |A-J5/51   |          |          |
+remark     |          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/14   |A-J7/28   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/14   |A-J7/28   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |GAL B+    |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/12   |A-J2/14   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/12   |A-J2/14   |          |          |
+remark     |          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/12   |A-J5/04   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/12   |A-J5/04   |          |          |
+remark     |          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/12   |A-J7/30   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/12   |A-J7/30   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |GAL B-    |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/28   |A-J7/18   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/28   |A-J7/18   |          |          |
+remark     |          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/28   |A-J7/18   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/28   |A-J7/18   |          |          |
+remark     |          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/28   |A-J7/18   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/28   |A-J7/18   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |SPU_ON    |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/39   |A-J2/64   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/39   |A-J2/64   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |TV_V SYNC |          |          |          |          |
+CON_MAT    |DMM-1     |A-J1/46   |A-J2/65   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J1/46   |A-J2/65   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |MRS       |          |          |          |          |
+CON_MAT    |DMM-1     |A-J2/15   |A-J5/81   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J2/15   |A-J5/81   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |KOAH -10V |          |          |          |          |
+CON_MAT    |DMM-1     |A-J4/11   |A-J5/35   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J4/11   |A-J5/35   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |KOAH +10V |          |          |          |          |
+CON_MAT    |DMM-1     |A-J4/12   |A-J5/36   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J4/12   |A-J5/36   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |POT CEN/-TACHO|          |          |          |          |
+CON_MAT    |DMM-1     |A-J4/13   |A-J5/25   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J4/13   |A-J5/25   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |POT CEN/+TACHO|          |          |          |          |
+CON_MAT    |DMM-1     |A-J4/14   |A-J5/26   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J4/14   |A-J5/26   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |SPARE-RELAY KOACH|          |          |          |          |
+CON_MAT    |DMM-1     |A-J4/15   |A-J5/16   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J4/15   |A-J5/16   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |CONNECT GAGASH\+R|          |          |          |          |
+CON_MAT    |DMM-1     |A-J4/29   |A-J5/08   |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J4/29   |A-J5/08   |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |COMS_RET  |          |          |          |          |
+CON_MAT    |DMM-1     |A-J9/20   |A-J4/16GND|          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J9/20   |A-J4/16GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+DISCON     |+5V(PS-02)|          |          |          |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |B :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

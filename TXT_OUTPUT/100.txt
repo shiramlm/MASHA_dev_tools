@@ -1,0 +1,44 @@
+test       |74        |          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |(AZIMUT) בדיקת מגבר זרם  5.3.25|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקה דיגיטלית|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Read from C_AMP|          |          |          |          |
+set        |MASK      |$00FF     |          |          |          |
+TST_YAHAB  |$00C4     |$1196     |MASK      |-         |$E        |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0047     |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |Read from C_AMP|          |          |          |          |
+set        |MASK      |$00FF     |          |          |          |
+TST_YAHAB  |$00C4     |$1196     |MASK      |-         |$F3       |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0000     |-         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Sent RESET via Port 1980 of the card I/O_INT|          |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |$0100     |-         |OK        |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |0         |-         |OK        |
+remark     |+++++++++++++++++++++|          |          |          |          |
+delay      |SEC       |25        |          |          |          |
+remark     |+++++++++++++++++++++|          |          |          |          |
+remark     |Read from C_AMP|          |          |          |          |
+TST_YAHAB  |$00C4     |$1196     |$00F0     |-         |$0000     |
+remark     |------------------------------------------------------|          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

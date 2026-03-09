@@ -1,0 +1,104 @@
+test       |26        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+DISCON     |A-J5/12   |          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |PORT 1090 |          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |outputs   |          |          |          |          |
+remark     |=============|          |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$1504     |-         |OK        |
+remark     |----------|          |          |          |          |
+RD_DIGITAL |A-J6/48   |1         |          |          |LOW       |
+RD_DIGITAL |A-J6/53   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J6/19   |1         |          |          |LOW       |
+RD_DIGITAL |A-J6/47   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J6/45   |1         |          |          |LOW       |
+RD_DIGITAL |A-J6/50   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J9/24   |1         |          |          |HIGH      |
+remark     |----------|          |          |          |          |
+remark     |"COMP_FIRE_PULSE"|          |          |          |          |
+CON        |A-J2/58(SR|          |          |          |          |
+RD_DIGITAL |A-J2/43   |1         |          |          |LOW       |
+remark     |------------------------------------------------------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$2A08     |-         |OK        |
+remark     |----------|          |          |          |          |
+RD_DIGITAL |A-J6/48   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J6/53   |1         |          |          |LOW       |
+RD_DIGITAL |A-J6/19   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J6/47   |1         |          |          |LOW       |
+RD_DIGITAL |A-J6/45   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J6/50   |1         |          |          |LOW       |
+RD_DIGITAL |A-J9/24   |1         |          |          |LOW       |
+remark     |----------|          |          |          |          |
+remark     |"COMP_FIRE_PULSE"|          |          |          |          |
+RD_DIGITAL |A-J2/43   |1         |          |          |HIGH      |
+remark     |********************************|          |          |          |          |
+remark     |Check "BAZ_MG_E"(A-J5/12)|          |          |          |          |
+DISCON     |A-J5/64(SR|          |          |          |          |
+DISCON     |A-J5/12   |          |          |          |          |
+delay      |MIL       |500       |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$0000     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+CON        |L-13-04   |          |          |          |          |
+delay      |SEC       |3         |          |          |          |
+CON_READ   |A-J5/12MAT|GND       |          |          |0V        |
+DISCON     |L-13-04   |          |          |          |          |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$0001     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_READ   |A-J5/12MAT|GND       |          |          |+5V       |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |PORT 1092 |          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+set        |MASK      |$8080     |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$0000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C4     |$109A     |MASK      |-         |$8000     |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$0002     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C4     |$109A     |MASK      |-         |$80       |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |"RESET" בדיקת מעגל|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |WRITE TO PORT 1090|          |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$1504     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |WRITE TO PORT 1092|          |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$0002     |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Sent RESET via Port 1980 of the card I/O_INT|          |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |$0100     |-         |OK        |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |0         |-         |OK        |
+remark     |+++++++++++++++++++++|          |          |          |          |
+delay      |SEC       |25        |          |          |          |
+remark     |======================================================|          |          |          |          |
+remark     |READ PORT 1090|          |          |          |          |
+RD_DIGITAL |A-J6/48   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J6/53   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J6/19   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J6/47   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J6/45   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J6/50   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J9/24   |1         |          |          |HIGH      |
+remark     |----------|          |          |          |          |
+remark     |"COMP_FIRE_PULSE"|          |          |          |          |
+RD_DIGITAL |A-J2/43   |1         |          |          |HIGH      |
+remark     |======================================================|          |          |          |          |
+remark     |READ PORT 109A|          |          |          |          |
+TST_YAHAB  |$00C4     |$109A     |MASK      |-         |$8000     |
+remark     |------------------------------------------------------|          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |******************************************************|          |          |          |          |
+test_end   |          |          |          |          |          |

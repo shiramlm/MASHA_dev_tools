@@ -1,0 +1,29 @@
+test       |38        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |בדיקת דמודולטורים|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |(J3-75/65 ספק 08/09-3J שני מתחים )חלוקה של אותות|          |          |          |          |
+remark     |מתח ראשון |          |          |          |          |
+WR_DIGITAL |K1(CARD)  |1         |0         |          |          |
+WR_DIGITAL |K2(CARD)  |1         |0         |          |          |
+WR_DIGITAL |K3(CARD)  |1         |0         |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0050     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+remark     |READ A/D S7|          |          |          |          |
+TST_YAHAB  |$00C6     |$4068     |-         |MEASURED  |OK        |
+comp_param |-0.35     |TOL ±     |0.1V      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+remark     |מתח שני   |          |          |          |          |
+WR_DIGITAL |K1(CARD)  |1         |1         |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D S7|          |          |          |          |
+TST_YAHAB  |$00C6     |$4068     |-         |MEASURED  |OK        |
+comp_param |-0.45     |TOL ±     |0.1V      |MEASURED  |PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>Library</OutputType>
+    <RootNamespace>MASHA_Wrapper</RootNamespace>
+    <AssemblyName>MASHA_Wrapper</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Pre-built OTM Driver DLLs (standalone projects, not compiled here) -->
+    <!-- Copy Local = true -> DLLs copied to output alongside MASHA_Wrapper.dll -->
+    <Reference Include="BK5490C_DMM_Driver">
+      <HintPath>..\OTM_Drivers\BK5490C_DMM_Driver.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="ITECH2700_Driver">
+      <HintPath>..\OTM_Drivers\ITECH2700_Driver.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="BK2565_SCOPE_Driver">
+      <HintPath>..\OTM_Drivers\BK2565_SCOPE_Driver.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="TcpCommon">
+      <HintPath>..\OTM_Drivers\TcpCommon.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.DAQmx">
+      <HintPath>..\OTM_Drivers\NationalInstruments.DAQmx.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="NationalInstruments.Common">
+      <HintPath>..\OTM_Drivers\NationalInstruments.Common.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Copy Config.ini to output -->
+    <None Include="Config.ini">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

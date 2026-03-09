@@ -1,0 +1,24 @@
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |------------------------------------------------------|          |          |          |          |
+screen     |41        |IN KEY    |          |          |OK        |
+screen     |43        |Y/N       |          |          |YES       |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |System ON/OFF SWITCH - "ON"|          |          |          |          |
+CON        |A-J2/25-40|          |          |          |          |
+remark     |Power supply|          |          |          |          |
+CON_PS_HP  |24V       |V-4Hi/4Lo |V/GND     |4A        |          |
+CON        |+5V(PS-02)|          |          |          |          |
+remark     |======================================================|          |          |          |          |
+screen     |42        |Y/N       |          |          |YES       |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |B :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |

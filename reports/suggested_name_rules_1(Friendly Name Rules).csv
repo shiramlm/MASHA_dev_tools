@@ -1,0 +1,94 @@
+MASHA - Suggested Name Rules for OTM Test Steps,,,,
+,,,,
+"Convention: use 'to' (not arrows), ON/OFF for digital (not =1/=0), signal name from last remark",,,,
+,,,,
+Measurement Functions,,,,
+Function,Current Step Name,Suggested Step Name,Example,Notes
+DMM_READ (with pins),{pin1} to {pin2},{signal}: {pin1} to {pin2},GND: A-J1/25 to A-J8/C;D,signal = last remark before this step
+DMM_READ (no pins),last_signal or 'DMM Read',{signal}: Measure {dmm_mode},+5V: Measure DC Voltage,dmm_mode from last DMM_SETUP (VDC/VAC/OHM/etc)
+TST_YAHAB,YAHAB: {signal},YAHAB {R/W} {addr}: {signal},YAHAB Read $1196: C_AMP,"R/W from param, addr from param"
+comp_param,Compare: {signal},{signal}: {expected}+/-{tol},VOLTAGE: -2+/-0.1,expected and tolerance from params
+tst,Check: {signal},Check {signal} [{tolerance}],Check AMP_OUT [+5V],tolerance name from result column
+PS_READ,Read Power Supply,PS Read: {signal},PS Read: Output Voltage,signal from remark
+TC_READ,Read Thermocouple,Counter Read: {signal},Counter Read: TIME A-B,signal from remark
+SCOP_READ / SCOP-READ,"SCOP_READ(CH1, FREQ, ...)",Scope {meas}: {signal} [CH{n}],Scope FREQ: ELEVATION [CH1],"meas=param2, signal=remark, n from SCOP-CH1"
+,,,,
+,,,,
+Power Supply,,,,
+Function,Current Step Name,Suggested Step Name,Example,Notes
+CON_PS_HP,Power ON: 24V / 4A,Power ON: {v} @ {curr},Power ON: 24V @ 4A,"v=param1, curr=param2"
+DCON_PS_HP,Power OFF,Power OFF,Power OFF,No parameters needed
+PS_V_SET,Set Voltage: 5V,Set Voltage: {v},Set Voltage: 5V,v=param1
+PS_I_SET,Set Current: 2A,Set Current: {curr},Set Current: 2A,curr=param1
+CON_PS,"CON_PS(PS1, ...)",PS ON: {supply} @ {v},PS ON: PS1 @ 5V,"supply=param1, v=param2"
+DCON_PS,DCON_PS(PS1),PS OFF: {supply},PS OFF: PS1,supply=param1
+,,,,
+Analog Output (NI DAQmx),,,,
+Function,Current Step Name,Suggested Step Name,Example,Notes
+CON_AO_DC,"CON_AO_DC(A-J9/27, 0V)",AO DC ON: {ch} {v},AO DC ON: A-J9/27 5V,"ch=param1, v=param2"
+AO_SET,"AO_SET(DAC, -9V)",AO Set: {pin} {v},AO Set: DAC -9V,"pin=param1, v=param2"
+DCON_AO_DC,DCON_AO_DC(A-J9/27),AO DC OFF: {ch},AO DC OFF: A-J9/27,ch=param1
+CON_AO_AC,"CON_AO_AC(2V, 1KHZ)",AO AC ON: {amp} @ {freq},AO AC ON: 2V @ 1KHZ,"amp=param1, freq=param2"
+DCON_AO_AC,DCON_AO_AC(ch),AO AC OFF: {ch},AO AC OFF: CH1,ch=param1
+,,,,
+Scope (Oscilloscope),,,,
+Function,Current Step Name,Suggested Step Name,Example,Notes
+SCOP_SETUP / SCOP-SETUP,"SCOP_SETUP(SCOP-CH1, 16V, ...)",Scope Setup: CH{n} {range} {coupling},Scope Setup: CH1 16V DC,"n from SCOP-CH1, range=param2, coupling=param4"
+SCOP_READ / SCOP-READ,"SCOP_READ(SCOP-CH1, FREQ, ...)",Scope {meas}: {signal} [CH{n}],Scope FREQ: ELEVATION [CH1],"meas=param2, signal=remark"
+START_SCOP / START-SCOP,"START_SCOP(SCOP-CH1, ...)",Scope Trigger: CH{n} @ {level},Scope Trigger: CH1 @ 3V,"n from SCOP-CH1, level=param2"
+,,,,
+Digital I/O,,,,
+Function,Current Step Name,Suggested Step Name,Example,Notes
+WR_DIGITAL,"WR_DIGITAL(A-J5/96, 1)",Digital Write: {pin} ON,Digital Write: A-J5/96 ON,"ON when val=1, OFF when val=0"
+RD_DIGITAL,RD_DIGITAL(pin),Digital Read: {pin},Digital Read: A-J5/96,pin=param1
+,,,,
+Servo,,,,
+Function,Current Step Name,Suggested Step Name,Example,Notes
+SERVO_MUX,SERVO_MUX(MUXT-2 INP),Servo MUX: {ch},Servo MUX: MUXT-2 INP,ch=param1
+SERVO_GAIN,"SERVO_GAIN(ch, gain)",Servo Gain: {ch} = {gain},Servo Gain: CH1 = 0.5,"ch=param1, gain=param2"
+SERVO_CAL,"SERVO_CAL(ch, p1, p2)",Servo Cal: {ch} [{p1} to {p2}],Servo Cal: CH1 [0 to 5V],"ch=param1, uses 'to' not arrows"
+,,,,
+Counter / Pulse,,,,
+Function,Current Step Name,Suggested Step Name,Example,Notes
+TC_SETUP,"TC_SETUP(TIME A-B, 3, 3, ...)",Counter Setup: {mode},Counter Setup: TIME A-B,mode=param1
+TC_READ,Read Thermocouple,Counter Read: {signal},Counter Read: pulse width,signal from remark
+SET_DG_PLS,"SET_DG_PLS(target, ...)",Pulse: {target} [{dur}],Pulse: A-J5/10 [100ms],"target=param1, dur=param2 if available"
+,,,,
+Resolver,,,,
+Function,Current Step Name,Suggested Step Name,Example,Notes
+RO_SET,"RO_SET(RO-01, 11.8V, 0)",Resolver Set: {resolver} = {v} @ {angle},Resolver Set: RO-01 = 11.8V @ 0 deg,"resolver=param1, v=param2, angle=param3"
+CON_RO,"CON_RO(RO-01, A-J3/19;21)",Resolver ON: {resolver} to {pins},Resolver ON: RO-01 to A-J3/19;21,"resolver=param1, pins=param2"
+DISCON_RO,DISCON_RO(RO-01),Resolver OFF: {resolver},Resolver OFF: RO-01,resolver=param1
+CON_VREF,"CON_VREF(RO-01, REF EXTERN, 1)",Ref Voltage: {resolver} {ref},Ref Voltage: RO-01 REF EXTERN,"resolver=param1, ref=param2"
+CON_DO_10,"CON_DO_10(p1, p2)",10V Interface: {p1} {p2},10V Interface: ON A-J9/05,"p1=param1, p2=param2"
+,,,,
+Matrix / Switching,,,,
+Function,Current Step Name,Suggested Step Name,Example,Notes
+CON,CON(PS),Relay ON: {device},Relay ON: PS,device=param1
+DISCON,DISCON(PS),Relay OFF: {device},Relay OFF: PS,device=param1
+CON_MAT,"CON_MAT(pin1, pin2)",Matrix ON: {pin1} to {pin2},Matrix ON: A-J1/25 to A-J8/C;D,"pin1=param1, pin2=param2. Absorbed into DMM_READ in Excel report but separate step in OTM"
+DISCON_MAT,"DISCON_MAT(pin1, pin2)",Matrix OFF: {pin1} to {pin2},Matrix OFF: A-J1/25 to A-J8/C;D,"pin1=param1, pin2=param2. Skipped in Excel report but separate step in OTM"
+,,,,
+DMM Setup,,,,
+Function,Current Step Name,Suggested Step Name,Example,Notes
+DMM_SETUP,Configure DMM: DC Voltage,DMM Setup: {mode} [{range}],DMM Setup: DC Voltage [AUTO],"mode=param1 (human-readable), range=param2"
+,,,,
+System / Init,,,,
+Function,Current Step Name,Suggested Step Name,Example,Notes
+IdrClrFlg,Clear flags and initialize,Init: Clear Flags,Init: Clear Flags,No parameters
+idr,Clear flags and initialize,Init: IDR Status,Init: IDR Status,No parameters
+RESET,RESET(mode),System Reset: {mode},System Reset: FULL,mode=param1
+RESET_COMM,RESET_COMM(),Reset Communications,Reset Communications,No parameters
+INIT_SLOOP,INIT_SLOOP(),Init Loop (legacy),Init Loop (legacy),Legacy function
+SPEC_INIT,"SPEC_INIT(file, n)",Spectrum Init: {file},Spectrum Init: SPEC6.INI,file=param1
+,,,,
+Data / Calculation,,,,
+Function,Current Step Name,Suggested Step Name,Example,Notes
+calculate,rg-TIME + 1,{dest} = {a} {op} {b},rg-TIME = rg-TIME + 1,dest/a/b/op from params
+,,,,
+Flow Control (unchanged),,,,
+Function,Current Step Name,Suggested Step Name,Example,Notes
+delay,Delay: {duration},Delay: {duration},Delay: 500ms,Same as current
+screen,screen IN KEY / OUT / etc,screen IN KEY / OUT / etc,-,Same as current
+case,case / end_case,case / end_case,-,Same as current
+label / call,label / call,label / call,-,Same as current

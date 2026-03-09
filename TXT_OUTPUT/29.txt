@@ -1,0 +1,22 @@
+test       |11        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VAC       |AUTO-DMM  |MID       |          |          |
+delay      |SEC       |2         |          |          |          |
+remark     |          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J3/46   |A-J3/37RET|          |          |
+DMM_READ   |          |          |          |          |26V RMS   |
+DISCON_MAT |DMM-1     |A-J3/46   |A-J3/37RET|          |          |
+dummy      |          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J3/47   |A-J3/35RET|          |          |
+DMM_READ   |          |          |          |          |26V RMS   |
+DISCON_MAT |DMM-1     |A-J3/47   |A-J3/35RET|          |          |
+dummy      |          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J3/48   |A-J3/36RET|          |          |
+DMM_READ   |          |          |          |          |26V RMS   |
+DISCON_MAT |DMM-1     |A-J3/48   |A-J3/36RET|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

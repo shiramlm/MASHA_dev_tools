@@ -1,0 +1,241 @@
+test       |40        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+remark     |******************************************************|          |          |          |          |
+INIT_SLOOP |          |          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |A-J3/80 , A-J3/97  קצר פינים|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+WR_DIGITAL |K2(CARD)  |1         |1         |          |          |
+WR_DIGITAL |K3(CARD)  |1         |0         |          |          |
+delay      |MIL       |500       |          |          |          |
+CON        |A-J3/97;80|          |          |          |          |
+SERVO_GAIN |D2A2      |0         |          |          |          |
+SERVO_GAIN |D2A1      |0         |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+SERVO_GAIN |D2A0      |0         |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |D2A-2 איפוס מדויק של|          |          |          |          |
+CON_MAT    |DMM-1     |A-J3/68   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+SERVO_MUX  |MUXC-7 INP|MUXB-3 INP|MUXA-5 OUT|EMPTY     |          |
+SERVO_CAL  |D2A-2     |0         |10        |1         |          |
+DISCON_MAT |DMM-1     |A-J3/68   |A-J4/28GND|          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |A-J3/56 & A-J3/68 סגור חוג בקרה בין פינים|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+SERVO_MUX  |MUXZ-2 INP|MUXW-2 INP|EMPTY     |EMPTY     |          |
+SERVO_MUX  |MUXC-2 INP|MUXD-1 INP|MUXB-4 INP|EMPTY     |          |
+SERVO_GAIN |D2A0      |1         |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_MAT    |SPEC-CH1  |A-J3/68   |A-J4/28GND|          |          |
+CON_MAT    |SPEC-CH2  |A-J3/56   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+SPEC_INIT  |SPEC1.INI |30        |          |          |          |
+delay      |SEC       |50        |          |          |          |
+BODE_GAL   |SPEC3.DAT |30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+SPEC_INIT  |SPEC2.INI |30        |          |          |          |
+delay      |SEC       |15        |          |          |          |
+BODE_GAL   |SPEC4.DAT |30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+DISCON_MAT |SPEC-CH1  |A-J3/68   |A-J4/28GND|          |          |
+DISCON_MAT |SPEC-CH2  |A-J3/56   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+SPEC_INIT  |SPEC6.INI |30        |          |          |          |
+DISCON_MAT |SPEC-CH1  |A-J3/68   |A-J4/28GND|          |          |
+DISCON_MAT |SPEC-CH2  |A-J9/29   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+SERVO_MUX  |MUXD-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+CON_AO_DC  |SPI1/SERVO|0         |          |          |          |
+remark     |-----------|          |          |          |          |
+SERVO_MUX  |MUXU-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+CON_AO_DC  |for MUXU_2|0         |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |אפס מתחים |          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+CON_AO_DC  |A-J9/27   |0V        |          |          |          |
+CON_AO_DC  |A-J9/28   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 61 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |"AZ OFFSET" ערוץ|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 3 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |"AZ DIG HND" ערוץ|          |          |          |          |
+TST_YAHAB  |$00C7     |$2FCFE    |0         |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |"AZ POS ERR OUT" ערוץ|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+set        |OFFSET1-1 |OFFSET1   |          |          |          |
+remark     |-----------|          |          |          |          |
+delay      |MIL       |500       |          |          |          |
+CON_MAT    |DMM-1     |A-J3/56   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |          |
+DISCON_MAT |DMM-1     |A-J3/56   |A-J4/28GND|          |          |
+remark     |-----------|          |          |          |          |
+delay      |MIL       |500       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/55   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET3   |          |
+DISCON_MAT |DMM-1     |A-J7/55   |A-J4/28GND|          |          |
+remark     |-----------|          |          |          |          |
+delay      |MIL       |500       |          |          |          |
+CON_MAT    |DMM-1     |A-J9/29   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET4   |          |
+DISCON_MAT |DMM-1     |A-J9/29   |A-J4/28GND|          |          |
+remark     |-----------|          |          |          |          |
+remark     |Read A/D S20|          |          |          |          |
+TST_YAHAB  |$00C6     |$4039     |-         |OFFSET5   |OK        |
+remark     |-----------|          |          |          |          |
+CON_AO_DC  |SPI1/SERVO|0.1       |          |          |          |
+remark     |-----------|          |          |          |          |
+delay      |MIL       |500       |          |          |          |
+CON_MAT    |DMM-1     |A-J3/56   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J3/56   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |-1.7      |TOL ±     |0.2       |RESULT-END|PASS      |
+remark     |-----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J9/29   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J9/29   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET4   |RESULT-END|          |
+comp_param |-0.87     |TOL ±     |0.25      |RESULT-END|PASS      |
+remark     |-----------|          |          |          |          |
+remark     |Read A/D S20|          |          |          |          |
+TST_YAHAB  |$00C6     |$4039     |-         |RG-RESULT |OK        |
+calculate  |minus     |RG-RESULT |OFFSET5   |RESULT-END|          |
+comp_param |-0.45     |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |-----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1-1 |RESULT-END|          |
+comp_param |-0.45     |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |-----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/55   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/55   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET3   |RESULT-END|          |
+comp_param |-0.87     |TOL ±     |0.25      |RESULT-END|PASS      |
+remark     |-----------|          |          |          |          |
+CON_AO_DC  |SPI1/SERVO|-0.1      |          |          |          |
+remark     |-----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J3/56   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J3/56   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |1.7       |TOL ±     |0.2       |RESULT-END|PASS      |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J9/29   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J9/29   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET4   |RESULT-END|          |
+comp_param |0.87      |TOL ±     |0.25      |RESULT-END|PASS      |
+remark     |-----------|          |          |          |          |
+remark     |Read A/D S20|          |          |          |          |
+TST_YAHAB  |$00C6     |$4039     |-         |RG-RESULT |OK        |
+calculate  |minus     |RG-RESULT |OFFSET5   |RESULT-END|          |
+comp_param |0.45      |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |-----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1-1 |RESULT-END|          |
+comp_param |0.45      |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |-----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/55   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/55   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET3   |RESULT-END|          |
+comp_param |0.87      |TOL ±     |0.25      |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+SERVO_MUX  |MUXD-1 INP|EMPTY     |EMPTY     |EMPTY     |          |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקות נוספות|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+INIT_SLOOP |          |          |          |          |          |
+WR_DIGITAL |K2(CARD)  |1         |1         |          |          |
+WR_DIGITAL |K3(CARD)  |1         |0         |          |          |
+DCON_AO_AC |          |          |          |          |          |
+DISCON     |A-J3/97(SR|          |          |          |          |
+CON        |A-J3/97;80|          |          |          |          |
+CON        |A-J3/90;80|          |          |          |          |
+SERVO_GAIN |D2A2      |0         |          |          |          |
+SERVO_GAIN |D2A1      |0         |          |          |          |
+SERVO_GAIN |D2A0      |1         |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |AZIMUT    |          |          |          |          |
+SERVO_MUX  |MUXD-2 INP|MUXB-4 INP|MUXA-5 OUT|EMPTY     |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |SPI1/SERVO|1         |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+delay      |MIL       |500       |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0010     |-         |OK        |
+remark     |READ A/D S7|          |          |          |          |
+TST_YAHAB  |$00C6     |$4068     |-         |MEASURED  |OK        |
+comp_param |3.5       |TOL ±     |0.5V      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0030     |-         |OK        |
+remark     |READ A/D S7|          |          |          |          |
+TST_YAHAB  |$00C6     |$4068     |-         |MEASURED  |OK        |
+comp_param |-1        |TOL ±     |0.5V      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0050     |-         |OK        |
+remark     |READ A/D S7|          |          |          |          |
+TST_YAHAB  |$00C6     |$4068     |-         |MEASURED  |OK        |
+comp_param |0         |TOL ±     |0.5V      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0070     |-         |OK        |
+remark     |READ A/D S7|          |          |          |          |
+TST_YAHAB  |$00C6     |$4068     |-         |MEASURED  |OK        |
+comp_param |0         |TOL ±     |0.5V      |MEASURED  |PASS      |
+delay      |MIL       |500       |          |          |          |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$00B0     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D S7|          |          |          |          |
+TST_YAHAB  |$00C6     |$4068     |-         |MEASURED  |OK        |
+comp_param |4.5V      |TOL ±     |0.5V      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |SPI1/SERVO|-1        |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+delay      |MIL       |500       |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$00B0     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D S7|          |          |          |          |
+TST_YAHAB  |$00C6     |$4068     |-         |MEASURED  |OK        |
+comp_param |-4.5V     |TOL ±     |0.5V      |MEASURED  |PASS      |
+remark     |******************************************************|          |          |          |          |
+WR_DIGITAL |K1(CARD)  |1         |0         |          |          |
+WR_DIGITAL |K2(CARD)  |1         |0         |          |          |
+WR_DIGITAL |K3(CARD)  |1         |0         |          |          |
+DISCON     |A-J3/90;80|          |          |          |          |
+DISCON     |A-J3/97;80|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

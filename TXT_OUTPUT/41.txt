@@ -1,0 +1,47 @@
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |--------------------                                 -|          |          |          |          |
+TST_YAHAB  |$00C7     |ADRESS    |-9V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |DAC       |A-J4/28GND|          |          |
+DMM_READ   |          |          |          |          |-9V(DAC)  |
+DISCON_MAT |DMM-1     |DAC       |A-J4/28GND|          |          |
+remark     |--------------------                                 -|          |          |          |          |
+TST_YAHAB  |$00C7     |ADRESS    |-6V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |DAC       |A-J4/28GND|          |          |
+DMM_READ   |          |          |          |          |-6V(DAC)  |
+DISCON_MAT |DMM-1     |DAC       |A-J4/28GND|          |          |
+remark     |--------------------                                 -|          |          |          |          |
+TST_YAHAB  |$00C7     |ADRESS    |-3V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |DAC       |A-J4/28GND|          |          |
+DMM_READ   |          |          |          |          |-3V(DAC)  |
+DISCON_MAT |DMM-1     |DAC       |A-J4/28GND|          |          |
+remark     |--------------------                                 -|          |          |          |          |
+TST_YAHAB  |$00C7     |ADRESS    |0V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |DAC       |A-J4/28GND|          |          |
+DMM_READ   |          |          |          |          |0V(DAC)   |
+DISCON_MAT |DMM-1     |DAC       |A-J4/28GND|          |          |
+remark     |--------------------                                 -|          |          |          |          |
+TST_YAHAB  |$00C7     |ADRESS    |3V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |DAC       |A-J4/28GND|          |          |
+DMM_READ   |          |          |          |          |3V(DAC)   |
+DISCON_MAT |DMM-1     |DAC       |A-J4/28GND|          |          |
+remark     |--------------------                                 -|          |          |          |          |
+TST_YAHAB  |$00C7     |ADRESS    |6V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |DAC       |A-J4/28GND|          |          |
+DMM_READ   |          |          |          |          |6V(DAC)   |
+DISCON_MAT |DMM-1     |DAC       |A-J4/28GND|          |          |
+remark     |--------------------                                 -|          |          |          |          |
+TST_YAHAB  |$00C7     |ADRESS    |9V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |DAC       |A-J4/28GND|          |          |
+DMM_READ   |          |          |          |          |9V(DAC)   |
+DISCON_MAT |DMM-1     |DAC       |A-J4/28GND|          |          |
+remark     |--------------------                                 -|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+return     |2         |          |          |          |          |

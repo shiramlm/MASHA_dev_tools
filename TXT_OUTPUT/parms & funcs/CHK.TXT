@@ -1,0 +1,113 @@
+#    Command         Code   Params  Description
+--------------------------------------------------------------------------------
+1    case            407    4       שינוי מסלול בהתאם לתוצאה הקודמת
+2    CON_RO          305    2       מחבר רזולבר סימולטור ל-4 פינים במחבר
+3    screen          406    2       
+4    CON             300    1       
+5    DISCON_RO       306    2       מנתק רזולבר סימולטור מ-4 פינים במחבר
+6    DISCON_MAT      304    3       ניתוק מכשיר מדידה מזוג פינים
+7    DISCON          301    1       ניתוק ממסר
+8    beep            415    0       
+9    CON_DO_10       302    2       מחבר מתח במחבר ממשק ליח"ן
+10   CON_VREF        307    3       מחבר מתח ייחוס פנימי או חיצוני לרז.סימ
+11   DISCON_RSL      309    1       API ניתוק רזולבר ממכשיר
+12   CON_RSL         308    1       API מחבר רזולבר למכשיר
+13   run             408    4       
+14   CON_MAT         303    3       מחבר מכשיר מדידה לזוג פינים
+15   WR_DIGITAL      310    3       כתיבת ערכים בינאריים לפינים במחבר
+16   RD_DIGITAL      311    2       קריאת ערכים בינאריים מפינים במחבר
+17   CON_AO_DC       312    2       חיבור ערוץ CD מכרטסת IXV לפין במחבר
+18   DCON_AO_DC      313    1       VXI ניתוק ערוץ CD מכרטסת
+19   STD EQP ST      55     1       
+20   PS_V_SET        325    1       (HP קביעת מתח מוצא של ספק 10-SP )ספק
+21   PS_I_SET        326    1       (HP קביעת מגבלת זרם של ספק 10-SP )ספק
+22   PS_READ         327    1       קריאת נתוני המוצא של הספק
+23   DMM_READ        331    0       DMM מדידה בעזרת
+24   DMM_SETUP       330    3       DMM-איתחול ה
+25   RI_01_RD        50     0       אלביט
+26   SET_DG_PLS      128    4       
+27   READ_SHAFT      51     2       
+28   SIM_SHAFT       54     2       אלביט
+29   delay_sec       20     1       
+30   TC_SETUP        136    4       COUNTER-איתחול ה
+31   TC_READ         137    0       COUNTER מדידה באמצעות
+32   remark          12     1       
+33   label           11     1       
+34   test            10     2       
+35   call            400    4       
+36   return          401    1       
+37   get             402    4       
+38   get_read        403    1       
+39   report_prm      404    4       
+40   new_report      405    1       
+41   chng_tps        410    2       
+42   test_end        411    0       
+43   ai_start        412    2       
+44   select          413    2       
+45   select_rd       414    0       
+46   get_passwd      416    3       
+47   open_test       417    1       
+48   quit&run        418    3       
+49   set             419    2       
+50   tst             420    1       
+51   set_dscrpt      421    2       
+52   set_attr        422    2       
+53   CON_AO_AC       315    2       חיבור ערוץ CA בכרטסת IXV לפין במחבר
+54   DCON_AO_AC      316    0       VXI ניתוק ערוץ CA בכרטסת
+55   dummy           409    0       
+56   RESET           322    1       DIO ,VXI ,מבצע TESER לכרטסת ראדא
+57   DISCON_10V      318    1       ניתוק ספקי V01 מהמחבר
+58   CON_10V         317    1       חיבור ספקי V01 למחבר
+59   store_mes       129    4       
+60   show_param      135    4       
+61   op_linear       130    4       פעולות חשבון על פרמ. א והתוצאה בפרמ
+62   comp_param      131    4       השוואה בין פרמ. א )חלון סביב ערכו( וב
+63   CON_PS_HP       134    4       מוציא מתח מספק המתח הגבוה )PH( להדקיו
+64   INIT_GAL        142    3       
+65   reserved        67     2       
+66   GALMASTR        143    3       
+67   GALSLAVE        145    3       INIT_GAL עונה בתקשורת גל לפי
+68   GAL_MEAS        144    3       
+69   DUMPTIME        123    0       
+70   calculate       125    4       
+71   DCON_PS_HP      133    0       מנתק את ספק המתח הגבוה
+72   mask_param      74     4       מבצע DNA או RO לפרמטר, והתוצאה בפרמ
+73   tst_loop        139    0       פקודת מדידה שמחזירה ערך לפי מצב הלולאה
+74   COMPARE_RD      321    1       
+75   delay           155    2       
+76   RESET_COMM      156    0       
+77   SPEC_INIT       168    2       
+78   dec_failur      157    1       
+79   BUZ_MST_WR      158    3       
+80   BUZ_MST_RD      161    4       
+81   SCOP_SETUP      339    4       
+82   idr             153    4       
+83   IdrClrFlg       154    4       
+84   COMSLFTEST      180    2       
+85   TST_YAHAB       190    4       
+86   RS422-DIS       319    0       
+87   RS422_TXD       320    2       
+88   spare-2         888    0       
+89   AO_SET          141    2       
+90   RO_SET          328    3       
+91   SCOP-READ       340    4       
+92   SERVO_GAIN      176    2       
+93   SERVO_CAL       172    4       
+94   SERVO_MUX       171    4       
+95   BODE_GAL        169    2       
+96   spare-1         999    0       
+97   INIT_SLOOP      174    0       
+98   START-SCOP      341    3       
+99   INIT_SCU        167    0       
+100  push_param      132    4       
+101  SCU_in/out      166    4       
+102  INIT_SDLC       178    2       
+103  FLIR_TX_RX      179    3       
+104  INIT_FIFO       200    1       
+105  START_FIFO      201    0       
+106  STOP_FIFO       202    1       
+107  CON_READ        187    2       
+108  ATP_SCR         426    1       
+109  RS232_INIT      197    4       
+110  RS232_ST        199    0       
+111  VIDEO           338    1       

@@ -1,0 +1,93 @@
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקת חוג מצב באזימוט 5.3.24|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+call       |UNCOND    |59        |1         |0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Connect Vref to RESOLVER|          |          |          |          |
+CON        |A-J9/01(SR|          |          |          |          |
+CON        |A-J9/02(SR|          |          |          |          |
+remark     |(3 ערוץ רזולבר "בראה בצידוד"         )ערוץ|          |          |          |          |
+CON_VREF   |RO-01     |REF EXTERN|1         |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_RO     |RO-01     |A-J3/19;21|          |          |          |
+delay      |SEC       |1         |          |          |          |
+RO_SET     |RO-01     |11.8V     |0         |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |(כתוב ל-A/D )קוד זיהוי 1 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |$0000     |-         |OK        |
+remark     |Write to AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0D00     |-         |OK        |
+delay      |SEC       |1         |          |          |          |
+remark     |----------------------|          |          |          |          |
+remark     |ספק מהירויות זויתיות NI-V מעלות/שני בערוץ רזולבר|          |          |          |          |
+remark     |(3 מראה בצידוד )ערוץ|          |          |          |          |
+remark     |+++++++++++++++++++++++++++++++++|          |          |          |          |
+remark     |Connect Vref to RESOLVER|          |          |          |          |
+CON        |A-J9/01(SR|          |          |          |          |
+CON        |A-J9/02(SR|          |          |          |          |
+remark     |(3 ערוץ רזולבר "בראה בצידוד"         )ערוץ|          |          |          |          |
+CON_VREF   |RO-01     |REF EXTERN|1         |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_RO     |RO-01     |A-J3/19;21|          |          |          |
+delay      |SEC       |1         |          |          |          |
+RO_SET     |RO-01     |11.8V     |0         |          |          |
+remark     |++++++++++++++++++++++|          |          |          |          |
+remark     |Write to AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0000     |-         |OK        |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0047     |-         |OK        |
+CON        |A-J3/24-45|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+remark     |++++++++++++++++++++++|          |          |          |          |
+CON_MAT    |SCOP-CH1  |A-J2/48   |A-J4/16GND|          |          |
+remark     |---------------------|          |          |          |          |
+SCOP_SETUP |SCOP-CH1  |16V       |0.06      |DC        |          |
+delay      |SEC       |1         |          |          |          |
+START-SCOP |SCOP-CH1  |3         |POSITIVE  |          |          |
+RO_SET     |RO-01     |11.8V     |30        |          |          |
+RO_SET     |RO-01     |11.8V     |0         |          |          |
+SCOP-READ  |SCOP-CH1  |TIME      |2         |POSITIVE  |40ms      |
+SCOP-READ  |SCOP-CH1  |TIME      |2         |NEGATIVE  |40ms      |
+SCOP-READ  |SCOP-CH1  |PWID      |2         |POSITIVE  |40ms      |
+SCOP-READ  |SCOP-CH1  |PWID      |0         |POSITIVE  |40ms      |
+SCOP-READ  |SCOP-CH1  |PWID      |0         |NEGATIVE  |40ms      |
+remark     |===========|          |          |          |          |
+SCOP_SETUP |SCOP-CH1  |16V       |0.06      |DC        |          |
+delay      |SEC       |1         |          |          |          |
+START-SCOP |SCOP-CH1  |-3        |NEGATIVE  |          |          |
+RO_SET     |RO-01     |11.8V     |0         |          |          |
+RO_SET     |RO-01     |11.8V     |30        |          |          |
+SCOP-READ  |SCOP-CH1  |TIME      |-2        |POSITIVE  |40ms      |
+SCOP-READ  |SCOP-CH1  |TIME      |-2        |NEGATIVE  |40ms      |
+SCOP-READ  |SCOP-CH1  |NWID      |-3        |POSITIVE  |OK        |
+SCOP-READ  |SCOP-CH1  |NWID      |0         |POSITIVE  |OK        |
+SCOP-READ  |SCOP-CH1  |NWID      |0         |NEGATIVE  |OK        |
+SCOP-READ  |SCOP-CH1  |NWID      |2         |POSITIVE  |OK        |
+SCOP-READ  |SCOP-CH1  |NWID      |2         |NEGATIVE  |OK        |
+remark     |---------------------|          |          |          |          |
+DISCON_MAT |SCOP-CH1  |A-J2/48   |A-J4/16GND|          |          |
+remark     |++++++++++++++++++++++|          |          |          |          |
+remark     |\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\|          |          |          |          |
+CON_MAT    |CNTR-CH1  |A-J2/48   |A-J4/16GND|          |          |
+CON_MAT    |CNTR-CH2  |A-J2/48   |A-J4/16GND|          |          |
+TC_SETUP   |TIME A-B  |3         |3         |PROG-CODE1|          |
+TC_SETUP   |P WIDTH A |3         |3         |PROG-CODE1|          |
+TC_SETUP   |TIME A-B  |-3        |-3        |PROG-CODE1|          |
+TC_SETUP   |P WIDTH A |-3        |-3        |PROG-CODE1|          |
+RO_SET     |RO-01     |11.8V     |30        |          |          |
+RO_SET     |RO-01     |11.8V     |0         |          |          |
+TC_READ    |          |          |          |          |OK        |
+DISCON_MAT |CNTR-CH1  |A-J2/48   |A-J4/16GND|          |          |
+DISCON_MAT |CNTR-CH2  |A-J2/48   |A-J4/16GND|          |          |
+remark     |\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0000     |-         |OK        |
+DISCON     |A-J3/24-45|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+RO_SET     |RO-01     |11.8V     |0         |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |

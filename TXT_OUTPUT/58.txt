@@ -1,0 +1,257 @@
+test       |72        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+INIT_SLOOP |          |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |(ELEVATION) בדיקת מגבר זרם 5.3.25|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקת מגבר זרם הגבהה|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Read from C_AMP|          |          |          |          |
+set        |MASK      |$00FF     |          |          |          |
+TST_YAHAB  |$00C4     |$1196     |MASK      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0047     |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |Read from C_AMP|          |          |          |          |
+set        |MASK      |$00FF     |          |          |          |
+TST_YAHAB  |$00C4     |$1196     |MASK      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0000     |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |אפס מתחים |          |          |          |          |
+INIT_SLOOP |          |          |          |          |          |
+SPEC_INIT  |SPEC6.INI |30        |          |          |          |
+remark     |A-J7/13, A-J7/19, A-J3/44|          |          |          |          |
+CON_AO_DC  |for MUXS_2|0V        |          |          |          |
+CON_AO_DC  |for MUXT_2|0V        |          |          |          |
+CON_AO_DC  |for MUXU_2|0V        |          |          |          |
+SERVO_MUX  |MUXS-2 INP|MUXT-2 INP|MUXU-2 INP|EMPTY     |          |
+remark     |----------|          |          |          |          |
+remark     |A-J7/12, A-J9/25, A-J9/26|          |          |          |          |
+CON_AO_DC  |A-J7/12   |0V        |          |          |          |
+CON_AO_DC  |A-J9/25   |0V        |          |          |          |
+CON_AO_DC  |A-J9/26   |0V        |          |          |          |
+remark     |----------|          |          |          |          |
+remark     |( כתוב ל- A/D )קוד זיהוי 9 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |0         |-         |OK        |
+remark     |( כתוב ל- A/D )קוד זיהוי 11 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |0         |-         |OK        |
+remark     |( כתוב ל- A/D )קוד זיהוי 21 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$3CFEF    |0         |-         |OK        |
+remark     |( כתוב ל- A/D )קוד זיהוי 41 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$13FBF    |0         |-         |OK        |
+remark     |--------------------------------|          |          |          |          |
+remark     |INPUT: A-J7/13|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/13   |A-J4/16GND|          |          |
+SERVO_MUX  |MUXC-7 INP|MUXB-3 INP|MUXA-2 OUT|MUXT-1 INP|          |
+SERVO_CAL  |D2A-2     |0         |10        |1         |          |
+DISCON_MAT |DMM-1     |A-J7/13   |A-J4/16GND|          |          |
+remark     |----------|          |          |          |          |
+SERVO_MUX  |MUXC-8 INP|MUXD-1 INP|MUXB-4 INP|EMPTY     |          |
+SERVO_MUX  |MUXA-2 OUT|MUXT-1 INP|EMPTY     |EMPTY     |          |
+remark     |Close the LOOP|          |          |          |          |
+SERVO_GAIN |D2A0      |-0.25     |          |          |          |
+remark     |++++++++++++++++++++++++++++++++++++++++++++|          |          |          |          |
+remark     |Check before connecting LOAD|          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0020     |-         |OK        |
+CON_MAT    |DMM-1     |A-J7/38   |A-J4/16GND|          |          |
+delay      |MIL       |500       |          |          |          |
+DMM_READ   |          |          |          |          |0.3V      |
+DISCON_MAT |DMM-1     |A-J7/38   |A-J4/16GND|          |          |
+remark     |----------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0028     |-         |OK        |
+remark     |Read from A/D (S8)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |MEASURED  |OK        |
+tst        |MEASURED  |          |          |          |0V±100mV  |
+remark     |----------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0018     |-         |OK        |
+remark     |Read from A/D (S8)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |MEASURED  |OK        |
+tst        |MEASURED  |          |          |          |0V±100mV  |
+remark     |++++++++++++++++++++++++++++++++++++++++++++|          |          |          |          |
+remark     |Connect LOAD to C_AMP|          |          |          |          |
+CON        |A-J3/02-03|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0001     |-         |OK        |
+SCOP_SETUP |SCOP-CH1  |40V       |50usec    |0         |          |
+delay      |MIL       |400       |          |          |          |
+remark     |++++++++++++++++++++++++++++++++++++++++++++++++++++++|          |          |          |          |
+set        |rg-TIME   |0         |          |          |          |
+CON_MAT    |SCOP-CH1  |A-J3/02   |A-J4/16GND|          |          |
+delay      |MIL       |400       |          |          |          |
+case       |uncond    |LABEL     |L58-5     |0         |          |
+label      |L58-1     |          |          |          |          |
+tst        |rg-TIME   |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L58-2     |10        |          |
+dec_failur |1         |          |          |          |          |
+label      |L58-5     |          |          |          |          |
+delay      |MIL       |400       |          |          |          |
+SCOP-READ  |SCOP-CH1  |FREQ      |1V        |POSITIVE  |50 KHZ    |
+calculate  |plus      |rg-TIME   |1         |rg-TIME   |          |
+case       |fail      |LABEL     |L58-1     |0         |          |
+label      |L58-2     |          |          |          |          |
+DISCON_MAT |SCOP-CH1  |A-J3/02   |A-J4/16GND|          |          |
+remark     |++++++++++++++++++++++++++++++++++++++++++++++++++++++|          |          |          |          |
+set        |rg-TIME   |0         |          |          |          |
+CON_MAT    |SCOP-CH1  |A-J3/03   |A-J4/16GND|          |          |
+delay      |MIL       |400       |          |          |          |
+case       |uncond    |LABEL     |L58-6     |0         |          |
+label      |L58-3     |          |          |          |          |
+tst        |rg-TIME   |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L58-4     |10        |          |
+dec_failur |1         |          |          |          |          |
+label      |L58-6     |          |          |          |          |
+delay      |MIL       |400       |          |          |          |
+SCOP-READ  |SCOP-CH1  |FREQ      |1V        |POSITIVE  |50 KHZ    |
+calculate  |plus      |rg-TIME   |1         |rg-TIME   |          |
+case       |fail      |LABEL     |L58-3     |0         |          |
+label      |L58-4     |          |          |          |          |
+DISCON_MAT |SCOP-CH1  |A-J3/03   |A-J4/16GND|          |          |
+remark     |++++++++++++++++++++++++++++++++++++++++++++++++++++++|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0041     |-         |OK        |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0020     |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |( כתוב ל- A/D )קוד זיהוי 11 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |0         |-         |OK        |
+remark     |---------------------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/38   |A-J4/16GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |          |
+DISCON_MAT |DMM-1     |A-J7/38   |A-J4/16GND|          |          |
+remark     |----------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0029     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Read from A/D (S8)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |OFFSET2   |OK        |
+remark     |----------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0019     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Read from A/D (S8)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |OFFSET3   |OK        |
+remark     |--------------------------------------------|          |          |          |          |
+CON_AO_DC  |A-J7/12   |2V        |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/38   |A-J4/16GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |          |
+DISCON_MAT |DMM-1     |A-J7/38   |A-J4/16GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |MEASURED  |          |
+comp_param |-2        |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0029     |-         |OK        |
+remark     |Read from A/D (S8)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |MEASURED  |          |
+calculate  |divide    |MEASURED  |-0.492    |RESULT-END|          |
+comp_param |-2        |TOL ±     |0.1       |RESULT-END|PASS      |
+remark     |----------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0019     |-         |OK        |
+remark     |Read from A/D (S8)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET3   |MEASURED  |          |
+calculate  |divide    |MEASURED  |-0.492    |RESULT-END|          |
+comp_param |-0.07     |TOL ±     |0.02      |RESULT-END|PASS      |
+remark     |--------------------------------------------|          |          |          |          |
+AO_SET     |A-J7/12   |-2V       |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/38   |A-J4/16GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |          |
+DISCON_MAT |DMM-1     |A-J7/38   |A-J4/16GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |MEASURED  |          |
+comp_param |2         |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0029     |-         |OK        |
+remark     |Read from A/D (S8)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |MEASURED  |          |
+calculate  |divide    |MEASURED  |-0.492    |RESULT-END|          |
+comp_param |2         |TOL ±     |0.1       |RESULT-END|PASS      |
+remark     |----------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0019     |-         |OK        |
+remark     |Read from A/D (S8)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET3   |MEASURED  |          |
+calculate  |divide    |MEASURED  |-0.492    |RESULT-END|          |
+comp_param |0.07      |TOL ±     |0.02      |RESULT-END|PASS      |
+remark     |--------------------------------------------|          |          |          |          |
+AO_SET     |A-J7/12   |4V        |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/38   |A-J4/16GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |          |
+DISCON_MAT |DMM-1     |A-J7/38   |A-J4/16GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |MEASURED  |          |
+comp_param |-4        |TOL ±     |0.2       |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0029     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Read from A/D (S8)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |MEASURED  |          |
+calculate  |divide    |MEASURED  |-0.492    |RESULT-END|          |
+comp_param |-4        |TOL ±     |0.2       |RESULT-END|PASS      |
+remark     |----------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0019     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Read from A/D (S8)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |MEASURED  |OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET3   |MEASURED  |          |
+calculate  |divide    |MEASURED  |-0.492    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-0.16V    |
+remark     |--------------------------------------------|          |          |          |          |
+AO_SET     |A-J7/12   |-4V       |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/38   |A-J4/16GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |          |
+DISCON_MAT |DMM-1     |A-J7/38   |A-J4/16GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |MEASURED  |          |
+comp_param |4         |TOL ±     |0.2       |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0029     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Read from A/D (S8)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |MEASURED  |          |
+calculate  |divide    |MEASURED  |-0.492    |RESULT-END|          |
+comp_param |4         |TOL ±     |0.2       |RESULT-END|PASS      |
+remark     |----------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0019     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Read from A/D (S8)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |MEASURED  |OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$4078     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET3   |MEASURED  |          |
+calculate  |divide    |MEASURED  |-0.492    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |0.16V     |
+remark     |--------------------------------------------|          |          |          |          |
+remark     |Disconnect LOAD|          |          |          |          |
+DISCON     |A-J3/02-03|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

@@ -1,0 +1,27 @@
+RESET      |RESET NO.4|          |          |          |          |
+CON        |+5V(PS-02)|          |          |          |          |
+screen     |44        |IN KEY    |          |          |OK        |
+screen     |83        |IN KEY    |          |          |OK        |
+remark     |******program cpu elbit*******************************|          |          |          |          |
+remark     |"LOAD_RUN_2"|          |          |          |          |
+CON        |A-J7/22(SR|          |          |          |          |
+remark     |"TXDB_2" (RS232)|          |          |          |          |
+CON        |A-J1/27(SR|          |          |          |          |
+remark     |"RXDA_2" (RS232)|          |          |          |          |
+CON        |A-J1/28(SR|          |          |          |          |
+remark     |UUT -ספק מתח ל|          |          |          |          |
+CON_PS_HP  |24V       |V-4Hi/4Lo |V/GND     |4A        |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |הפעלה של תוכנת צריבה|          |          |          |          |
+run        |han_el_1  |0         |0         |0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |UUT -נתק מתח מה|          |          |          |          |
+screen     |49        |IN KEY    |          |          |OK        |
+DCON_PS_HP |          |          |          |          |          |
+RESET      |RESET NO.4|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+DISCON     |+5V(PS-02)|          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |B :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |******************************************************|          |          |          |          |

@@ -1,0 +1,28 @@
+test       |78        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |DAC BIT   |          |          |          |          |
+remark     |MEASURE DAC7|          |          |          |          |
+TST_YAHAB  |$00C7     |$2F3FB    |9V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S24 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4079     |-         |MEASURED  |OK        |
+comp_param |-4.5      |TOL ±     |0.13      |MEASURED  |PASS      |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$2F3FB    |-9V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S24 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4079     |-         |MEASURED  |OK        |
+comp_param |4.5       |TOL ±     |0.13      |MEASURED  |PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |+10V REF  |          |          |          |          |
+remark     |READ FROM S9(A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4088     |-         |MEASURED  |OK        |
+comp_param |-5        |TOL ±     |0.15      |MEASURED  |PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

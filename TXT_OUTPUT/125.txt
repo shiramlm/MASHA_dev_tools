@@ -1,0 +1,29 @@
+test       |94        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |SDLC      |          |          |          |          |
+set        |MASK      |$00FF     |          |          |          |
+CON        |SR:A-J1/40|          |          |          |          |
+CON        |SR:A-J1/47|          |          |          |          |
+INIT_SDLC  |תרמי      |SDLC SLAVE|          |          |          |
+delay      |MIL       |500       |          |          |          |
+FLIR_TX_RX |$3290     |CONTROL   |0         |          |50        |
+remark     |---------------------|          |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+TST_YAHAB  |$00D2     |$3057E    |MASK      |-         |$90       |
+remark     |---------------------|          |          |          |          |
+INIT_SDLC  |תרמי      |SDLC SLAVE|          |          |          |
+delay      |MIL       |500       |          |          |          |
+FLIR_TX_RX |$32FF     |CONTROL   |0         |          |50        |
+remark     |---------------------|          |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+TST_YAHAB  |$00D2     |$3057E    |MASK      |-         |$FF       |
+remark     |---------------------|          |          |          |          |
+DISCON     |SR:A-J1/40|          |          |          |          |
+DISCON     |SR:A-J1/47|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

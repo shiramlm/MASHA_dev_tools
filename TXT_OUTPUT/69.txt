@@ -1,0 +1,113 @@
+test       |41        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |GYRO בדיקת מתחי CA של|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+SCOP_SETUP |SCP-CH1   |8V        |100usec   |AC        |          |
+remark     |---------------------|          |          |          |          |
+remark     |MEASURE :A-J3/65 & A-J3/75|          |          |          |          |
+CON_MAT    |SCP-CH1   |A-J3/65   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |----------|          |          |          |          |
+set        |rg-TIME   |0         |          |          |          |
+delay      |MIL       |200       |          |          |          |
+case       |uncond    |LABEL     |L69-2     |0         |          |
+label      |L69-1     |          |          |          |          |
+tst        |rg-TIME   |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L69-3     |10        |          |
+dec_failur |1         |          |          |          |          |
+label      |L69-2     |          |          |          |          |
+SCOP-READ  |SCP-CH1   |FREQ      |1V        |POSITIVE  |27.36KHZ  |
+calculate  |plus      |rg-TIME   |1         |rg-TIME   |          |
+case       |fail      |LABEL     |L69-1     |0         |          |
+label      |L69-3     |          |          |          |          |
+remark     |----------|          |          |          |          |
+SCOP-READ  |SCP-CH1   |VRMS      |1V        |POSITIVE  |2.0VRMS   |
+DISCON_MAT |SCP-CH1   |A-J3/65   |A-J4/28GND|          |          |
+remark     |--------------------------------|          |          |          |          |
+SCOP_SETUP |SCP-CH1   |40        |5msec     |1005      |          |
+remark     |--------------------------------|          |          |          |          |
+CON_MAT    |SCP-CH1   |A-J3/66   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |---------------------|          |          |          |          |
+set        |rg-TIME   |0         |          |          |          |
+delay      |MIL       |200       |          |          |          |
+case       |uncond    |LABEL     |L69-5     |0         |          |
+label      |L69-4     |          |          |          |          |
+tst        |rg-TIME   |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L69-6     |10        |          |
+dec_failur |1         |          |          |          |          |
+label      |L69-5     |          |          |          |          |
+SCOP-READ  |SCP-CH1   |FREQ      |1V        |POSITIVE  |570HZ     |
+calculate  |plus      |rg-TIME   |1         |rg-TIME   |          |
+case       |fail      |LABEL     |L69-4     |0         |          |
+label      |L69-6     |          |          |          |          |
+remark     |---------------------|          |          |          |          |
+set        |rg-TIME   |0         |          |          |          |
+delay      |MIL       |200       |          |          |          |
+case       |uncond    |LABEL     |L69-11    |0         |          |
+label      |L69-10    |          |          |          |          |
+tst        |rg-TIME   |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L69-12    |10        |          |
+dec_failur |1         |          |          |          |          |
+label      |L69-11    |          |          |          |          |
+SCOP-READ  |SCP-CH1   |VTOP      |1V        |POSITIVE  |14.5 VAC  |
+calculate  |plus      |rg-TIME   |1         |rg-TIME   |          |
+case       |fail      |LABEL     |L69-10    |0         |          |
+label      |L69-12    |          |          |          |          |
+remark     |---------------------|          |          |          |          |
+DISCON_MAT |SCP-CH1   |A-J3/66   |A-J4/28GND|          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_MAT    |SCP-CH1   |A-J3/76   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+set        |rg-TIME   |0         |          |          |          |
+delay      |MIL       |200       |          |          |          |
+case       |uncond    |LABEL     |L69-14    |0         |          |
+label      |L69-13    |          |          |          |          |
+tst        |rg-TIME   |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L69-15    |10        |          |
+dec_failur |1         |          |          |          |          |
+label      |L69-14    |          |          |          |          |
+SCOP-READ  |SCP-CH1   |VTOP      |1V        |POSITIVE  |14.5 VAC  |
+calculate  |plus      |rg-TIME   |1         |rg-TIME   |          |
+case       |fail      |LABEL     |L69-13    |0         |          |
+label      |L69-15    |          |          |          |          |
+remark     |---------------------|          |          |          |          |
+DISCON_MAT |SCP-CH1   |A-J3/76   |A-J4/28GND|          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_MAT    |SCP-CH1   |A-J3/85   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |---------------------|          |          |          |          |
+set        |rg-TIME   |0         |          |          |          |
+delay      |MIL       |200       |          |          |          |
+case       |uncond    |LABEL     |L69-8     |0         |          |
+label      |L69-7     |          |          |          |          |
+tst        |rg-TIME   |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L69-9     |10        |          |
+dec_failur |1         |          |          |          |          |
+label      |L69-8     |          |          |          |          |
+SCOP-READ  |SCP-CH1   |FREQ      |1V        |POSITIVE  |570HZ     |
+calculate  |plus      |rg-TIME   |1         |rg-TIME   |          |
+case       |fail      |LABEL     |L69-7     |0         |          |
+label      |L69-9     |          |          |          |          |
+remark     |---------------------|          |          |          |          |
+set        |rg-TIME   |0         |          |          |          |
+delay      |MIL       |200       |          |          |          |
+case       |uncond    |LABEL     |L69-17    |0         |          |
+label      |L69-16    |          |          |          |          |
+tst        |rg-TIME   |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L69-18    |10        |          |
+dec_failur |1         |          |          |          |          |
+label      |L69-17    |          |          |          |          |
+SCOP-READ  |SCP-CH1   |VTOP      |1V        |POSITIVE  |14.5 VAC  |
+calculate  |plus      |rg-TIME   |1         |rg-TIME   |          |
+case       |fail      |LABEL     |L69-16    |0         |          |
+label      |L69-18    |          |          |          |          |
+DISCON_MAT |SCP-CH1   |A-J3/85   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

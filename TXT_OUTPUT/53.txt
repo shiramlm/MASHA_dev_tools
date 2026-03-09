@@ -1,0 +1,101 @@
+test       |51        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |J9/26,J9/25 אפס את מתחי הכניסה בפינים|          |          |          |          |
+remark     |J9/25,J9/26|          |          |          |          |
+CON_AO_DC  |A-J9/25   |0V        |          |          |          |
+CON_AO_DC  |A-J9/26   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 9 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 6 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$1F3FB    |0         |-         |OK        |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0020     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |          |
+DMM_READ   |          |          |          |          |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |EL_STB_POS_ERR בדיקת כניסה|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Write to EL  (For checking by S6 of A/D)|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0F20     |-         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 9 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |--------------------------------------------|          |          |          |          |
+remark     |-9V       |          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |-9V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+DMM_READ   |          |          |          |          |-8.8V     |
+DISCON_MAT |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+delay      |MIL       |500       |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+comp_param |4.1       |TOL ±     |0.175     |MEASURED  |PASS      |
+remark     |-------------------|          |          |          |          |
+remark     |9V        |          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |9V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+DMM_READ   |          |          |          |          |8.8V      |
+DISCON_MAT |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+comp_param |-4.1      |TOL ±     |0.175     |MEASURED  |PASS      |
+remark     |-------------------|          |          |          |          |
+remark     |-6V       |          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |-6V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+DMM_READ   |          |          |          |          |-5.87V    |
+DISCON_MAT |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+comp_param |2.73      |TOL ±     |0.11      |MEASURED  |PASS      |
+remark     |-------------------|          |          |          |          |
+remark     |6V        |          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |6V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+DMM_READ   |          |          |          |          |5.87V     |
+DISCON_MAT |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+comp_param |-2.73     |TOL ±     |0.11      |MEASURED  |PASS      |
+remark     |-------------------|          |          |          |          |
+remark     |-3V       |          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |-3V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+DMM_READ   |          |          |          |          |-2.93V    |
+DISCON_MAT |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+comp_param |1.36      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |-------------------|          |          |          |          |
+remark     |3V        |          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |3V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+DMM_READ   |          |          |          |          |2.93V     |
+DISCON_MAT |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+comp_param |-1.36     |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

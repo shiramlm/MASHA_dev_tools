@@ -1,0 +1,79 @@
+test       |61        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקת חוג מצב באזימוט 5.3.24|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |אפס מתחים |          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+CON_AO_DC  |A-J9/27   |0V        |          |          |          |
+CON_AO_DC  |A-J9/28   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 61 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |"AZ OFFSET" ערוץ|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 3 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |"AZ DIG HND" ערוץ|          |          |          |          |
+TST_YAHAB  |$00C7     |$2FCFE    |0         |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |"AZ POS ERR OUT" ערוץ|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Connect Vref to RESOLVER|          |          |          |          |
+CON        |A-J9/01(SR|          |          |          |          |
+CON        |A-J9/02(SR|          |          |          |          |
+remark     |(3 ערוץ רזולבר "מראה בצידוד"         )ערוץ|          |          |          |          |
+CON_VREF   |RO-01     |REF EXTERN|1         |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_RO     |RO-01     |A-J3/19;21|          |          |          |
+delay      |SEC       |1         |          |          |          |
+RO_SET     |RO-01     |11.8V     |0         |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |(כתוב ל-A/D )קוד זיהוי 1 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |$0000     |-         |OK        |
+remark     |Write to AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0D00     |-         |OK        |
+delay      |SEC       |1         |          |          |          |
+remark     |----------------------|          |          |          |          |
+remark     |Write to AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0000     |-         |OK        |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0047     |-         |OK        |
+CON        |A-J3/24-45|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+remark     |++++++++++++++++++++++|          |          |          |          |
+CON_MAT    |SCOP-CH1  |A-J2/48   |A-J4/16GND|          |          |
+remark     |---------------------|          |          |          |          |
+RO_SET     |RO-01     |11.8V     |0         |          |          |
+SCOP_SETUP |SCOP-CH1  |16V       |0.06      |DC        |          |
+delay      |SEC       |3         |          |          |          |
+START-SCOP |SCOP-CH1  |-4        |POSITIVE  |          |          |
+START-SCOP |SCOP-CH1  |4         |POSITIVE  |          |          |
+delay      |SEC       |1         |          |          |          |
+RO_SET     |RO-01     |11.8V     |30        |          |          |
+delay      |SEC       |1         |          |          |          |
+SCOP-READ  |SCOP-CH1  |VTOP      |5         |POSITIVE  |6V(RESOLV)|
+remark     |===========|          |          |          |          |
+delay      |SEC       |2         |          |          |          |
+START-SCOP |SCOP-CH1  |4         |NEGATIVE  |          |          |
+START-SCOP |SCOP-CH1  |-4        |NEGATIVE  |          |          |
+delay      |SEC       |1         |          |          |          |
+RO_SET     |RO-01     |11.8V     |0         |          |          |
+delay      |SEC       |1         |          |          |          |
+SCOP-READ  |SCOP-CH1  |VBASE     |-5        |NEGATIVE  |-6V(RESOLV|
+remark     |---------------------|          |          |          |          |
+DISCON_MAT |SCOP-CH1  |A-J2/48   |A-J4/16GND|          |          |
+remark     |++++++++++++++++++++++|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0000     |-         |OK        |
+DISCON     |A-J3/24-45|          |          |          |          |
+RO_SET     |RO-01     |11.8V     |0         |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

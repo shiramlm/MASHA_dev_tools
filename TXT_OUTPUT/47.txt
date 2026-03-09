@@ -1,0 +1,52 @@
+remark     |******************************************************|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |DAC       |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |ADRESS    |-         |OFFSET    |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |DAC       |-9V       |          |          |          |
+TST_YAHAB  |$00C6     |ADRESS    |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |4.47      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |DAC       |-6V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |ADRESS    |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |2.98      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |DAC       |-3V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |ADRESS    |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |1.49      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |DAC       |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |ADRESS    |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |0V        |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |DAC       |3V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |ADRESS    |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-1.49     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |DAC       |6V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |ADRESS    |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-2.98     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |DAC       |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |ADRESS    |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-4.47     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |DAC       |0V        |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+return     |2         |          |          |          |          |

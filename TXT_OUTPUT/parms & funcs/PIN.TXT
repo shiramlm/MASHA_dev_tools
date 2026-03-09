@@ -1,0 +1,2440 @@
+Code   Name            Full Record
+----------------------------------------------------------------------
+1      L-01-01         L-01-01     1300024.3 Ohm 25W 1%        L-01-01
+2      L-01-02         L-01-02     1301624.3 Ohm 25W 1%        L-01-02
+3      L-02-01         L-02-01     130324.99Ohm 100W 1%        L-02-01
+4      L-02-02         L-02-02     130484.99Ohm 100W 1%        L-02-02
+5      L-02-03         L-02-03     130644.99Ohm 100W 1%        L-02-03
+6      0.1E / 5ms      0.1E / 5ms     16046 AZ MOTOR HI/LOL-03-01(0.1E5ms
+7      L-03-02         L-03-02     16047   0.1 Ohm 5 ms        L-03-02
+8      L-04            L-04     130801.24 Ohm 25W 1%        L-04-01
+9      L-05-01         L-05-01     13096  15 Ohm 25W 1%        L-05-01
+10     L-05-02         L-05-02     13112  15 Ohm 25W 1%        L-05-02
+11     L-06            L-06         0 24.9 Ohm 2W 1%        L-06-01
+12     L-07-01         L-07-01         147.5 Ohm 25W 1%        L-07-01
+13     L-07-02         L-07-02         247.5 Ohm 25W 1%        L-07-02
+14     L-10            L-10     130026.98 Ohm 25W 1%        L-10-01
+15     L-11            L-11         3 RELAY + JUMPER           L-11
+16     L-12            L-12         4 RELAY + JUMPER           L-12
+17     L-13-01         L-13-01         54.75 KOhm 1W 1%        L-13-01
+18     L-13-02         L-13-02         64.75 KOhm 1W 1%        L-13-02
+19     L-13-03         L-13-03         74.75 KOhm 1W 1%        L-13-03
+20     L-13-04         L-13-04         84.75 KOhm 1W 1%        L-13-04
+21     L-13-05         L-13-05         94.75 KOhm 1W 1%        L-13-05
+22     L-13-06         L-13-06        104.75 KOhm 1W 1%        L-13-06
+23     L-14            L-14     13018 10 Ohm 100W 1%        L-14-01
+24     L-15-01         L-15-01        1122.1 Ohm 10W 1%        L-15-01
+25     L-15-02         L-15-02        1222.1 Ohm 10W 1%        L-15-02
+26     L-16-01         L-16-01        1349.9 Ohm 10W 1%        L-16-01
+27     L-16-02         L-16-02        1449.9 Ohm 10W 1%        L-16-02
+28     L-17-01         L-17-01        15   1 KOhm 1W 1%        L-17-01
+29     L-17-02         L-17-02        16   1 KOhm 1W 1%        L-17-02
+30     L-17-03         L-17-03        17   1 KOhm 1W 1%        L-17-03
+31     L-17-04         L-17-04        18   1 KOhm 1W 1%        L-17-04
+32     L-17-05         L-17-05        19   1 KOhm 1W 1%        L-17-05
+33     L-18-01         L-18-01     1303413.3 Ohm 50W 1%        L-18-01
+34     L-18-02         L-18-02     1305013.3 Ohm 50W 1%        L-18-02
+35     L-18-03         L-18-03     1306613.3 Ohm 50W 1%        L-18-03
+36     L-18-04         L-18-04     1308213.3 Ohm 50W 1%        L-18-04
+37     L-18-05         L-18-05     1309813.3 Ohm 50W 1%        L-18-05
+38     L-18-06         L-18-06     1311413.3 Ohm 50W 1%        L-18-06
+39     L-19-01         L-19-01        20 33.2 Ohm 2W 1%        L-19-01
+40     L-19-02         L-19-02        21 33.2 Ohm 2W 1%        L-19-02
+41     L-20-01         L-20-01        22  232 Ohm 2W 1%        L-20-01
+42     L-20-02         L-20-02        23  232 Ohm 2W 1%        L-20-02
+43     L-20-03         L-20-03        24  232 Ohm 2W 1%        L-20-03
+44     L-20-04         L-20-04        25  232 Ohm 2W 1%        L-20-04
+45     L-22-01         L-22-01        26  200 Ohm 5W 1%        L-22-01
+46     L-22-01         L-22-01        27  200 Ohm 5W 1%        L-22-02
+47     L-23-01         L-23-01        28 RELAY + JUMPER        L-23-01
+48     L-23-02         L-23-02        29 RELAY + JUMPER        L-23-02
+49     DAC to GAL      DAC to GAL        30  165 Ohm 5W 1%        L-24-01
+50     DAC to UUT      DAC to UUT        31  165 Ohm 5W 1%        L-24-02
+51     L-24-03         L-24-03        32  165 Ohm 5W 1%        L-24-03
+52     A-J2/24-42      A-J2/24-42     130043.24 Ohm 25W 1%        L-25-01
+53     L-Spare         L-Spare                    SPARE
+54     L-Spare         L-Spare                    SPARE
+55     L-Spare         L-Spare                    SPARE
+56     L-Spare         L-Spare                    SPARE
+57     L-Spare         L-Spare                    SPARE
+58     L-Spare         L-Spare                    SPARE
+59     L-Spare         L-Spare                    SPARE
+60     L-Spare         L-Spare                    SPARE
+61     **********      **************************************************
+62     DIO             DIO
+63     A-J1/01         A-J1/01         1        ERST TV      DIO-01-01
+64     A-J1/02         A-J1/02         2          EN-EZ      DIO-01-02
+65     A-J1/03         A-J1/03         3   GUN FIRE CMD      DIO-01-03
+66     A-J2/19         A-J2/19         4        MAT OUT      DIO-01-04
+67     A-J2/52         A-J2/52         5     AT BIT OUT      DIO-01-05
+68     A-J4/34         A-J4/34         6RNG_WHL_IN_LIMI      DIO-01-06
+69     A-J2/43         A-J2/43         7COMP FIRE PULSE      DIO-01-07
+70     A-J3/30         A-J3/30         8        AZ.B.UP      DIO-01-08
+71     A-J3/31         A-J3/31         9        EL.B.UP      DIO-01-09
+72     A-J4/06         A-J4/06        10  ON/OFF (REEL)      DIO-01-10
+73     A-J4/24         A-J4/24        11            SET      DIO-01-11
+74     A-J5/09         A-J5/09        12  BIG_IND LMP/2      DIO-01-12
+75     A-J6/15         A-J6/15        13RL FIRE PLS TRN      DIO-01-13
+76     A-J6/19         A-J6/19        14    P.BIT DRIVE      DIO-01-14
+77     A-J6/45         A-J6/45        15R.BIT RIGHT BNK      DIO-01-15
+78     A-J6/46         A-J6/46        16         STRART      DIO-01-16
+79     A-J2/36         A-J2/36        17         INSPR8      DIO-01-17
+80     DIO-01-18       DIO-01-18        18              -      DIO-01-18
+81     DIO-01-19       DIO-01-19        19              -      DIO-01-19
+82     DIO-01-20       DIO-01-20        20              -      DIO-01-20
+83     A-J2/09         A-J2/09        21    INLOCK COMN      DIO-01-21
+84     A-J2/13         A-J2/13        22     LRF INLOCK      DIO-01-22
+85     A-J2/16         A-J2/16        23      LI INLOCK      DIO-01-23
+86     A-J2/18         A-J2/18        24     AT BIT INT      DIO-01-24
+87     A-J2/20         A-J2/20        25         MAT IN      DIO-01-25
+88     A-J2/23         A-J2/23        26     DIA INLOCK      DIO-01-26
+89     A-J2/30         A-J2/30        27     INLOCK GUN      DIO-01-27
+90     A-J2/34         A-J2/34        28      AT BIT IN      DIO-01-28
+91     A-J2/44         A-J2/44        29  YASLAT INLOCK      DIO-01-29
+92     A-J2/49         A-J2/49        30FL SEL REL IDNT      DIO-01-30
+93     A-J2/56         A-J2/56        31SHIELD REL IDNT      DIO-01-31
+94     A-J3/17         A-J3/17        32      AZ.SWITCH      DIO-01-32
+95     A-J3/18         A-J3/18        33      EL.SWITCH      DIO-01-33
+96     A-J3/43         A-J3/43        34HEAD MIRROR INT      DIO-01-34
+97     A-J4/07         A-J4/07        35GEAR DISCONNECT      DIO-01-35
+98     A-J4/19         A-J4/19        36       EXISTING      DIO-01-36
+99     A-J4/25         A-J4/25        37   OVER CURRENT      DIO-01-37
+100    A-J5/73         A-J5/73        38            702      DIO-01-38
+101    A-J5/13         A-J5/13        39     INDEX_ON/2      DIO-01-39
+102    A-J5/20         A-J5/20        40    INDEX_OFF/2      DIO-01-40
+103    A-J5/23         A-J5/23        73    CEU INTLOCK      DIO-01-41
+104    A-J5/63         A-J5/63        74SPARE9(ON HEBR)      DIO-01-42
+105    A-J5/74         A-J5/74        75             LL      DIO-01-43
+106    A-J5/76         A-J5/76        76 SPARE(ON HEBR)      DIO-01-44
+107    A-J5/83         A-J5/83        77       BODY BIT      DIO-01-45
+108    A-J5/85         A-J5/85        78           512A      DIO-01-46
+109    A-J5/94         A-J5/94        79          SPARE      DIO-01-47
+110    A-J5/95         A-J5/95        80    (ON HEBREW)      DIO-01-48
+111    A-J5/96         A-J5/96        81    (ON HEBREW)      DIO-01-49
+112    A-J5/99         A-J5/99        82      704(DOWN)      DIO-01-50
+113    A-J6/09         A-J6/09        83    ZIZ INTLOCK      DIO-01-51
+114    A-J6/24         A-J6/24        84VER SNS INTLOCK      DIO-01-52
+115    A-J6/31         A-J6/31        85        P.READY      DIO-01-53
+116    A-J6/34         A-J6/34        86        MET INT      DIO-01-54
+117    A-J6/39         A-J6/39        87        R.READY      DIO-01-55
+118    A-J1/04         A-J1/04        88  DSP SYNC/BEOF      DIO-01-56
+119    A-J1/10         A-J1/10        89 TRACKED/LOCKED      DIO-01-57
+120    DIO-01-58       DIO-01-58        90                     DIO-01-58
+121    DIO-01-59       DIO-01-59        91                     DIO-01-59
+122    DIO-01-60       DIO-01-60        92                     DIO-01-60
+123    DIO-01-61       DIO-01-61        93                     DIO-01-61
+124    DIO-01-62       DIO-01-62        94                     DIO-01-62
+125    SET A           SET A        97                     DIO-01-63
+126    DIO-01-64       DIO-01-64        98                     DIO-01-64
+127    DIO-01-65       DIO-01-65        99                     DIO-01-65
+128    A-J1/52DIO      A-J1/52DIO       100                     DIO-01-66
+129    SET Q           SET Q       101                     DIO-01-67
+130    DIO-01-68       DIO-01-68       102                     DIO-01-68
+131    DIO-01-69       DIO-01-69       103                     DIO-01-69
+132    DIO-01-70       DIO-01-70       104                     DIO-01-70
+133    DIO-01-71       DIO-01-71       105                     DIO-01-71
+134    DIO-01-72       DIO-01-72       106                     DIO-01-72
+135    DIO-01-73       DIO-01-73       107                     DIO-01-73
+136    A-J2/11DIO      A-J2/11DIO       108FIRE SELECT REL      DIO-01-74
+137    A-J6/47         A-J6/47       109    P.BIT CLIMB      DIO-01-75
+138    A-J6/48         A-J6/48       110 PITCH EREC OUT      DIO-01-76
+139    A-J6/50         A-J6/50       111R.BIT LEFT BANK      DIO-01-77
+140    A-J6/53         A-J6/53       112  ROLL EREC OUT      DIO-01-78
+141    DIO-01-79       DIO-01-79       197                     DIO-01-79
+142    DIO-01-80       DIO-01-80       198                     DIO-01-80
+143    A-J9/21         A-J9/21       199   COMS_REQ2RD~      DIO-01-81
+144    A-J9/24         A-J9/24       200RESET~CCPU_COMS      DIO-01-82
+145    A-J9/23         A-J9/23       201                     DIO-01-83
+146    COMS:TX EN      COMS:TX EN       202                     DIO-01-84
+147    COMS:RX EN      COMS:RX EN       203                     DIO-01-85
+148    **********      **********       ***               ***************
+149    A-J1/41         A-J1/41        41           ????      DIO-02-01
+150    A-J1/55         A-J1/55        42           ????      DIO-02-02
+151    A-J6/55         A-J6/55        43       SPEED-HI      DIO-02-03
+152    DIO-O2-04       DIO-O2-04        44                     DIO-02-04
+153    A-J2/02         A-J2/02        45          READY      DIO-02-05
+154    A-J2/03         A-J2/03        46            MRS      DIO-02-06
+155    A-J2/05         A-J2/05        47           FAIL      DIO-02-07
+156    A-J2/08         A-J2/08        48           BRAK      DIO-02-08
+157    A-J5/70         A-J5/70        49     MASTER GAL      DIO-02-09
+158    K1(CARD)        K1(CARD)        50                     DIO-02-10
+159    K2(CARD)        K2(CARD)        51                     DIO-02-11
+160    K3(CARD)        K3(CARD)        52                     DIO-02-12
+161    DIO-O2-13       DIO-O2-13        53                     DIO-02-13
+162    DIO-O2-14       DIO-O2-14        54                     DIO-02-14
+163    DIO-O2-15       DIO-O2-15        55                     DIO-02-15
+164    DIO-O2-16       DIO-O2-16        56                     DIO-02-16
+165    DIO-O2-17       DIO-O2-17        57                     DIO-02-17
+166    DIO-O2-18       DIO-O2-18        58                     DIO-02-18
+167    DIO-O2-19       DIO-O2-19        59                     DIO-02-19
+168    DIO-O2-20       DIO-O2-20        60                     DIO-02-20
+169    DIO-O2-21       DIO-O2-21        61                     DIO-02-21
+170    DIO-O2-22       DIO-O2-22        62                     DIO-02-22
+171    DIO-O2-23       DIO-O2-23        63                     DIO-02-23
+172    DIO-O2-24       DIO-O2-24        64                     DIO-02-24
+173    **********      **********       ***               ***************
+174    A-J4/05         A-J4/05       113     DISCONNECT      DIO-03-01
+175    A-J5/77         A-J5/77       114 BAZ CONTROL ON      DIO-03-02
+176    A-J5/66         A-J5/66       115  EL BAL SIG ON      DIO-03-03
+177    A-J5/75         A-J5/75       116  TR BAL SIG ON      DIO-03-04
+178    DIO-03-05       DIO-03-05       117                     DIO-03-05
+179    DIO-03-06       DIO-03-06       118                     DIO-03-06
+180    DIO-03-07       DIO-03-07       119                     DIO-03-07
+181    DIO-03-08       DIO-03-08       120                     DIO-03-08
+182    A-J9/22         A-J9/22       121     COMS_GATE~      DIO-03-09
+183    DIO-03-10       DIO-03-10       122                     DIO-03-10
+184    DIO-03-11       DIO-03-11       123                     DIO-03-11
+185    DIO-03-12       DIO-03-12       124                     DIO-03-12
+186    DIO-03-13       DIO-03-13       125                     DIO-03-13
+187    DIO-03-14       DIO-03-14       126                     DIO-03-14
+188    DIO-03-15       DIO-03-15       127                     DIO-03-15
+189    DIO-03-16       DIO-03-16       128                     DIO-03-16
+190    DIO-03-17       DIO-03-17       129                     DIO-03-17
+191    DIO-03-18       DIO-03-18       130                     DIO-03-18
+192    DIO-03-19       DIO-03-19       131                     DIO-03-19
+193    DIO-03-20       DIO-03-20       132                     DIO-03-20
+194    DIO-03-21       DIO-03-21       133                     DIO-03-21
+195    DIO-03-22       DIO-03-22       134                     DIO-03-22
+196    DIO-03-23       DIO-03-23       135                     DIO-03-23
+197    DIO-03-24       DIO-03-24       136                     DIO-03-24
+198    DIO-03-25       DIO-03-25       145                     DIO-03-25
+199    DIO-03-26       DIO-03-26       146                     DIO-03-26
+200    DIO-03-27       DIO-03-27       147                     DIO-03-27
+201    DIO-03-28       DIO-03-28       148                     DIO-03-28
+202    DIO-03-29       DIO-03-29       149                     DIO-03-29
+203    DIO-03-30       DIO-03-30       150                     DIO-03-30
+204    DIO-03-31       DIO-03-31       151                     DIO-03-31
+205    DIO-03-32       DIO-03-32       152                     DIO-03-32
+206    DIO-03-33       DIO-03-33       153                     DIO-03-33
+207    DIO-03-34       DIO-03-34       154                     DIO-03-34
+208    DIO-03-35       DIO-03-35       155                     DIO-03-35
+209    DIO-03-36       DIO-03-36       156                     DIO-03-36
+210    DIO-03-37       DIO-03-37       157                     DIO-03-37
+211    DIO-03-38       DIO-03-38       158                     DIO-03-38
+212    DIO-03-39       DIO-03-39       159                     DIO-03-39
+213    DIO-03-40       DIO-03-40       160                     DIO-03-40
+214    DIO-03-41       DIO-03-41       161                     DIO-03-41
+215    DIO-03-42       DIO-03-42       162                     DIO-03-42
+216    DIO-03-43       DIO-03-43       163                     DIO-03-43
+217    DIO-03-44       DIO-03-44       164                     DIO-03-44
+218    DIO-03-45       DIO-03-45       165                     DIO-03-45
+219    DIO-03-46       DIO-03-46       166                     DIO-03-46
+220    DIO-03-47       DIO-03-47       167                     DIO-03-47
+221    DIO-03-48       DIO-03-48       168                     DIO-03-48
+222    DIO-03-49       DIO-03-49       169                     DIO-03-49
+223    DIO-03-50       DIO-03-50       170                     DIO-03-50
+224    DIO-03-51       DIO-03-51       171                     DIO-03-51
+225    DIO-03-52       DIO-03-52       172                     DIO-03-52
+226    DIO-03-53       DIO-03-53       173                     DIO-03-53
+227    DIO-03-54       DIO-03-54       174                     DIO-03-54
+228    DIO-03-55       DIO-03-55       175                     DIO-03-55
+229    DIO-03-56       DIO-03-56       176                     DIO-03-56
+230    DIO-03-57       DIO-03-57       177                     DIO-03-57
+231    DIO-03-58       DIO-03-58       178                     DIO-03-58
+232    DIO-03-59       DIO-03-59       179                     DIO-03-59
+233    DIO-03-60       DIO-03-60       180                     DIO-03-60
+234    DIO-03-61       DIO-03-61       181                     DIO-03-61
+235    DIO-03-62       DIO-03-62       182                     DIO-03-62
+236    DIO-03-63       DIO-03-63       183                     DIO-03-63
+237    DIO-03-64       DIO-03-64       184                     DIO-03-64
+238    DIO-03-65       DIO-03-65       185                     DIO-03-65
+239    DIO-03-66       DIO-03-66       186                     DIO-03-66
+240    DIO-03-67       DIO-03-67       187                     DIO-03-67
+241    DIO-03-68       DIO-03-68       188                     DIO-03-68
+242    DIO-03-69       DIO-03-69       189                     DIO-03-69
+243    DIO-03-70       DIO-03-70       190                     DIO-03-70
+244    DIO-03-71       DIO-03-71       191                     DIO-03-71
+245    DIO-03-72       DIO-03-72       192                     DIO-03-72
+246    -               -
+247    **********      **************************************************
+248    POWER           POWER           POWER SUPPLYES
+249    PS-01-K11       PS-01-K11     13054  PROGRAMMED PS PS-01   ON/OFF
+250    PS-01-K12       PS-01-K12     13070  PROGRAMMED PS PS-01 HI<-->LO
+251    PS-01-K13       PS-01-K13     13086  PROGRAMMED PSPS-01 HI on/off
+252    PS-01-K14       PS-01-K14     13102  PROGRAMMED PSPS-01 LO on/off
+253    PS-01-K15       PS-01-K15     13118  PROGRAMMED PSPS-01 GPATE-GND
+254    +5V(PS-02)      +5V(PS-02)     13116            +5V          PS-02
+255    -15V/PS-03      -15V/PS-03     13022           -15V          PS-03
+256    +15V/PS-04      +15V/PS-04     13006           +15V          PS-04
+257    +8.6VDC         +8.6VDC     13038        +8.6VDC          PS-05
+258    8.4VAC          8.4VAC      3031   8.4VAC; 0.2A          PS-07
+259                    60          400HZ
+260    +10V REF        +10V REF         1       +10V REF          PS-08
+261    -10V REF        -10V REF         2       -10V REF          PS-09
+262    ***             ***
+263    26VAC HI        26VAC HI      3028   26VAC; 4.5VA          RO-03
+264    26VAC LO        26VAC LO      3029          400HZ
+265                    **********MEAS BY CON_MAT***************
+266    PS-01-INT       PS-01-INT     11076MEAS BEFORE MAT          PS-01
+267    PS-02-INT       PS-02-INT     11012MEAS BEFORE MAT          PS-02
+268    PS-03-INT       PS-03-INT     11044MEAS BEFORE MAT          PS-03
+269    PS-04-INT       PS-04-INT     11028MEAS BEFORE MAT          PS-04
+270    +8.6V-INT1      +8.6V-INT1     11060MEAS CURRENT BY          PS-05
+271    +8.6V-INT2      +8.6V-INT2     11094INTERNAL RESIST
+272    PS-07           PS-07     11092MEAS BEFORE MAT          PS-07
+273    -               -
+274    +5VD-INT        +5VD-INT  00011014MEAS BEFORE MAT        RADA PS
+275    +5VR-INT        +5VR-INT  00011030MEAS BEFORE MAT        RADA PS
+276    +15V-INT        +15V-INT  00011046MEAS BEFORE MAT        RADA PS
+277    -15V-INT        -15V-INT  00011062MEAS BEFORE MAT        RADA PS
+278    +28VR-INT       +28VR-INT  00011078MEAS BEFORE MAT        RADA PS
+279    DOUT            DOUT****************************************
+280    A-J5/15         A-J5/15     12000   INDBAZ SPA/1     DOUT-01-01
+281    A-J5/24         A-J5/24     12016           625D     DOUT-01-02
+282    A-J5/52         A-J5/52     12032           625C     DOUT-01-03
+283    A-J6/52         A-J6/52     12048PS-01 (0 - 40V)     DOUT-01-04
+284    A-J6/54         A-J6/54     12064        REVERSE     DOUT-01-05
+285    A-J5/12         A-J5/12     12080MATAZ(INT- 3A80     DOUT-01-06
+286    DOUT-01-07      DOUT-01-07     12096PS-01 (0 - 40V)     DOUT-01-07
+287    DOUT-01-08      DOUT-01-08     12112PS-01 (0 - 40V)     DOUT-01-08
+288    DOUT-01-09      DOUT-01-09     12002PS-01 (0 - 40V)     DOUT-01-09
+289    DOUT-01-10      DOUT-01-10     12018PS-01 (0 - 40V)     DOUT-01-10
+290    ***             ***
+291    DOUT-02-01      DOUT-02-01     12035   PS-04 (+15V)     DOUT-02-01
+292    DOUT-02-02      DOUT-02-02     12051   PS-04 (+15V)     DOUT-02-02
+293    DOUT-02-03      DOUT-02-03     12067   PS-04 (+15V)     DOUT-02-03
+294    DOUT-02-04      DOUT-02-04     12083   PS-04 (+15V)     DOUT-02-04
+295    ***             ***
+296    DOUT-03-01      DOUT-03-01         1   PS-04 (+15V)     DOUT-03-01
+297    DOUT-03-02      DOUT-03-02         2   PS-04 (+15V)     DOUT-03-02
+298    DOUT-03-03      DOUT-03-03         3   PS-04 (+15V)     DOUT-03-03
+299    DOUT-03-04      DOUT-03-04         4   PS-04 (+15V)     DOUT-03-04
+300    ***             ***
+301    DOUT-04-01      DOUT-04-01      4000    PS-02 (+5V)     DOUT-04-01
+302    DOUT-04-02      DOUT-04-02      4001    PS-02 (+5V)     DOUT-04-02
+303    ***             ***
+304    A-J6/14         A-J6/14     13008REAL FIRE PULSE     DOUT-05-01
+305    DOUT-05-02      DOUT-05-02     13024PS-01 (0 - 40V)     DOUT-05-02
+306    DOUT-05-03      DOUT-05-03     13040PS-01 (0 - 40V)     DOUT-05-03
+307    DOUT-05-04      DOUT-05-04     13056PS-01 (0 - 40V)     DOUT-05-04
+308    DOUT-05-05      DOUT-05-05     13072PS-01 (0 - 40V)     DOUT-05-05
+309    ***             ***
+310    DOUT-06-01      DOUT-06-01       ???    PS-02 (+5V)     DOUT-06-01
+311    DOUT-06-02      DOUT-06-02       ???    PS-02 (+5V)     DOUT-06-01
+312    ***             ***
+313    A-GND           A-GND         2  ANALOG GROUND          A-GND
+314    D-GND           D-GND         3 DIGITAL GROUND          D-GND
+315    -               -
+316    -               -
+317    -               -
+318    **********      **************************************************
+319    SR              SR
+320    A-J2/54(SR      A-J2/54(SR      1000      BAT SENSE       SR-01-01
+321    A-J2/55(SR      A-J2/55(SR      1001 POWER ON SENSE       SR-01-02
+322    A+:CON/DIS      A+:CON/DIS      1002   RELAY I≤0.1A       SR-01-03
+323    A+ to DAC       A+ to DAC      1003   RELAY I≤0.1A       SR-01-04
+324    A-:CON/DIS      A-:CON/DIS      1004   RELAY I≤0.1A       SR-01-05
+325    A- to DAC       A- to DAC      1005   RELAY I≤0.1A       SR-01-06
+326    B+ to DAC       B+ to DAC      1006   RELAY I≤0.1A       SR-01-07
+327    B+:CON/DIS      B+:CON/DIS      1007   RELAY I≤0.1A       SR-01-08
+328    B- to DAC       B- to DAC      1008   RELAY I≤0.1A       SR-01-09
+329    B-:CON/DIS      B-:CON/DIS      1009   RELAY I≤0.1A       SR-01-10
+330    A- of UUT       A- of UUT      1010   RELAY I≤0.1A       SR-01-11
+331    A+ of UUT       A+ of UUT      1011   RELAY I≤0.1A       SR-01-12
+332    B- of UUT       B- of UUT      1012   RELAY I≤0.1A       SR-01-13
+333    B+ of UUT       B+ of UUT      1013   RELAY I≤0.1A       SR-01-14
+334    A-J5/02(SR      A-J5/02(SR      1014      RS422: A+       SR-01-15
+335    A-J5/19(SR      A-J5/19(SR      1015      RS422: A-       SR-01-16
+336    A-J9/05(SR      A-J9/05(SR      1016  RS422: SET A+       SR-01-17
+337    A-J9/06(SR      A-J9/06(SR      1017  RS422: SET A-       SR-01-18
+338    A-J5/71(SR      A-J5/71(SR      1018  RS422: SET Q+       SR-01-19
+339    A-J5/72(SR      A-J5/72(SR      1019  RS422: SET Q-       SR-01-20
+340    A-J5/29(SR      A-J5/29(SR      1020  RS422: SET B+       SR-01-21
+341    A-J5/59(SR      A-J5/59(SR      1021  RS422: SET B-       SR-01-22
+342    A-J3/81.3       A-J3/81.3      1022      GYRO TEMP       SR-01-23
+343    A-J1/05(SR      A-J1/05(SR      1023      RXDB_SPU2       SR-01-24
+344    A-J1/28(SR      A-J1/28(SR      1024         RXDA_2       SR-01-25
+345    A-J7/33(SR      A-J7/33(SR      1025         RXDA_1       SR-01-26
+346    A-J1/20(SR      A-J1/20(SR      1026      TXDB_CPU2       SR-01-27
+347    A-J1/27(SR      A-J1/27(SR      1027         TXDB_2       SR-01-28
+348    A-J7/47(SR      A-J7/47(SR      1028         TXDB_1       SR-01-29
+349    SR:A-J1/40      SR:A-J1/40      1029         SDLC +       SR-01-30
+350    SR:A-J1/47      SR:A-J1/47      1030         SDLC -       SR-01-31
+351    A-J2/25-40      A-J2/25-40      1031SYS ON/OFF SWIT       SR-01-32
+352    A-J2/21(SR      A-J2/21(SR      1032         LOADER       SR-01-33
+353    A-J2/58(SR      A-J2/58(SR      1033CMP FIRE PLS RT       SR-01-34
+354    A-J2/60(SR      A-J2/60(SR      1034     COMMON OUT       SR-01-35
+355    A-J4/04(SR      A-J4/04(SR      2000   EM HANDLE SW       SR-01-36
+356    A-J5/22(SR      A-J5/22(SR      2001     ZERO SW IN       SR-01-37
+357    A-J5/46(SR      A-J5/46(SR      2002      SPARE(UP)       SR-01-38
+358    A-J5/64(SR      A-J5/64(SR      2003       KOAH GND       SR-01-39
+359    A-J5/82(SR      A-J5/82(SR      2004        G CLOCK       SR-01-40
+360    A-J5/92(SR      A-J5/92(SR      2005        C CLOCK       SR-01-41
+361    A-J6/51(SR      A-J6/51(SR      2006  SPEED INTLOCK       SR-01-42
+362    A-J7/17(SR      A-J7/17(SR      2007   TEST INTLOCK       SR-01-43
+363    A-J7/21(SR      A-J7/21(SR      2008     LOAD_RUN_1       SR-01-44
+364    A-J7/22(SR      A-J7/22(SR      2009     LOAD_RUN_2       SR-01-45
+365    A-J2/51(SR      A-J2/51(SR      2010             MR       SR-01-46
+366    A-J2/59(SR      A-J2/59(SR      2011             DP       SR-01-47
+367    A-J5/32(SR      A-J5/32(SR      2012   EL HANDLE ON       SR-01-48
+368    A-J5/42(SR      A-J5/42(SR      2013 TRAV HANDLE ON       SR-01-49
+369    A-J5/45(SR      A-J5/45(SR      2014    SLAVE SPARE       SR-01-50
+370    A-J5/49(SR      A-J5/49(SR      2015      STAT/MOVE       SR-01-51
+371    A-J5/50(SR      A-J5/50(SR      2016      CLUTCH EL       SR-01-52
+372    A-J5/54(SR      A-J5/54(SR      2017       S PAL SW       SR-01-53
+373    A-J5/55(SR      A-J5/55(SR      2018          SPARE       SR-01-54
+374    A-J5/86(SR      A-J5/86(SR      2019  DEC CLEARANCE       SR-01-55
+375    A-J5/91(SR      A-J5/91(SR      2020      CLUTCH AZ       SR-01-56
+376    A-J9/01(SR      A-J9/01(SR      2021          26VAC       SR-01-57
+377    A-J9/02(SR      A-J9/02(SR      2022      26VAC RTN       SR-01-58
+378    J9/32 (SR)      J9/32 (SR)      2023  MIRR TACHO LO       SR-01-59
+379    J9/30 (SR)      J9/30 (SR)      2024  GYRO GAL.Y.EL       SR-01-60
+380    COMS_D:TX       COMS_D:TX      2025                      SR-01-61
+381    A-J3/90;80      A-J3/90;80      2026        PO.X.EL       SR-01-62
+382    A-J3/97;80      A-J3/97;80      2027        PO.Y.AZ       SR-01-63
+383    A-J5/80(SR      A-J5/80(SR      2028   RELAY I≤0.1A       SR-01-64
+384    A-J3/81.1       A-J3/81.1      2029      GYRO TEMP       SR-01-65
+385    A-J3/81.2       A-J3/81.2      2030      GYRO TEMP       SR-01-66
+386    SR-02           SR-02*************************            ***
+387    A-J3/02-03      A-J3/02-03     13020    EL.MOTOR HI       SR-02-01
+388    A-J3/24-45      A-J3/24-45     13036    AZ.MOTOR HI       SR-02-02
+389    A-J5/87(SR      A-J5/87(SR     13052    RELAY I≤10A       SR-02-03
+390    A-J3/97(SR      A-J3/97(SR     13068    RELAY I≤10A       SR-02-04
+391    OUT to GND      OUT to GND     13084    RELAY I≤10A       SR-02-05
+392    COMS_D:RX       COMS_D:RX     13100    RELAY I≤10A       SR-02-06
+393    **********      **************************************************
+394    LD              LD
+395    A-J5/02;19      A-J5/02;19         1   RS-422: CH A       LD-01-01
+396    LD-01-02        LD-01-02         2AS RS-422 TRANS       LD-01-02
+397    LD-01-03        LD-01-03         3AS RS-422 TRANS       LD-01-03
+398    A-J5/29;59      A-J5/29;59         4   RS-422: CH B       LD-01-04
+399    LD-01-05        LD-01-05         5AS RS-422 TRANS       LD-01-05
+400    LD-01-06        LD-01-06         6AS RS-422 TRANS       LD-01-06
+401    LD-01-07        LD-01-07         7AS RS-422 TRANS       LD-01-07
+402    LD-01-08        LD-01-08         8AS RS-422 TRANS       LD-01-08
+403    LD-01-09        LD-01-09         9AS RS-422 TRANS       LD-01-09
+404    **********      **************************************************
+405    -               -
+406    -               -
+407    -               -
+408    -               -
+409    -               -
+410    -               -
+411    **********      **************************************************
+412    AO              AO                      DAC
+413    DAC(GAL)        DAC(GAL)         1  ±16V;14 BITS;AO-01-01:DAC DC
+414    DAC(UUT)        DAC(UUT)         2  ±16V;14 BITS;AO-01-02:DAC DC
+415    A-J4/20         A-J4/20         3   POS.FEEDBACKAO-01-03:DAC DC
+416    A-J4/21         A-J4/21         4POS.FEEDBACK RTAO-01-04:DAC DC
+417    A-J4/23         A-J4/23         5        POS.ERRAO-01-05:DAC DC
+418    A-J4/22         A-J4/22         6    POS.ERR TRNAO-01-06:DAC DC
+419    A-J4/30         A-J4/30         7       M_CURR_SAO-01-07:DAC DC
+420    A-J5/44         A-J5/44         8   GUN TACHO ELAO-01-08:DAC DC
+421    A-J5/34         A-J5/34         9GUN TACHO EL RTAO-01-09:DAC DC
+422    A-J5/47         A-J5/47        10       TACHO AZAO-01-10:DAC DC
+423    A-J5/37         A-J5/37        11   TACHO AZ RTNAO-01-11:DAC DC
+424    A-J5/39         A-J5/39        12      EL.HANDLEAO-01-12:DAC DC
+425    A-J5/38         A-J5/38        13  EL.HANDLE RTNAO-01-13:DAC DC
+426    A-J5/40         A-J5/40        14 FF GYRO TARGETAO-01-14:DAC DC
+427    A-J5/41         A-J5/41        15FF GYRO TRG RTNAO-01-15:DAC DC
+428    A-J5/80         A-J5/80        16    GUN GYRO AZAO-01-16:DAC DC
+429    A-J5/87         A-J5/87        17    GUN GYRO ELAO-01-17:DAC DC
+430    A-J5/90         A-J5/90        18      AZ.HANDLEAO-01-18:DAC DC
+431    A-J5/97         A-J5/97        19  AZ.HANDLE RTNAO-01-19:DAC DC
+432    A-J6/42         A-J6/42        20          PRESSAO-01-20:DAC DC
+433    A-J6/01         A-J6/01        21      PRESS RTNAO-01-21:DAC DC
+434    A-J6/43         A-J6/43        22           TEMPAO-01-22:DAC DC
+435    A-J6/02         A-J6/02        23       TEMP RTNAO-01-23:DAC DC
+436    A-J7/10         A-J7/10        24TEST MIR POS AZAO-01-24:DAC DC
+437    A-J7/12         A-J7/12        25T MIR POS AZ RTAO-01-25:DAC DC
+438    A-J9/25         A-J9/25        26  COM VEL IN ELAO-01-26:DAC DC
+439    A-J9/26         A-J9/26        27C VEL IN EL RTNAO-01-27:DAC DC
+440    A-J9/27         A-J9/27        28    C VEL IN AZAO-01-28:DAC DC
+441    A-J9/28         A-J9/28        29C VEL IN AZ RTNAO-01-29:DAC DC
+442    SPI1/SERVO      SPI1/SERVO        30   X TORQ LO AZAO-01-30:DAC DC
+443    A-J9/05:06      A-J9/05:06        31   X TORQ LO ELAO-01-31:DAC DC
+444    A-J3/28         A-J3/28        32EL SOL CURR INDAO-01-32:DAC DC
+445    AO-02           AO-02*************************            ***
+446    A-J3/29         A-J3/29        33AZ SOL CURR INDAO-02-01:DAC DC
+447    for MUXS_2      for MUXS_2        34  ±32V;14 BITS;AO-02-02:DAC DC
+448    for MUXT_2      for MUXT_2        35  ±32V;14 BITS;AO-02-03:DAC DC
+449    for MUXU_2      for MUXU_2        36  ±32V;14 BITS;AO-02-04:DAC DC
+450    for MUXV_2      for MUXV_2        37  ±32V;14 BITS;AO-02-05:DAC DC
+451    A-J5/48         A-J5/48        38  ±32V;14 BITS;AO-02-06:DAC DC
+452    A-J5/60         A-J5/60        39  ±32V;14 BITS;AO-02-07:DAC DC
+453    AO-02-08        AO-02-08        40  ±32V;14 BITS;AO-02-08:DAC DC
+454    AO-02-09        AO-02-09        41  ±32V;14 BITS;AO-02-08:DAC DC
+455    AO-02-10        AO-02-10        42  ±32V;14 BITS;AO-02-10:DAC DC
+456    AO-02-11        AO-02-11        43  ±32V;14 BITS;AO-02-11:DAC DC
+457    AO-02-12        AO-02-12        44  ±32V;14 BITS;AO-02-12:DAC DC
+458    AO-02-13        AO-02-13        45  ±32V;14 BITS;AO-02-13:DAC DC
+459    AO-02-14        AO-02-14        46  ±32V;14 BITS;AO-02-14:DAC DC
+460    AO-02-15        AO-02-15        47  ±32V;14 BITS;AO-02-15:DAC DC
+461    ***             ****************************            ***
+462    AO-03           AO-03        48-16/+40V;14BITS AO-03 (DAC DC)
+463    ***             ****************************            ***
+464    AO-04(ac)       AO-04(ac)       ???0÷3.5VAC;12BITS AO-04 (DAC AC)
+465    -               -            0.5HZ ÷ 10KHZ
+466    **********      **************************************************
+467    OPENC           OPENC
+468    A-J9/18         A-J9/18       193 OPEN COLLECTOR    OPENC-01-01
+469    A-J9/19         A-J9/19       194 OPEN COLLECTOR    OPENC-01-02
+470    A-J5/33         A-J5/33       195 OPEN COLLECTOR    OPENC-01-03
+471    OPENC-4         OPENC-4       196 OPEN COLLECTOR    OPENC-01-04
+472    **********      **************************************************
+473    -               -
+474    -               -
+475    -               -
+476    -               -
+477    -               -
+478    -               -
+479    -               -
+480    -               -
+481    -               -
+482    -               -
+483    -               -
+484    **********      **************************************************
+485    BUS             BUS                   BUS 86
+486    -               -
+487    request         request         0  REQUST 86 BUS      REQUST-86
+488    release         release         1 RELEASE 86 BUS     RELEASE-86
+489    -               -
+490    -               -
+491    -               -
+492    **********      **************************************************
+493    -               -                   MATRIX
+494    MAT             MAT
+495    A-J8/A;B +      A-J8/A;B +      6000           +24VMAT-1*****J1-08
+496    A-J8/C;D        A-J8/C;D      6016        GND 24VMAT-2     J1-08
+497    A-J3/01         A-J3/01      6032            +5VMAT-3     J1-08
+498    A-J3/25GND      A-J3/25GND      6048        GND +5VMAT-4     J1-08
+499    A-J6/40         A-J6/40      6064            +5VMAT-5     J1-08
+500    A-J6/32GND      A-J6/32GND      6080        GND +5VMAT-6     J1-08
+501    A-J2/27         A-J2/27      6096            +5VMAT-7     J1-08
+502    A-J2/28GND      A-J2/28GND      6112        GND +5VMAT-8     J1-08
+503    A-J3/15         A-J3/15      6002           +15VMAT-9     J1-08
+504    A-J3/07GND      A-J3/07GND      6018       GND ±15VMAT-10    J1-08
+505    A-J3/06         A-J3/06      6034           -15VMAT-11    J1-08
+506    A-J4/02         A-J4/02      6050           +15VMAT-12    J1-08
+507    A-J4/16GND      A-J4/16GND      6066       GND ±15VMAT-13    J1-08
+508    A-J4/03         A-J4/03      6082           -15VMAT-14    J1-08
+509    A-J6/10         A-J6/10      6098           +15VMAT-15    J1-08
+510    A-J6/17GND      A-J6/17GND      6114       GND ±15VMAT-16    J1-08
+511    A-J6/04         A-J6/04      6004           -15VMAT-17    J1-08
+512    A-J6/18GND      A-J6/18GND      6020       GND -15VMAT-18    J1-08
+513    A-J2/24         A-J2/24      6036          +8.6VMAT-19    J1-08
+514    A-J2/42GND      A-J2/42GND      6052         8V RTNMAT-20    J1-08
+515    A-J2/33         A-J2/33      6068          +8.6VMAT-21    J1-08
+516    A-J2/50GND      A-J2/50GND      6084         8V RTNMAT-22    J1-08
+517    A-J6/05         A-J6/05      6100   +10V(METEOR)MAT-23    J1-08
+518    A-J4/26         A-J4/26      6116           +10VMAT-24    J1-08
+519    A-J4/28GND      A-J4/28GND      6006 SUPER ELEV. RTMAT-25    J1-08
+520    A-J4/27         A-J4/27      6022           -10VMAT-26    J1-08
+521    A-J3/46         A-J3/46      6038          26VACMAT-27    J1-08
+522    A-J3/37RET      A-J3/37RET      6054      26VAC RETMAT-28    J1-08
+523    A-J3/47         A-J3/47      6070          26VACMAT-29    J1-08
+524    A-J3/35RET      A-J3/35RET      6086      26VAC RETMAT-30    J1-08
+525    A-J3/48         A-J3/48      6102          26VACMAT-31    J1-08
+526    A-J3/36RET      A-J3/36RET      6118      26VAC RETMAT-32    J1-08
+527    A-J2/01         A-J2/01      6008     +24V SARUGMAT-33    J1-08
+528    A-J2/10GND      A-J2/10GND      6024  GND 24V SARUGMAT-34    J1-08
+529    A-J2/17         A-J2/17      6040      +24V LAMPMAT-35    J1-08
+530    A-J2/53         A-J2/53      6056        +24V PSMAT-36    J1-08
+531    A-J2/04GND      A-J2/04GND      6072   24V LAMP RETMAT-37    J1-08
+532    A-J3/91         A-J3/91      6088           +28VMAT-38    J1-08
+533    A-J3/77GND      A-J3/77GND      6104   24V TANK RETMAT-39    J1-08
+534    A-J3/92         A-J3/92      6120           +28VMAT-40    J1-08
+535    A-J3/78GND      A-J3/78GND      6010   24V TANK RETMAT-41    J1-08
+536    A-J3/99         A-J3/99      6026           +28VMAT-42    J1-08
+537    A-J3/86GND      A-J3/86GND      6042   24V TANK RETMAT-43    J1-08
+538    A-J3/100        A-J3/100      6058           +28VMAT-44    J1-08
+539    A-J3/87GND      A-J3/87GND      6074   24V TANK RETMAT-45    J1-08
+540    A-J4/01         A-J4/01      6090    +28V GAGASHMAT-46    J1-08
+541    A-J4/08GND      A-J4/08GND      6106   24V TANK RETMAT-47    J1-08
+542    A-J4/17         A-J4/17      6122    +28V GAGASHMAT-48    J1-08
+543    A-J4/09GND      A-J4/09GND      6012   24V TANK RETMAT-49    J1-08
+544    A-J4/18         A-J4/18      6028    +28V GAGASHMAT-50    J1-08
+545    A-J4/10GND      A-J4/10GND      6044   24V TANK RETMAT-51    J1-08
+546    A-J6/25         A-J6/25      6060    +28V GAGASHMAT-52    J1-08
+547    GAL A+          GAL A+      6076    from TESTERMAT-53    J1-08
+548    GAL A-          GAL A-      6092    from TESTERMAT-54    J1-08
+549    GAL B+          GAL B+      6108    from TESTERMAT-55    J1-08
+550    GAL B-          GAL B-      6124    from TESTERMAT-56    J1-08
+551    DAC-GAL         DAC-GAL      6014to GAL of TESTRMAT-57    J1-08
+552    DAC-UUT         DAC-UUT      6030  to GAL of UUTMAT-58    J1-08
+553    Vref GAL        Vref GAL      6046Vref to TST GALMAT-59    J1-08
+554    Vref UUT        Vref UUT      6062Vref to UUT GALMAT-60    J1-08
+555    A-J1/40         A-J1/40      6078          SDLC+MAT-61    J1-08
+556    A-J1/47         A-J1/47      6094          SDLC-MAT-62    J1-08
+557    A-J4/36         A-J4/36      6110SUPER ELEVATIONMAT-63    J1-08
+558    A-J5/30         A-J5/30      6126MIR GYRO AZ 2 CMAT-64    J1-08
+559    A-J5/31         A-J5/31      7000MIR GYRO EL 2 CMAT-65****J1-09
+560    A-J5/53         A-J5/53      7016  INPUT CUR. AZMAT-66    J1-09
+561    A-J5/43         A-J5/43      7032INP.CUR. AZ RETMAT-67    J1-09
+562    A-J5/58         A-J5/58      7048  INPUT VEL. ELMAT-68    J1-09
+563    A-J5/48         A-J5/48      7064 INP.VEL.EL RETMAT-69    J1-09
+564    A-J5/61         A-J5/61      7080     INP.VEL.AZMAT-70    J1-09
+565    A-J5/60         A-J5/60      7096 INP.VEL.AZ RETMAT-71    J1-09
+566    A-J5/89         A-J5/89      7112  INPUT CUR. ELMAT-72    J1-09
+567    A-J7/11         A-J7/11      7002 EL POS ERR OUTMAT-73    J1-09
+568    A-J7/23         A-J7/23      7018    AZ.CURR.INDMAT-74    J1-09
+569    A-J7/25         A-J7/25      7034          D/A 2MAT-75    J1-09
+570    A-J7/32         A-J7/32      7050         D/A 10MAT-76    J1-09
+571    A-J7/36         A-J7/36      7066         D/A 15MAT-77    J1-09
+572    A-J7/37         A-J7/37      7082         D/A 13MAT-78    J1-09
+573    A-J7/38         A-J7/38      7098    EL.CURR.INDMAT-79    J1-09
+574    A-J7/40         A-J7/40      7114 AZ POS ERR OUTMAT-80    J1-09
+575    A-J7/45         A-J7/45      7004    BUF GYRO ELMAT-81    J1-09
+576    A-J7/53         A-J7/53      7020     EL DIG HNDMAT-82    J1-09
+577    A-J7/54         A-J7/54      7036     AZ DIG HNDMAT-83    J1-09
+578    A-J7/55         A-J7/55      7052    BUF GYRO AZMAT-84    J1-09
+579    A-J9/29         A-J9/29      7068MIR GYRO AZ 2 CMAT-85    J1-09
+580    A-J9/30         A-J9/30      7084MIR GYRO AZ RTNMAT-86    J1-09
+581    A-J9/31         A-J9/31      7100MIR GYRO EL 2 CMAT-87    J1-09
+582    A-J9/32         A-J9/32      7116MIR GYRO EL RTNMAT-88    J1-09
+583    A-J3/34         A-J3/34      7006    AZ.MOTOR HIMAT-89    J1-09
+584    A-J3/55         A-J3/55      7022    AZ.MOTOR LOMAT-90    J1-09
+585    A-J3/66         A-J3/66      7038         SPIN AMAT-91    J1-09
+586    A-J3/76         A-J3/76      7054     SPIN B/GNDMAT-92    J1-09
+587    A-J3/85         A-J3/85      7070         SPIN CMAT-93    J1-09
+588    A-J3/56         A-J3/56      7086   X.TORQ.HI AZMAT-94    J1-09
+589    A-J3/98         A-J3/98      7102   X.TORQ.HI ELMAT-95    J1-09
+590    A-J2/48         A-J2/48      7118   EL CURR COMMMAT-96    J1-09
+591    MAT-97          MAT-97      7008               MAT-97    J1-09
+592    MAT-98          MAT-98      7024               MAT-98    J1-09
+593    MAT-99          MAT-99      7040               MAT-99    J1-09
+594    MAT-100         MAT-100      7056               MAT-100   J1-09
+595    MAT-101         MAT-101      7072               MAT-101   J1-09
+596    MAT-102         MAT-102      7088               MAT-102   J1-09
+597    MAT-103         MAT-103      7104               MAT-103   J1-09
+598    MAT-104         MAT-104      7120               MAT-104   J1-09
+599    MAT-105         MAT-105      7010               MAT-105   J1-09
+600    MAT-106         MAT-106      7026               MAT-106   J1-09
+601    MAT-107         MAT-107      7042               MAT-107   J1-09
+602    MAT-108         MAT-108      7058               MAT-108   J1-09
+603    MAT-109         MAT-109      7074               MAT-109   J1-09
+604    MAT-110         MAT-110      7090               MAT-110   J1-09
+605    MAT-111         MAT-111      7106               MAT-111   J1-09
+606    MAT-112         MAT-112      7122               MAT-112   J1-09
+607    MAT-113         MAT-113      7012               MAT-113   J1-09
+608    MAT-114         MAT-114      7028               MAT-114   J1-09
+609    MAT-115         MAT-115      7044               MAT-115   J1-09
+610    MAT-116         MAT-116      7060               MAT-116   J1-09
+611    MAT-117         MAT-117      7076               MAT-117   J1-09
+612    A-J2/12         A-J2/12      7092               MAT-118   J1-09
+613    A-J5/62         A-J5/62      7108               MAT-119   J1-09
+614    A-J7/27         A-J7/27      7124               MAT-120   J1-09
+615    A-J2/06         A-J2/06      7014               MAT-121   J1-09
+616    A-J5/51         A-J5/51      7030               MAT-122   J1-09
+617    A-J7/28         A-J7/28      7046               MAT-123   J1-09
+618    A-J2/14         A-J2/14      7062               MAT-124   J1-09
+619    A-J5/04         A-J5/04      7078               MAT-125   J1-09
+620    A-J7/30         A-J7/30      7094               MAT-126   J1-09
+621    A-J2/07         A-J2/07      7110               MAT-127   J1-09
+622    A-J5/03         A-J5/03      7126               MAT-128   J1-09
+623    A-J7/29         A-J7/29      8000               MAT-129***J1-10
+624    A-J7/18         A-J7/18      8016               MAT-130   J1-10
+625    A-J7/04         A-J7/04      8032               MAT-131   J1-10
+626    A-J1/15         A-J1/15      8048               MAT-132   J1-10
+627    A-J1/14         A-J1/14      8064               MAT-133   J1-10
+628    A-J1/12         A-J1/12      8080               MAT-134   J1-10
+629    A-J1/13         A-J1/13      8096               MAT-135   J1-10
+630    A-J1/28         A-J1/28      8112               MAT-136   J1-10
+631    A-J1/27         A-J1/27      8002               MAT-137   J1-10
+632    A-J1/25         A-J1/25      8018               MAT-138   J1-10
+633    A-J1/32         A-J1/32      8034               MAT-139   J1-10
+634    A-J2/47         A-J2/47      8050               MAT-140   J1-10
+635    A-J2/38         A-J2/38      8066               MAT-141   J1-10
+636    A-J5/07         A-J5/07      8082               MAT-142   J1-10
+637    A-J5/93         A-J5/93      8098               MAT-143   J1-10
+638    A-J1/39         A-J1/39      8114               MAT-144   J1-10
+639    A-J2/64         A-J2/64      8004               MAT-145   J1-10
+640    A-J1/46         A-J1/46      8020               MAT-146   J1-10
+641    A-J2/65         A-J2/65      8036               MAT-147   J1-10
+642    A-J2/15         A-J2/15      8052               MAT-148   J1-10
+643    A-J5/81         A-J5/81      8068               MAT-149   J1-10
+644    A-J4/11         A-J4/11      8084               MAT-150   J1-10
+645    A-J5/35         A-J5/35      8100               MAT-151   J1-10
+646    A-J4/12         A-J4/12      8116               MAT-152   J1-10
+647    A-J5/36         A-J5/36      8006               MAT-153   J1-10
+648    A-J4/13         A-J4/13      8022               MAT-154   J1-10
+649    A-J5/25         A-J5/25      8038               MAT-155   J1-10
+650    A-J4/14         A-J4/14      8054               MAT-156   J1-10
+651    A-J5/26         A-J5/26      8070       SHIELDEDMAT-157   J1-10
+652    A-J4/15         A-J4/15      8086       SHIELDEDMAT-158   J1-10
+653    A-J5/16         A-J5/16      8102       SHIELDEDMAT-159   J1-10
+654    A-J4/29         A-J4/29      8118       SHIELDEDMAT-160   J1-10
+655    A-J5/08         A-J5/08      8008       SHIELDEDMAT-161   J1-10
+656    A-J3/02         A-J3/02      8024       SHIELDEDMAT-162   J1-10
+657    A-J3/03         A-J3/03      8040               MAT-163   J1-10
+658    A-J3/65         A-J3/65      8056               MAT-164   J1-10
+659    A-J3/75         A-J3/75      8072               MAT-165   J1-10
+660    A-J3/44         A-J3/44      8088               MAT-166   J1-10
+661    A-J3/54         A-J3/54      8104               MAT-167   J1-10
+662    A-J7/13         A-J7/13      8120               MAT-168   J1-10
+663    A-J7/19         A-J7/19      8010               MAT-169   J1-10
+664    A-J3/68         A-J3/68      8026               MAT-170   J1-10
+665    A-J3/79         A-J3/79      8042               MAT-171   J1-10
+666    A-J3/90         A-J3/90      8058               MAT-172   J1-10
+667    A-J3/97         A-J3/97      8074               MAT-173   J1-10
+668    A-J5/100        A-J5/100      8090               MAT-174   J1-10
+669    A-J2/57         A-J2/57      8106               MAT-175   J1-10
+670    MAT-176         MAT-176      8122               MAT-176   J1-10
+671    A-J4/04         A-J4/04      8012               MAT-177   J1-10
+672    A-J5/70         A-J5/70      8028               MAT-178   J1-10
+673    A-J9/20         A-J9/20      8044               MAT-179   J1-10
+674    A-J9/15         A-J9/15      8060               MAT-180   J1-10
+675    MAT-181         MAT-181      8076               MAT-181   J1-10
+676    MAT-182         MAT-182      8092               MAT-182   J1-10
+677    MAT-183         MAT-183      8108               MAT-183   J1-10
+678    MAT-184         MAT-184      8124               MAT-184   J1-10
+679    MAT-185         MAT-185      8014               MAT-185   J1-10
+680    MAT-186         MAT-186      8030               MAT-186   J1-10
+681    MAT-187         MAT-187      8046               MAT-187   J1-10
+682    MAT-188         MAT-188      8062               MAT-188   J1-10
+683    MAT-189         MAT-189      8078               MAT-189   J1-10
+684    MAT-190         MAT-190      8094               MAT-190   J1-10
+685    MAT-191         MAT-191      8110               MAT-191   J1-10
+686    MAT-192         MAT-192      8126               MAT-192   J1-10
+687    MAT-193         MAT-193      9000               MAT-193***J1-11
+688    MAT-194         MAT-194      9016               MAT-194   J1-11
+689    MAT-195         MAT-195      9032               MAT-195   J1-11
+690    MAT-196         MAT-196      9048               MAT-196   J1-11
+691    MAT-197         MAT-197      9064               MAT-197   J1-11
+692    MAT-198         MAT-198      9080               MAT-198   J1-11
+693    MAT-199         MAT-199      9096               MAT-199   J1-11
+694    MAT-200         MAT-200      9112               MAT-200   J1-11
+695    MAT-201         MAT-201      9002               MAT-201   J1-11
+696    MAT-202         MAT-202      9018               MAT-202   J1-11
+697    MAT-203         MAT-203      9034               MAT-203   J1-11
+698    MAT-204         MAT-204      9050               MAT-204   J1-11
+699    MAT-205         MAT-205      9066               MAT-205   J1-11
+700    MAT-206         MAT-206      9082               MAT-206   J1-11
+701    MAT-207         MAT-207      9098               MAT-207   J1-11
+702    MAT-208         MAT-208      9114               MAT-208   J1-11
+703    MAT-209         MAT-209      9004               MAT-209   J1-11
+704    MAT-210         MAT-210      9020               MAT-210   J1-11
+705    MAT-211         MAT-211      9036               MAT-211   J1-11
+706    MAT-212         MAT-212      9052               MAT-212   J1-11
+707    MAT-213         MAT-213      9068               MAT-213   J1-11
+708    MAT-214         MAT-214      9084               MAT-214   J1-11
+709    MAT-215         MAT-215      9100               MAT-215   J1-11
+710    MAT-216         MAT-216      9116               MAT-216   J1-11
+711    MAT-217         MAT-217      9006               MAT-217   J1-11
+712    MAT-218         MAT-218      9022               MAT-218   J1-11
+713    MAT-219         MAT-219      9038               MAT-219   J1-11
+714    MAT-220         MAT-220      9054               MAT-220   J1-11
+715    MAT-221         MAT-221      9070               MAT-221   J1-11
+716    MAT-222         MAT-222      9086               MAT-222   J1-11
+717    MAT-223         MAT-223      9102               MAT-223   J1-11
+718    MAT-224         MAT-224      9118               MAT-224   J1-11
+719    MAT-225         MAT-225      9008               MAT-225   J1-11
+720    MAT-226         MAT-226      9024               MAT-226   J1-11
+721    MAT-227         MAT-227      9040               MAT-227   J1-11
+722    MAT-228         MAT-228      9056               MAT-228   J1-11
+723    MAT-229         MAT-229      9072               MAT-229   J1-11
+724    MAT-230         MAT-230      9088               MAT-230   J1-11
+725    MAT-231         MAT-231      9104               MAT-231   J1-11
+726    MAT-232         MAT-232      9120               MAT-232   J1-11
+727    MAT-233         MAT-233      9010               MAT-233   J1-11
+728    MAT-234         MAT-234      9026               MAT-234   J1-11
+729    MAT-235         MAT-235      9042               MAT-235   J1-11
+730    MAT-236         MAT-236      9058               MAT-236   J1-11
+731    MAT-237         MAT-237      9074               MAT-237   J1-11
+732    A-J9/36         A-J9/36      9090               MAT-238   J1-11
+733    A-J9/35         A-J9/35      9106               MAT-239   J1-11
+734    A-J9/34         A-J9/34      9122               MAT-240   J1-11
+735    A-J9/33         A-J9/33      9012               MAT-241   J1-11
+736    MAT-242         MAT-242      9028               MAT-242   J1-11
+737    MAT-243         MAT-243      9044               MAT-243   J1-11
+738    MAT-244         MAT-244      9060               MAT-244   J1-11
+739    MAT-245         MAT-245      9076               MAT-245   J1-11
+740    MAT-246         MAT-246      9092               MAT-246   J1-11
+741    A-J5/12MAT      A-J5/12MAT      9108               MAT-247   J1-11
+742    MAT-248         MAT-248      9124               MAT-248   J1-11
+743    MAT-249         MAT-249      9014               MAT-249   J1-11
+744    MAT-250         MAT-250      9030               MAT-250   J1-11
+745    MAT-251         MAT-251      9046               MAT-251   J1-11
+746    MAT-252         MAT-252      9062               MAT-252   J1-11
+747    MAT-253         MAT-253      9078               MAT-253   J1-11
+748    IDENT_1         IDENT_1      9094RI.1 Identific.MAT-254   J1-11
+749    IDENT_2         IDENT_2      9110RI.2 Identific.MAT-255   J1-11
+750    MAT-256         MAT-256      9126               MAT-256   J1-11
+751    **********      **************************************************
+752    dnldelbi        dnldelbi
+753    dnldelop        dnldelop
+754    dnldelbm        dnldelbm
+755    dnldelom        dnldelom
+756    -               -
+757    filename        filename
+758    -               -
+759    han_el_1        han_el_1
+760    han_eo_1        han_eo_1
+761    han_el_2        han_el_2
+762    han_eo_2        han_eo_2
+763    elbmanak        elbmanak
+764    elomanak        elomanak
+765    ver4elbi        ver4elbi
+766    ver4elop        ver4elop
+767    ver5elbi        ver5elbi
+768    ver5elop        ver5elop
+769    ver6elbi        ver6elbi
+770    ver6elop        ver6elop
+771    ver_1579        ver_1579
+772    -               -
+773    -               -
+774    -               -
+775    -               -
+776    -               -
+777    -               -
+778    -               -
+779    -               -
+780    -               -
+781    -               -
+782    -               -
+783    -               -
+784    -               -
+785    -               -
+786    -               -
+787    -               -
+788    -               -
+789    -               -
+790    -               -
+791    -               -
+792    -               -
+793    -               -
+794    -               -
+795    -               -
+796    -               -
+797    -               -
+798    -               -
+799    -               -
+800    -               -
+801    -               -
+802    -               -
+803    -               -
+804    -               -
+805    -               -
+806    -               -
+807    -               -
+808    -               -
+809    -               -
+810    -               -
+811    -               -
+812    -               -
+813    -               -
+814    -               -
+815    -               -
+816    -               -
+817    -               -
+818    -               -
+819    -               -
+820    -               -
+821    -               -
+822    -               -
+823    -               -
+824    -               -
+825    -               -
+826    -               -
+827    -               -
+828    -               -
+829    -               -
+830    -               -
+831    -               -
+832    -               -
+833    -               -
+834    -               -
+835    -               -
+836    -               -
+837    -               -
+838    -               -
+839    -               -
+840    -               -
+841    -               -
+842    -               -
+843    -               -
+844    -               -
+845    -               -
+846    -               -
+847    -               -
+848    -               -
+849    -               -
+850    -               -
+851    -               -
+852    -               -
+853    -               -
+854    -               -
+855    -               -
+856    -               -
+857    -               -
+858    -               -
+859    -               -
+860    -               -
+861    -               -
+862    -               -
+863    -               -
+864    -               -
+865    -               -
+866    -               -
+867    -               -
+868    -               -
+869    -               -
+870    -               -
+871    -               -
+872    -               -
+873    -               -
+874    -               -
+875    -               -
+876    -               -
+877    -               -
+878    -               -
+879    -               -
+880    -               -
+881    -               -
+882    -               -
+883    -               -
+884    -               -
+885    -               -
+886    -               -
+887    -               -
+888    -               -
+889    -               -
+890    -               -
+891    -               -
+892    -               -
+893    -               -
+894    -               -
+895    -               -
+896    -               -
+897    -               -
+898    -               -
+899    -               -
+900    -               -
+901    -               -
+902    -               -
+903    -               -
+904    -               -
+905    -               -
+906    -               -
+907    -               -
+908    -               -
+909    -               -
+910    -               -
+911    -               -
+912    -               -
+913    -               -
+914    -               -
+915    -               -
+916    -               -
+917    -               -
+918    -               -
+919    -               -
+920    -               -
+921    -               -
+922    -               -
+923    -               -
+924    -               -
+925    -               -
+926    -               -
+927    -               -
+928    -               -
+929    -               -
+930    -               -
+931    -               -
+932    -               -
+933    -               -
+934    -               -
+935    -               -
+936    -               -
+937    -               -
+938    -               -
+939    -               -
+940    -               -
+941    -               -
+942    -               -
+943    -               -
+944    -               -
+945    -               -
+946    -               -
+947    -               -
+948    -               -
+949    -               -
+950    -               -
+951    -               -
+952    -               -
+953    -               -
+954    -               -
+955    -               -
+956    -               -
+957    -               -
+958    -               -
+959    -               -
+960    -               -
+961    -               -
+962    -               -
+963    -               -
+964    -               -
+965    -               -
+966    -               -
+967    -               -
+968    -               -
+969    -               -
+970    -               -
+971    -               -
+972    -               -
+973    -               -
+974    -               -
+975    -               -
+976    -               -
+977    -               -
+978    -               -
+979    -               -
+980    -               -
+981    -               -
+982    -               -
+983    -               -
+984    -               -
+985    -               -
+986    -               -
+987    -               -
+988    -               -
+989    -               -
+990    -               -
+991    -               -
+992    -               -
+993    -               -
+994    -               -
+995    -               -
+996    -               -
+997    -               -
+998    -               -
+999    **********      **************************************************
+1000   COMMAND         COMMAND PARAMETRS         (RADA)
+1001   **********      **********
+1002   DMM-SETUP       DMM-SETUP
+1004   R-2-WIRES       R-2-WIRES         1
+1005   VDC             VDC         2
+1006   VAC             VAC         3
+1007   AUTO-DMM        AUTO-DMM        -1
+1008   MIN             MIN         0
+1009   MID             MID         1
+1010   MAX             MAX         2
+1011   -               -
+1012   **********      **********
+1013   SCOPE           SCOPE
+1014   SCP-CH1         SCP-CH1        19
+1015   SCP-CH2         SCP-CH2        20
+1016   AC              AC         0
+1017   DC              DC      1000
+1018   VTOP            VTOP         1
+1019   VBASE           VBASE         2
+1020   VMIN            VMIN         3
+1021   VMAX            VMAX         4
+1022   VPTP            VPTP         5
+1023   VRMS            VRMS         6
+1024   FREQ            FREQ         7
+1025   DUTY            DUTY         8
+1026   PWID            PWID         9
+1027   NWID            NWID        10
+1028   RISE            RISE        11
+1029   FALL            FALL        12
+1030   TIME            TIME        13
+1031   Trigger:        Trigger:
+1032   POSITIVE        POSITIVE         0
+1033   NEGATIVE        NEGATIVE         1
+1034   -               -
+1035   -               -
+1036   **********      **********
+1037   COUNTER         COUNTER
+1038   FREQ A          FREQ A         1
+1039   FREQ C          FREQ C         2
+1040   PERIOD A        PERIOD A         3
+1041   RATIO A/B       RATIO A/B         4
+1042   RATIO C/B       RATIO C/B         5
+1043   TIME A-B        TIME A-B         6
+1044   P WIDTH A       P WIDTH A         7
+1045   PHASE A-B       PHASE A-B         8
+1046   RISE/FAL:A      RISE/FAL:A         9
+1047   DUTY FAC:A      DUTY FAC:A        10
+1048   TOT A-_B        TOT A-_B        11
+1049   TOT A-_-_B      TOT A-_-_B        12
+1050   TOT A/MAN       TOT A/MAN        13
+1051   VmaxVmin:A      VmaxVmin:A        14
+1052   Vpp:A           Vpp:A        15
+1053   -               -
+1054   -               -
+1055   AUTO-CNTR       AUTO-CNTR       100
+1056   -               -
+1057   CNTR-CHA        CNTR-CHA        10
+1058   CNTR-CHB        CNTR-CHB        14
+1059   -               -
+1060   -               -
+1061   -               -
+1062   -               -
+1063   -               -
+1064   -               -
+1065   -               -
+1066   -               -
+1067   -               -
+1068   -               -
+1069   -               -
+1070   **********      **********
+1071   RESOLVER        RESOLVER
+1072   8.1V            8.1V       8.1
+1073   11.8V           11.8V      11.8
+1074   26V             26V        26
+1075   O3⌠p ק0       O3⌠p ק0        13δ ≡<τ ≡ªΦ ≡< 3E 3Z∩ ≡Z∩ ≡Z∩
+1076   RO-02           RO-02         7
+1077   A-J3/08;27      A-J3/08;27         1 EL.RES.SEC.SIN       RO-01-01
+1078   A-J3/19;21      A-J3/19;21         2 AZ.RES.SEC.SIN       RO-01-02
+1079   A-J3/10;12      A-J3/10;12         1   SIN/COS 8 ES       RO-02-01
+1080   A-J6/08;03      A-J6/08;03         2 PR:S1;S2;S3;S4       RO-02-02
+1081   A-J6/12;13      A-J6/12;13         3 RR:S1;S2;S3;S4       RO-02-03
+1082   A-J9/12;10      A-J9/12;10         4 COM SEC:S1;S2;       RO-02-04
+1083   -               -                   S3;S4.
+1084   RO-01           RO-01         6
+1085   -               -
+1086   -               -
+1087   -               -
+1088   -               -
+1089   -               -
+1090   -               -
+1091   -               -
+1092   -               -
+1093   **********      **********
+1094   CON_MAT         CON_MAT
+1095   DMM-1           DMM-1         1
+1096   SPEC-CH1        SPEC-CH1         9
+1097   SPEC-CH2        SPEC-CH2        15
+1098   API-SIN         API-SIN         7
+1099   API-COS         API-COS         8
+1100   CPU-86          CPU-86         2
+1101   BUS-86          BUS-86        -1
+1102   ANALG-GND       ANALG-GND        30
+1103   DIGIT-GND       DIGIT-GND         3
+1104   SCOP-CH1        SCOP-CH1        19
+1105   SCOP-CH2        SCOP-CH2        20
+1106   CNTR-CH1        CNTR-CH1        10
+1107   CNTR-CH2        CNTR-CH2        14
+1108   **********      **********
+1109   CON_DO_10       CON_DO_10              for DOUT-03   PS-04 (+15V)
+1110   GND             GND
+1111   (+15V)          (+15V)
+1112   PS OPEN         PS OPEN
+1113   -               -
+1114   **********      **********
+1115   COMPARE-RD      COMPARE-RD
+1116   DI-GROUP-1      DI-GROUP-1     16000 DIN-01-02-01 ÷             06
+1117   -               -           DIN-01-03-01 ÷       02 (MSB)
+1118   -               -
+1119   DI-GROUP-2      DI-GROUP-2     16002 DIN-01-03-03 ÷             07
+1121   DI-GROUP-3      DI-GROUP-3     16004   DIN-01-01-01
+1122   -               -           DIN-01-04-01 ÷             02
+1123   -               -           DIN-01-05-01 ÷             04
+1124   -               -
+1125   DI-GROUP-4      DI-GROUP-4     16006 DIN-02-01-01 ÷             04
+1126   -               -           DIN-02-02-01 ÷             04
+1127   -               -
+1128   -               -
+1129   -               -
+1130   -               -
+1131   -               -
+1132   -               -
+1133   -               -
+1134   -               -
+1135   **********      **********
+1136   CON_VREF        CON_VREF          CONNECT VREF TOAPI or RESOLVER
+1137   REF INTERN      REF INTERN         0
+1138   REF EXTERN      REF EXTERN         1
+1139   NO REF.         NO REF.         2
+1140   -               -
+1141   -               -
+1142   -               -
+1143   **********      **********
+1144   RESET           RESET
+1145   RESET NO.1      RESET NO.1         1ALL MATRIX DISC
+1146   -               -          ALL RELAYS DISC
+1147   -               -            DISABLE RS422
+1148   -               -            ALL PS DISCON
+1149   -               -
+1150   RESET NO.2      RESET NO.2         2      RESET VXI
+1151   -               -           ALL DAC DISCON
+1152   -               -
+1153   RESET NO.3      RESET NO.3         3RESET DIO;OPENC
+1154   -               -               SET DIO to
+1155   -               -                    INPUT
+1156   -               -
+1157   RESET NO.4      RESET NO.4         4 ALL RESETS ARE  WRITEN IN THE
+1158   -               -           RESETS NO.: 1;      2; and 3.
+1159   -               -
+1160   -               -
+1161   -               -
+1162   -               -
+1163   **********      **********
+1164   PS-READ         PS-READ             READING Vout  and Iout from
+1165   VOLT READ       VOLT READ         0            PS1
+1166   CURR READ       CURR READ         1
+1167   -               -
+1168   -               -
+1169   **********      **********
+1170   **********      **********
+1171   call            call
+1172   UNCOND          UNCOND         1
+1173   FAIL            FAIL         2
+1174   CODE FAIL       CODE FAIL         3
+1175   SUCCESS         SUCCESS         4
+1176   Registers:      Registers:
+1177   SEQ NO.         SEQ NO.
+1178   STRING NO.      STRING NO.
+1180   **********      **********
+1181   get             get
+1182   HEB_STRING      HEB_STRING         1
+1183   ENG_STRING      ENG_STRING         2
+1184   NUMBER          NUMBER         3
+1185   DATE            DATE         4
+1186   REAL NUMB       REAL NUMB         5
+1187   YES/NO          YES/NO         6
+1188   SHOW NAME       SHOW NAME         7  SHOW PARAMETR
+1189   -               -                     NAME
+1190   -               -
+1191   **********      **********
+1192   get-read        get-read
+1193   NO PREV RD      NO PREV RD         0
+1194   READ SCRN       READ SCRN         1
+1195   SHOW ON SC      SHOW ON SC         2  SHOW FIELD ON
+1196   -               -                   SCREEN
+1197   -               -
+1198   **********      **********
+1199   report-prm      report-prm                See "get"
+1200   -               -
+1201   **********      **********
+1202   -               -
+1203   -               -
+1204   -               -
+1205   -               -
+1206   -               -
+1207   -               -
+1208   -               -
+1209   -               -
+1210   -               -
+1211   -               -
+1212   -               -
+1213   -               -
+1214   **********      **********
+1215   screen          screen
+1216   PARAMETR 2      PARAMETR 2
+1217   NO STOP         NO STOP         0
+1218   IN KEY          IN KEY         1
+1219   Y/N             Y/N         2     Y(YES): 0;      N(NO): 1.
+1220   ENTER           ENTER         3
+1221   FROM USER       FROM USER         4
+1222   MIST NUMB       MIST NUMB         5
+1223   WIPE SCRN       WIPE SCRN         6
+1224   ???             ???
+1225   -               -
+1226   -               -
+1227   **********      **********
+1228   case            case
+1229   uncond          uncond         1
+1230   fail            fail         2
+1231   code(PAR4)      code(PAR4)         3
+1232   pass            pass         4
+1233   fail last       fail last         5    JAMP if was
+1234   -               -          failure in last
+1235   -               -                     SEQ.
+1236   MEAS=PAR 4      MEAS=PAR 4         7
+1237   MEAS/PAR 4      MEAS/PAR 4         8
+1238   -               -
+1239   PARAM 2:        PARAM 2:            WHERE TO JUMP
+1240   SCR             SCR         1
+1241   SEQ             SEQ         2
+1242   LABEL           LABEL         3
+1243   RELATIVE        RELATIVE         4
+1244   CODE FAIL1      CODE FAIL1         5   CODE FAILURE
+1245   CODE FAIL2      CODE FAIL2         6         TESTER
+1246   CODE FAIL3      CODE FAIL3         7      EQUIPMENT
+1247   -               -
+1248   -               -
+1249   **********      **********
+1250   ai-start        ai-start
+1251   PARAM 1:        PARAM 1:
+1252   AUTOMATIC       AUTOMATIC         1  אבחון אוטומטי
+1253   -               -
+1254   MANUAL          MANUAL         2     אבחון ידני
+1255   -               -
+1256   NO UUT          NO UUT         3      UUT הפעל מערכת מומחה ללא
+1257   -               -           (לצורך תירגול)
+1258   CLOSE CASE      CLOSE CASE         4אם קיים ESAC פתוח - מציג הודעה
+1259   -               -                .CASE - למפעיל לסגור אתה
+1260   RESULT          RESULT         5צבירת תוצאות   של בדיקות,)עבור
+1261   -               -          .(לצורך עברתם<למערכת מומחה-ATP
+1262   off AItest      off AItest         6 בטל ריצת מערכת
+1263   -               -                   .מומחה
+1264   off result      off result         7   ביטול צבירת תוצות של בדיקות
+1265   -               -           (ביטול דיווח   <למערכת מומחה)
+1266   repaire-!       repaire-!         8    אישור תיקון
+1267   -               -
+1268   PARAM 2:        PARAM 2:
+1269   Registers:      Registers:
+1270   SEQ. NO.        SEQ. NO.
+1271   -               -
+1272   SCR. NO.        SCR. NO.
+1273   SCR. NO.0       SCR. NO.0         0
+1274   -               -
+1275   **********      **********
+1276   select          select           Fault code is:
+1277   err const       err const         0       constant
+1278   err varia       err varia         1       variable
+1279   err string      err string         2קוד תקלה מחרוזת
+1280   -               -
+1281   **********      **********
+1282   get-paswrd      get-paswrd
+1283   read file       read file         0קרא סיסמה מקובץ
+1284   -               -
+1285   read scrn       read scrn         1קרא סיסמה מהמסך
+1286   -               -
+1287   rd file/sc      rd file/sc         2 קרא סיסמה מקובצ/מסך לפי תנאים
+1288   -               -             הבאים:אם זו    העלאה ראשונה
+1289   -               -               .קרא ממסך אחרת  קרא מקובץ
+1290   **********      **********
+1291   set-attr        set-attr
+1292   PARAM 1         PARAM 1           שינוי מצב אופן
+1293   change rep      change rep         1      דיווח לפי
+1294   PARAM 2         PARAM 2                  PARAM 2
+1295   full rep        full rep         1
+1296   err rep         err rep         2
+1297   no report       no report         3
+1298   ***             ***
+1299   PARAM 1         PARAM 1             החלפת שפה של
+1300   ch scr lng      ch scr lng         2      מםך המוצג
+1301                   למפעיל
+1302   PARAM 1         PARAM 1                החלפת שפה
+1303   ch prg lng      ch prg lng         3 לתוכנת הבדיקות
+1305   PARAM 2         PARAM 2
+1306   hebrew          hebrew         0
+1307   english         english         1
+1308   -               -
+1309   -               -
+1310   ***             ***
+1311   PARAM 1         PARAM 1              גישה לתפריט
+1312   main menu       main menu         4       ריצה לפי
+1313                   PARAM 2
+1314   PARAM 2         PARAM 2
+1315   main scrn       main scrn         1
+1316   prev scrn       prev scrn         2
+1317   usual run       usual run         3     ריצה רגילה
+1318   cyclic run      cyclic run         4   ריצה מחזורית
+1319   cycles NO.      cycles NO.         5קבע מספר מחזורי
+1320                   ריצה
+1321   error stop      error stop         6    עצירה בתקלה
+1322   meas stop       meas stop         7   עצירה במדידה
+1323   error edit      error edit         8  -ניפוי שגיאות
+1324                   כל השורות
+1325   err ed mrk      err ed mrk         9  -ניפוי שגיאות
+1326                   שורות מסומנות
+1327   err ed one      err ed one        10  -ניפוי שגיאות
+1328                   שורה בודדת
+1329   err ed cyc      err ed cyc        11  -ניפוי שגיאות
+1330                   מס' מחזורי ריצה
+1331   ***             ***
+1332   PARAM 1         PARAM 1
+1333   ch main SC      ch main SC         5   שנה מסך ראשי
+1334   PARAM 2         PARAM 2             PARAM 2 כאשר
+1335   -               -            יהיה מסך ראשי
+1336   ***             ***
+1337   PARAM 1         PARAM 1           בטל/הפעל הודעת
+1338   error msg       error msg         6  שגיאות למפעיל
+1339   PARAM 2         PARAM 2
+1340   off             off         0
+1341   on              on         1
+1342   -               -
+1343   -               -
+1344   -               -
+1345   **********      **********
+1346   delay           delay
+1347   MIL             MIL         0
+1348   SEC             SEC         1
+1349   -               -
+1350   **********      **********
+1351   new-report      new-report
+1352   update res      update res         0עדכון שם תוצאות
+1353   -               -                 קובץ לפי
+1354   -               -                  פרמטרים
+1355   new res         new res         1     פתיחת קובץ
+1356   -               -               תוצאות חדש
+1357   prm update      prm update         2  עדכון פרמטרים
+1358                   מתוך שם קובץ
+1359                   תוצאות ישן
+1360   repprn off      repprn off         3   ביטול קריאות
+1361                   קודמות
+1362   -               -          report-prn   -ל
+1363   check rep       check rep         4    הוספת בדיקה
+1364   -               -             לדו"ח נתונים
+1365   -               -                סטטיסטיים
+1366   erase res       erase res         5     מחיקת קובץ
+1367   -               -                   תוצאות
+1368   chk to rep      chk to rep         6       העברת כל
+1369   -               -          הבדיקות הפתוחות
+1370   -               -             לדו"ח נתונים
+1371   -               -                סטטיסטיים
+1372   open rep        open rep         7     פתיחת דו"ח
+1373   -               -            תוצאות לבדיקה
+1374   -               -                    עצמית
+1375   close rep       close rep         8     סגירת דו"ח
+1376   -               -            תוצאות לבדיקה
+1377   -               -                    עצמית
+1378   -               -
+1379   **********      **********
+1380   **********      **********
+1381   -               -     ELBIT
+1382   -               -     *****
+1383   CALCULATE       CALCULATE
+1384   PARAM 1         PARAM 1
+1385   plus            plus         1
+1386   minus           minus         2
+1387   multiply        multiply         3
+1388   divide          divide         4
+1390   PARAM 2         PARAM 2                OPERAND 1
+1391   PARAM 3         PARAM 3                OPERAND 2
+1393   PARAM 4         PARAM 4
+1394   Register        Register          RESULT REGISTER
+1395   -               -
+1396   **********      **********
+1397   STORE_MES       STORE_MES
+1398   PARAM 1         PARAM 1                   מכשיר המדידה   המבוקש
+1399   dmm-1           dmm-1         1
+1400   dmm-2           dmm-2         2
+1401   cntr-ch1        cntr-ch1         3
+1402   cntr-ch2        cntr-ch2         4
+1403   spctr-ch1       spctr-ch1         5
+1404   spctr-ch2       spctr-ch2         6
+1405   resolver1       resolver1         7
+1406   resolver2       resolver2         8
+1407   -               -
+1408   PARAM 2         PARAM 2               גורם הכפלה
+1409   PARAM 3         PARAM 3              גורם החיבור
+1410   -               -
+1411   PARAM 4         PARAM 4           הפרמטר בו יש   לשמור את תוצאת
+1412   register        register                                 .המדידה
+1413   -               -
+1414   -               -
+1415   **********      **********
+1416   COMP_PARAM      COMP_PARAM
+1417   PARAM 1         PARAM 1             .סביב ערכו נפתח חלון אפיצות
+1418   -               -
+1419   PARAM 2         PARAM 2               סוג השרוול
+1420   TOL ±           TOL ±         0
+1421   TOL %           TOL %         1
+1423   PARAM 3         PARAM 3              גודל השרוול
+1424   PARAM 4         PARAM 4             הפרמטר הנבדק
+1425   -               -
+1426   -               -
+1427   **********      **********
+1428   CON_PS_HP       CON_PS_HP
+1429   PARAM 1         PARAM 1                (ערך המתח המבוקש)בוולטים
+1430   -               -               !!! 0V בתחום:04÷04-   ללא
+1431   PARAM 2         PARAM 2
+1432   V-Hi/Lo         V-Hi/Lo         0    LOהמתח יופיע בין הדקי IH ו
+1433   V-4Hi/4Lo       V-4Hi/4Lo         1LO 4המתח יופיע בין 4 הדקי IH ו
+1434   -               -
+1435   PARAM 3         PARAM 3
+1436   V/GND           V/GND         0GND-מתח מיוחס ל
+1437   V-FLOAT         V-FLOAT         1         מתח צף
+1438   -               -
+1439   PARAM 4         PARAM 4            (0÷50A) ערך הגבלת הזרם בתכום
+1440   -               -
+1441   -               -
+1442   **********      **********
+1443   tst_loop        tst_loop              האם מוד הריצה  של ה-ET הוא
+1444   -               -          בלולאה ואם כן  באיזה שלב נמצאם
+1445   Returned        Returned
+1446   measure         measure
+1447   no loop         no loop         0
+1448   first-loop      first-loop         1
+1449   first-last      first-last         2
+1450   last-loop       last-loop         3
+1451   -               -
+1452   **********      **********
+1453   INIT_GAL        INIT_GAL
+1454   -               -
+1455   PARAM 1         PARAM 1            הערוץ התקשורת
+1456   CHAN-A          CHAN-A         1
+1457   CHAN-B          CHAN-B         2
+1458   -               -
+1459   PARAM 2         PARAM 2               סוג היח''ן
+1460   YASHLAT/M       YASHLAT/M         1
+1461   YASHLAT/T       YASHLAT/T         2
+1462   SHERUT          SHERUT         3
+1463   KOACH           KOACH         4
+1464   BITUACH         BITUACH         5
+1465   YAHAB           YAHAB         3
+1466   PARAM 3         PARAM 3            מוד העבודה של
+1467   -               -               GAL תקשורת
+1468   MASTER          MASTER         1
+1469   SLAVE           SLAVE         2
+1470   MAARAH INT      MAARAH INT        10
+1471   -               -
+1472   **********      **********
+1473   INIT_SCU        INIT_SCU            DRIVER-כל הפרמטרימ מועברים ל
+1474   (PUSH_PRM)      (PUSH_PRM)                .PUSH_PRM DRIVER-בעזרת ה
+1475   PARAM 1         PARAM 1                מוד עבודה
+1476   SCU-MASTER      SCU-MASTER         1
+1477   SCU-SLAVE       SCU-SLAVE         2
+1478   -               -
+1479   PARAM 2         PARAM 2              סוג התקשורת
+1480   RX-fromUUT      RX-fromUUT         1
+1481   TX-to UUT       TX-to UUT         2
+1482   SCU-TX/RX       SCU-TX/RX         3
+1483   -               -
+1484   PARAM 3         PARAM 3
+1485   CLOCK_1         CLOCK_1         1
+1486   CLOCK_2         CLOCK_2         2
+1487   CLOCK_3         CLOCK_3         3
+1488   CLOCK_4         CLOCK_4         4
+1489   -               -
+1490   PARAM 4         PARAM 4
+1491   DATA_OUT 1      DATA_OUT 1         1
+1492   DATA_OUT 2      DATA_OUT 2         2
+1493   DATA_OUT 3      DATA_OUT 3         3
+1494   DATA_OUT 4      DATA_OUT 4         4
+1495   DATA_OUT 5      DATA_OUT 5         5
+1496   DATA_OUT 6      DATA_OUT 6         6
+1497   -               -
+1498   PARAM 5         PARAM 5
+1499   DATA_IN 1       DATA_IN 1         1
+1500   DATA_IN 2       DATA_IN 2         2
+1501   DATA_IN 3       DATA_IN 3         3
+1502   DATA_IN 4       DATA_IN 4         4
+1503   DATA_IN 5       DATA_IN 5         5
+1504   DATA_IN 6       DATA_IN 6         6
+1505   -               -
+1506   PARAM 6         PARAM 6             תדר ה-KCOLC שבומתבצע השידור
+1507   -               -             פרמטר זה רלוונטי .(1-50KHZ)
+1508   -               -                        .במוד EVALS בלבד
+1509   -               -
+1510   PARAM 7         PARAM 7
+1511   BIT9_ON         BIT9_ON         1
+1512   BIT9_OFF        BIT9_OFF         2
+1513   -               -
+1514   PARAM 8         PARAM 8
+1515   5 bits          5 bits         5
+1516   6 bits          6 bits         6
+1517   7 bits          7 bits         7
+1518   8 bits          8 bits         8
+1519   9 bits          9 bits         9
+1520   10 bits         10 bits        10
+1521   -               -
+1522   PARAM 9         PARAM 9                          UUT CLOCK MODE
+1523   INVERT          INVERT         1
+1524   NOT_INVERT      NOT_INVERT         2
+1525   -               -
+1526   -               -
+1527   **********      **********
+1528   INIT_SHAFT      INIT_SHAFT             אתחול כרטיס התקשורות למדידת
+1529   -               -              אותות REDOCNE-TFAHS והוראה
+1530   -               -                  .להתחיל בתהליך  העקיבה
+1531   PARAM 1         PARAM 1             CLOCK-ערוץ ה
+1532   Clock1          Clock1         1A שיתחבר בכניסה
+1533   Clock2          Clock2         2
+1534   Clock3          Clock3         3
+1535   Clock4          Clock4         4
+1536   -               -
+1537   PARAM 2         PARAM 2              DATA-ערוץ ה
+1538   Data 1          Data 1         1Q שיתחבר בכניסה
+1539   Data 2          Data 2         2
+1540   Data 3          Data 3         3
+1541   Data 4          Data 4         4
+1542   Data 5          Data 5         5
+1543   Data 6          Data 6         6
+1544   -               -
+1545   -               -
+1546   -               -
+1547   **********      **********
+1548   IN_OUT_SCU      IN_OUT_SCU          SCU ביצוע שידור/קליטה בתיקשורת
+1549   -               -                 בהתאם למוד העבודה שנקבה
+1550   -               -                                DRIVER-ב
+1551   PARAM 1         PARAM 1            יחידה אותה יש
+1552   -               -                   .למדוד
+1553   מט''ל           מט''ל         1
+1554   MPS פנל         MPS פנל         2
+1555   MPS מפקד        MPS מפקד         3
+1556   ישל''ט אור      ישל''ט אור         4
+1557   MPS             MPS         5
+1558   MPS (TEST)      MPS (TEST)         6
+1559   -               -
+1560   -               -
+1561   **********      **********
+1562   RIPPLECHK       RIPPLECHK               מדידת גליות של מעגל הבקרה
+1563   -               -          ..............SPECTRUM-בעזרת ה
+1564   PARAM 1         PARAM 1                סוג מדידת
+1565   HARM-Max        HARM-Max         1 A הגלוית בערוץ
+1566   HARM-Sum        HARM-Sum         2
+1567   -               -
+1568   PARAM 2         PARAM 2          ±2% התדר בהרצים שסביבו )בשרוול
+1569   -               -           צריכה להימצה ההרמוניה הרשית (
+1570   -               -                               (B בערוץ)
+1571   **********      **********
+1572   SERVO_MUX       SERVO_MUX
+1573   SERVO_READ      SERVO_READ
+1574   close_mux       close_mux
+1575   MUXA-1 OUT      MUXA-1 OUT         0      MUXA: 1X8
+1576   MUXA-2 OUT      MUXA-2 OUT         1
+1577   MUXA-3 OUT      MUXA-3 OUT         2
+1578   MUXA-4 OUT      MUXA-4 OUT         3
+1579   MUXA-5 OUT      MUXA-5 OUT         4
+1580   MUXA-6 OUT      MUXA-6 OUT         5
+1581   MUXA-7 OUT      MUXA-7 OUT         6
+1582   MUXA-8 OUT      MUXA-8 OUT         7
+1583   MUXS-1 INP      MUXS-1 INP         8      MUXS: 2X1
+1584   MUXS-2 INP      MUXS-2 INP         9
+1585   MUXT-1 INP      MUXT-1 INP        10      MUXT: 2X1
+1586   MUXT-2 INP      MUXT-2 INP        11
+1587   MUXU-1 INP      MUXU-1 INP        12      MUXU: 2X1
+1588   MUXU-2 INP      MUXU-2 INP        13
+1589   MUXV-1 INP      MUXV-1 INP        14      MUXV: 2X1
+1590   MUXV-2 INP      MUXV-2 INP        15
+1591   -               -
+1592   MUXC-1 INP      MUXC-1 INP        16      MUXC: 8X1
+1593   MUXC-2 INP      MUXC-2 INP        17
+1594   MUXC-3 INP      MUXC-3 INP        18
+1595   MUXC-4 INP      MUXC-4 INP        19
+1596   MUXC-5 INP      MUXC-5 INP        20
+1597   MUXC-6 INP      MUXC-6 INP        21
+1598   MUXC-7 INP      MUXC-7 INP        22
+1599   MUXC-8 INP      MUXC-8 INP        23
+1600   -               -
+1601   MUXD-1 INP      MUXD-1 INP        24      MUXD: 2X1
+1602   MUXD-2 INP      MUXD-2 INP        25
+1603   -               -
+1604   MUXB-1 INP      MUXB-1 INP        26 MUXB:  4X1/4X1
+1605   MUXB-2 INP      MUXB-2 INP        27
+1606   MUXB-3 INP      MUXB-3 INP        28
+1607   MUXB-4 INP      MUXB-4 INP        29
+1608   -               -
+1609   MUXZ-1 INP      MUXZ-1 INP        30 MUXZ:  1X1/1X1
+1610   MUXZ-2 INP      MUXZ-2 INP        31
+1611   -               -
+1612   MUXK-1 INP      MUXK-1 INP        32     MUXK:  4X1
+1613   MUXK-2 INP      MUXK-2 INP        33
+1614   MUXK-3 INP      MUXK-3 INP        34
+1615   MUXK-4 INP      MUXK-4 INP        35
+1616   -               -
+1617   MUXN-1 OUT      MUXN-1 OUT        36     MUXN:  1X4
+1618   MUXN-2 OUT      MUXN-2 OUT        37
+1619   MUXN-3 OUT      MUXN-3 OUT        38
+1620   MUXN-4 OUT      MUXN-4 OUT        39
+1621   -               -
+1622   MUXW-1 INP      MUXW-1 INP        40     MUXW:  2X1
+1623   MUXW-2 INP      MUXW-2 INP        41
+1624   -               -
+1625   MUXR-1 INP      MUXR-1 INP        42     MUXR:  8X1
+1626   MUXR-2 INP      MUXR-2 INP        43
+1627   MUXR-3 INP      MUXR-3 INP        44
+1628   MUXR-4 INP      MUXR-4 INP        45
+1629   MUXR-5 INP      MUXR-5 INP        46
+1630   MUXR-6 INP      MUXR-6 INP        47
+1631   MUXR-7 INP      MUXR-7 INP        48
+1632   MUXR-8 INP      MUXR-8 INP        49
+1633   -               -
+1634   MUXH-1 INP      MUXH-1 INP        50     MUXH:  4X1
+1635   MUXH-2 INP      MUXH-2 INP        51
+1636   MUXH-3 INP      MUXH-3 INP        52
+1637   MUXH-4 INP      MUXH-4 INP        53
+1638   -               -
+1639   MUXG-1 OUT      MUXG-1 OUT        54     MUXG:  1X4
+1640   MUXG-2 OUT      MUXG-2 OUT        55
+1641   MUXG-3 OUT      MUXG-3 OUT        56
+1642   MUXG-4 OUT      MUXG-4 OUT        57
+1643   -               -
+1644   MUXM-1 INP      MUXM-1 INP        58     MUXM:  4X1
+1645   MUXM-2 INP      MUXM-2 INP        59
+1646   MUXM-3 INP      MUXM-3 INP        60
+1647   MUXM-4 INP      MUXM-4 INP        61
+1648   -               -
+1649   MUXL-1 OUT      MUXL-1 OUT        62     MUXL:  1X4
+1650   MUXL-2 OUT      MUXL-2 OUT        63
+1651   MUXL-3 OUT      MUXL-3 OUT        64
+1652   MUXL-4 OUT      MUXL-4 OUT        65
+1653   -               -
+1654   MOD ATD         MOD ATD
+1655   NO SEL ATD      NO SEL ATD        66
+1656   SELECT ATD      SELECT ATD        67
+1657   CONVERSION      CONVERSION        68
+1658   READ MODE       READ MODE        69
+1659   D2A-0           D2A-0         1
+1660   D2A-1           D2A-1         2
+1661   D2A-2           D2A-2         3
+1662   **********      **********
+1663   SERVO_GAL       SERVO_GAL               כיול חוג בקרה שנסגר להגבר
+1664   -               -                                  .הנדרש
+1665   SERVO_GAIN      SERVO_GAIN          .....קביעת הגבר נדרש:בחוג בקרה
+1666   -               -                                  .שנסגר
+1667   D2A0            D2A0         1
+1668   D2A1            D2A1         2
+1669   D2A2            D2A2         3
+1670   -               -
+1671   -               -
+1672   **********      **********
+1673   COMSLFTEST      COMSLFTEST          ביצוע בדיקות   TSETFLES לכרטיס
+1674   -               -                                .התקשורת
+1675   PARAM 1         PARAM 1              סוג התקשורת
+1676   GAL             GAL         1
+1677   SDLS            SDLS         2
+1678   SCU             SCU         3
+1679   אורי            אורי         4
+1680   FIFO            FIFO         5
+1681   מד עקיבה        מד עקיבה         6
+1682   ALL COMMUN      ALL COMMUN        10
+1683   INTERN CIR      INTERN CIR        11
+1684   FULL INTER      FULL INTER        12
+1685   -               -
+1686   PARAM 2         PARAM 2          -פונקציה הפנימית:הנבדקת )רלוונ
+1687   -               -          ......(11 = PARAM-1 טי רק כאשר
+1688   -               -          ..........0 = בשאר המקרים ערכו
+1689   CARD PC         CARD PC         1....PC-בדיקת ממשק כרטיס תקשורת
+1690   COMMON RAM      COMMON RAM         2     COMMON RAM
+1691   INTER&AUX       INTER&AUX         3INTERNAL&AUXILAמיתוג בין מרחבי
+1692                   RY RAM       :הזיכרון
+1693   EPPROM          EPPROM         4         EPPROM
+1694   EXPANDER        EXPANDER         5INTERRUPT EXPAN            DER
+1695   RTC             RTC         7            RTC
+1696   CPU CLOCK       CPU CLOCK         8      CPU CLOCK
+1697   -               -
+1698   -               -
+1699   **********      **********
+1700   MES_UNTIL       MES_UNTIL           -ביצוע מדידות רצופות באופן מח
+1701   -               -           זורי עד להתקיימות תנאי לתספקת
+1702   -               -                                 .המדידה
+1703   PARAM 1         PARAM 1                            מכשיר המדידה
+1704   DMM-1           DMM-1         1
+1705   DMM-2           DMM-2         2
+1706   CNTR-CH1        CNTR-CH1         3
+1707   CNTR-CH2        CNTR-CH2         4
+1708   SPCTR-CH1       SPCTR-CH1         5
+1709   SPCTR-CH2       SPCTR-CH2         6
+1710   RESOL-01        RESOL-01         7
+1711   RESOL-02        RESOL-02         8
+1712   -               -
+1713   PARAM 2         PARAM 2            מוד העבודה של
+1714   -               -          .......DRIVER-ה
+1715   כ/ל             כ/ל         1
+1716   ENTER           ENTER         2
+1717   ESC             ESC         3
+1718   TIMEOUT         TIMEOUT         4
+1719   -               -
+1720   PARAM 3         PARAM 3
+1721   הצגת תוצאה      הצגת תוצאה         1
+1722   ללא הצגה        ללא הצגה         0
+1723   -               -
+1724   PARAM 4         PARAM 4          ......TIMEOUT-מספר השניות של ה
+1725   -               -          ...4 = 2 PARAM:רלוונטי רק אים)
+1726   -               -          .....0÷3600: תחום ערכים מותרים
+1727   -               -
+1728   **********      **********
+1729   SCUINTERNL      SCUINTERNL          תפעול מקמ''ש ה-UCS הפנימי ביחן
+1730   -               -                  .לשידור/קליטהת  תשדורת
+1731   -               -
+1732   PARAM 1         PARAM 1           סוג ההודעה שיש
+1733   -               -                    :לשדר
+1734   פנל MPS         פנל MPS         6
+1735   מחשב MPS        מחשב MPS         8
+1736   -               -
+1737   -               -
+1738   PARAM 2         PARAM 2              מספר ההודעה
+1739   PARAM 3         PARAM 3                מספר הבית
+1740   PARAM 4         PARAM 4                בית מוחזר
+1741   -               -
+1742   -               -
+1743   -               -
+1744   **********      **********
+1745   SNS_READ        SNS_READ           קריאה עד שני בתים מה-OID בזמן
+1746   -               -          ............שביט הסינכרון פעיל
+1747   PARAM 1         PARAM 1                כתובת ביט
+1748   -               -                 הסינכרון
+1749   PARAM 2         PARAM 2
+1750   -               -            :ביט הסינכרון
+1751   BIT in LO       BIT in LO         0     LOW-פעיל ב
+1752   BIT in HI       BIT in HI         1    HIGH-פעיל ב
+1753   -               -
+1754   PARAM 3         PARAM 3               כתובת הבית
+1755   -               -                   הרשאון
+1756   PARAM 4         PARAM 4          כתובת הבית השני
+1757   -               -
+1758   -               -
+1759   **********      **********
+1760   RD_DMM_AVE      RD_DMM_AVE          MIN,MAX:דגימת ה-MMD מספר פעמים
+1761   -               -                  AVERAGE
+1762   -               -
+1763   PARAM 1         PARAM 1            PARAM 1;2;3 -
+1764   DMM-AVER        DMM-AVER            registers for
+1765   -               -          measure results
+1766   PARAM 2         PARAM 2
+1767   DMM-MAX         DMM-MAX
+1768   -               -
+1769   PARAM 3         PARAM 3
+1770   DMM-MIN         DMM-MIN
+1771   -               -
+1772   PARAM 4         PARAM 4          מספר הדימות שיש
+1773   -               -          ..........לבצעה
+1774   -               -
+1775   **********      **********
+1776   INT_ORISCU      INT_ORISCU          אתחול את כרטיס התקשורת לתקשורת
+1777   -               -                                 ORI-SCU
+1778   -               -           DRIVER-כל הפרמטרים מועברים לה
+1779   -               -            (132)PUSH-PRM DRIVER-בעזרת ה
+1780   PARAM 1         PARAM 1               .מוד עבודה
+1781   MASTER-ORI      MASTER-ORI         1
+1782   SLAVE-ORI       SLAVE-ORI         2
+1783   -               -
+1784   PARAM 2         PARAM 2
+1785   RX-ORI          RX-ORI         1
+1786   TX-ORI          TX-ORI         2
+1787   RX/TX-ORI       RX/TX-ORI         3
+1788   -               -
+1789   PARAM 3         PARAM 3                    .ערוץ ה-KCOLC ה-פעיל
+1790   CLK-ORI 1       CLK-ORI 1         1
+1791   CLK-ORI 2       CLK-ORI 2         2
+1792   CLK-ORI 3       CLK-ORI 3         3
+1793   CLK-ORI 4       CLK-ORI 4         4
+1794   -               -
+1795   PARAM 4         PARAM 4                  ערוץ ה-TUO-ATADהאקטיבי
+1796   OUT-ORI 1       OUT-ORI 1         1
+1797   OUT-ORI 2       OUT-ORI 2         2
+1798   OUT-ORI 3       OUT-ORI 3         3
+1799   OUT-ORI 4       OUT-ORI 4         4
+1800   OUT-ORI 5       OUT-ORI 5         5
+1801   OUT-ORI 6       OUT-ORI 6         6
+1802   -               -
+1803   PARAM 5         PARAM 5
+1804   IN-ORI 1        IN-ORI 1         1       .ערוץ ה-NI-ATAD האקטיבי
+1805   IN-ORI 2        IN-ORI 2         2
+1806   IN-ORI 3        IN-ORI 3         3
+1807   IN-ORI 4        IN-ORI 4         4
+1808   IN-ORI 5        IN-ORI 5         5
+1809   IN-ORI 6        IN-ORI 6         6
+1810   -               -
+1811   PARAM 6         PARAM 6                   תדר ה-KCOLC של השידור
+1812   -               -                             (1 ÷ 50)KHZ
+1813   -               -              .רלוונטי במוד   EVALS בלבד
+1814   -               -
+1815   PARAM 7         PARAM 7
+1816   BIT 9-ON        BIT 9-ON         1
+1817   BIT 9-OFF       BIT 9-OFF         2
+1818   -               -
+1819   PARAM 8         PARAM 8             .BYTE-מספר המציין כמהSTIB ל
+1820   bits no.5       bits no.5         5
+1821   bits no.6       bits no.6         6
+1822   bits no.7       bits no.7         7
+1823   bits no.8       bits no.8         8
+1824   bits no.9       bits no.9         9
+1825   bits no.10      bits no.10        10
+1826   -               -
+1827   PARAM 9         PARAM 9
+1828   INVERT-ORI      INVERT-ORI         1
+1829   NO_INV-ORI      NO_INV-ORI         2
+1830   -               -
+1831   -               -
+1832   **********      **********
+1833   INIT_ORI        INIT_ORI
+1834   -               -
+1835   CHA-ORI         CHA-ORI         1
+1836   CHB-ORI         CHB-ORI         2
+1837   -               -
+1838   **********      **********
+1839   EVENT-EXST      EVENT-EXST          CNTR-בדיקה האם התרחש:האירוע שה
+1840   -               -                 .אותחל למדןד אותו או לא
+1841   NOT EXIST       NOT EXIST         0  האירוע לא קרה
+1842   EXIST           EXIST         1     האירוע קרה
+1843   -               -
+1844   **********      **********
+1845   GAL_MST_WR      GAL_MST_WR
+1846   -               -
+1847   PARAM 1         PARAM 1
+1848   MST-נוריות      MST-נוריות         1
+1849   MST-תצוגות      MST-תצוגות         2
+1850   MST-אינפור      MST-אינפור         3
+1851   -               -
+1852   PARAM 2         PARAM 2           4.1 לפי.תבלה בסעיף...........
+1853   -               -
+1854   PARAM 3         PARAM 3
+1855   WR - כבה        WR - כבה
+1856   WR -הדלק        WR -הדלק
+1857   -               -
+1858   **********      **********
+1859   GAL_MST_RD      GAL_MST_RD
+1860   -               -
+1861   PARAM 1         PARAM 1
+1862   RESET_TIME      RESET_TIME         1
+1863   בית תקלה        בית תקלה         2
+1864   מפסקים          מפסקים         3
+1865   SELFTST-RD      SELFTST-RD         4רק ביחידת שירות
+1866   בית פנימי       תוצאת בית פנימי5         בית פנימי
+1867   -               -
+1868   PARAM 2         PARAM 2           4.2 לפי.תבלה בסעיף...........
+1869   -               -
+1870   PARAM 3         PARAM 3
+1871   RD - כבה        RD - כבה
+1872   RD - הדלק       RD - הדלק
+1873   -               -
+1874   -               -
+1875   **********      **********
+1876   GALSLAVE        GALSLAVE
+1877   -               -
+1878   PARAM 1         PARAM 1
+1879   SLV-נוריות      SLV-נוריות         1
+1880   SLV-תצוגות      SLV-תצוגות         2
+1881   SLV-אינפור      SLV-אינפור         3
+1882   SLV-מפסקים      SLV-מפסקים         4
+1883   -               -
+1884   PARAM 2         PARAM 2           4.3 לפי.תבלה בסעיף...........
+1885   -               -
+1886   PARAM 3         PARAM 3
+1887   SLV - כבה       SLV - כבה         0
+1888   SLV - הדלק      SLV - הדלק         1
+1889   -               -
+1890   -               -
+1891   **********      **********
+1892   SHAFT_SIM       SHAFT_SIM          דימוי אותות מד עקיבה. כאשר קצב
+1893   -               -          (10MS-שינוי האותות הוא קבוע )כ
+1894   PARAM 1         PARAM 1                     CH-Q    (see DRIVER
+1895   PARAM 2         PARAM 2                     CH-A  RS_422_TXD of
+1896   -               -                                   RADA)
+1897   LD-01-01        LD-01-01         1
+1898   LD-01-02        LD-01-02         2
+1899   LD-01-03        LD-01-03         3
+1900   LD-01-04        LD-01-04         4
+1901   LD-01-05        LD-01-05         5
+1902   LD-01-06        LD-01-06         6
+1903   LD-01-07        LD-01-07         7
+1904   LD-01-08        LD-01-08         8
+1905   LD-01-09        LD-01-09         9
+1906   -               -
+1907   PARAM 3         PARAM 3                 .מספר הפולסים שיש למדוד
+1908   -               -          90°-מספר חיובי --Q מקדים A ב(1
+1909   -               -          90°-מספר שלילי --A מקדים Q ב(2
+1910   -               -          ...........0 כל מספר שונה-מ!!!
+1911   -               -
+1912   **********      **********
+1913   DELAY_DRV       DELAY_DRV
+1914   -               -
+1915   MILSEC          MILSEC         0
+1916   SECOND          SECOND         1
+1917   -               -
+1918   **********      **********
+1919   OP_LINEAR       OP_LINEAR           PAR1*PAR2+PAR3
+1920   -               -
+1921   -               -                    VALUE
+1922   PARAM 2         PARAM 2               גורם החפלה
+1923   PARAM 3         PARAM 3              גורם החיבור
+1924   -               -
+1925   PARAM 4         PARAM 4              שמירת תוצאה
+1926   Register        Register
+1927   -               -
+1928   **********      **********
+1929   IDR             IDR
+1930   or              or
+1931   IdrClrFlg       IdrClrFlg
+1933   PARAM 1         PARAM 1               מספר רצף אתחול הראשון שיש
+1934   CH A:אתחול      CH A:להריץ                         21        אתחול
+1935   PARAM 2         PARAM 2               - - - השני- - - - - - - -
+1936   CH B:אתחול      CH B:אתחול        16
+1937   PARAM 3         PARAM 3               - - השלישי- - - - - - - -
+1938   -               -
+1939   PARAM 4         PARAM 4               - - הרביעי- - - - - - - -
+1940   -               -
+1941   PARAM2/3/4      PARAM2/3/4           אם פרמטר 2 או3 או4 =1-: פרמטר
+1942   EMPTY           EMPTY        -1                 זה לא רלוונטי
+1943   -               -
+1944   -               -
+1945   -               -
+1946   **********      **********
+1947   לא בלולאה       לא בלולאה         0
+1948   סוף הלולאה      סוף הלולאה         3
+1949   **********      **********
+1950   INIT_SDLC       INIT_SDLC                 אתחול את כרטיס התקשורות
+1951   -               -                            SDLC לתקשורת
+1952   -               -
+1953   PARAM 1         PARAM 1           סוג היח''ן)מספרזה ייגזר כתובת
+1954   תרמי            היח''ן, אורך ההודעות בתקשורת, 1         תרמי
+1955   רמ''ח           תדר ה-SPT לפי  פרוטוקול CLDS( 2         רמ''ח
+1956   -               -
+1957   PARAM 2         PARAM 2              SDLC מוד העבודה של  תקשורת
+1958   SDLC MASTR      SDLC MASTR        10
+1959   SDLC SLAVE      SDLC SLAVE         3
+1960   -               -
+1961   **********      **********
+1962   FLIR_TX_RX      FLIR_TX_RX          קביעת תוכן ההודעה שתשלח בתשובה
+1963   -               -           למחשב הבק''ש וכן קליטת תשדורת
+1964   -               -                       ממחשב הבק''ש SDLC
+1965   -               -
+1966   PARAM 1         PARAM 1             נתון הקסדצימלי בגודל 61 ביט
+1967   -               -            2-אשר ישודר אל מחשב הבק''ש ב
+1968   -               -          (MSB) בתים נפרדים. הבית העליון
+1969   -               -          הינו בית ה-LORTNOC והבית התחון
+1970   -               -                   .הינו בית התקלות(LSB)
+1971   -               -          12H CONTROL :תחום ערכים מותרים
+1972   -               -                                  32H או
+1973   -               -                   FFH תקלות: H99-09  או
+1974   -               -
+1975   PARAM 2         PARAM 2             מספר הבית )31-1( שיש להחזיר
+1976   CONTROL         CONTROL         1           .מתוך ההודעה הנקלטה
+1977   DATA            DATA
+1978   -               -
+1979   PARAM 3         PARAM 3          BUSמספר ההודעה שיש-לכתוב דרך ה
+1980   -               -            0 או 2(, אם פרמטר זה שווה 1)
+1981   -               -               .BUS-לא נכתבת הודעה דרך ה
+1982   -               -               .0 - 2 :תחום ערכים מותרים
+1983   **********      **********
+1984   -               -
+1985   -               -
+1986   -               -
+1987   -               -
+1988   -               -
+1989   -               -
+1990   -               -
+1991   -               -
+1992   -               -
+1993   -               -
+1994   -               -
+1995   -               -
+1996   -               -
+1997   -               -
+1998   -               -
+1999   -               -
+2000   COMMON          COMMON PARAMETRS
+2001   ..              ..
+2002   MAIN SCR        MAIN SCR         0                    SCREEN NO.
+2003   CON ITA         CON ITA         1                    SCREEN NO.
+2004   CON CABLES      CON CABLES         2                    SCREEN NO.
+2005   קוד תקלה        קוד תקלה         3                    SCREEN NO.
+2006   ATP OK          ATP OK         4                    SCREEN NO.
+2007   ATP FAIL        ATP FAIL         5                    SCREEN NO.
+2008   MEAS OK         MEAS OK         6                    SCREEN NO.
+2009   MEAS FAIL       MEAS FAIL         7                    SCREEN NO.
+2010   Go to AIT       Go to AIT         8                    SCREEN NO.
+2011   WRONG ITA       WRONG ITA         9                    SCREEN NO.
+2012   ?לחזור          ?לחזור                              SCREEN NO.
+2013   אתחול           אתחול        11                    SCREEN NO.
+2014   יציה ממתח       יציה ממתח        12                    SCREEN NO.
+2015   ATP START       ATP START        13                    SCREEN NO.
+2016   ATP END         ATP END        14                    SCREEN NO.
+2017   *****           *****
+2020   סיום אבחון      סיום אבחון        10                      SEQ. NO.
+2021   A :אתחול        A :אתחול        12                      SEQ. NO.
+2022   B :אתחול        B :אתחול        16                      SEQ. NO.
+2023   יציה ממתח       יציה ממתח        13                      SEQ. NO.
+2025   *****           *****
+2028   ATP/PART        ATP/PART                                REGISTER
+2029   again           again                          REG. for "set"
+2030   לחזור           לחזור         1               For reg "again"
+2031   לא לחזור        לא לחזור         0               For reg "again"
+2035   *****           *****
+2036   PART. TEST      PART. TEST         0                  REG for"set"
+2037   ATP             ATP         1                  REG for"set"
+2038   -               -
+2039   -               -
+2040   -               -
+2041   -               -
+2042   -               -
+2043   -               -
+2044   -               -
+2045   -               -
+2046   -               -
+2047   -               -
+2048   -               -
+2049   -               -
+2050   -               -
+2051   -               -
+2052   -               -
+2053   -               -
+2054   -               -
+2055   -               -
+2056   -               -
+2057   -               -
+2058   -               -
+2059   -               -
+2060   -               -
+2061   -               -
+2062   -               -
+2063   ******          ******
+2064   L1-1            L1-1        10  SEQ. LINE NO.          LABEL
+2065   L7-1            L7-1         9  SEQ. LINE NO.          LABEL
+2066   L7-2            L7-2        12  SEQ. LINE NO.          LABEL
+2067   -               -            SEQ. LINE NO.          LABEL
+2068   L9-1            L9-1         9  SEQ. LINE NO.          LABEL
+2069   L9-2            L9-2        12  SEQ. LINE NO.          LABEL
+2070   L9-3            L9-3        17  SEQ. LINE NO.          LABEL
+2071   L14-1           L14-1        13  SEQ. LINE NO.          LABEL
+2072   L15-1           L15-1         4  SEQ. LINE NO.          LABEL
+2073   L15-2           L15-2        14
+2074   L15-3           L15-3        17
+2075   -               -
+2076   -               -
+2077   -               -
+2078   ******          ******
+2079   Parametrs       Parametrs added forYAHAB:.........
+2080   3V              3V         3         3 VOLT
+2081   ???             ???
+2082   rg-TIME         rg-TIME                                REGISTER
+2083   L22-1           L22-1        28  SEQ. LINE NO.          LABEL
+2084   L22-2           L22-2        35  SEQ. LINE NO.          LABEL
+2085   "PASS"          "PASS"         1         BULEAN
+2086   "FAIL"          "FAIL"         0         BULEAN
+2087   30 SEC          30 SEC        30         30 SEC
+2088   L22-3           L22-3        58  SEQ. LINE NO.          LABEL
+2089   L22-4           L22-4        65  SEQ. LINE NO.          LABEL
+2090   L22-5           L22-5        95  SEQ. LINE NO.          LABEL
+2091   L22-6           L22-6       102  SEQ. LINE NO.          LABEL
+2092   L22-7           L22-7       125  SEQ. LINE NO.          LABEL
+2093   L22-8           L22-8       132  SEQ. LINE NO.          LABEL
+2094   קטע סטנדרט      קטע סטנדרט        15       SEQ. NO.
+2095   התחלת הקטע      התחלת הקטע         1       LINE NO.
+2096   24V             24V        24        24 VOLT
+2097   AD PARAM        AD PARAM
+2098   MASK            MASK
+2099   MEASURED        MEASURED
+2100   -9V             -9V        -9
+2101   -6V             -6V        -6
+2102   -3V             -3V        -3
+2103   0V              0V         0
+2104   3V              3V         3
+2105   6V              6V         6
+2106   9V              9V         9
+2107   -10V            -10V       -10
+2108   CHAN CODE       CHAN CODE
+2109   RG              RG
+2110   L42-1           L42-1        34
+2111   L42-2           L42-2       110
+2112   L42-3           L42-3       111
+2113   10V             10V        10
+2114   -2V             -2V        -2
+2115   -4V             -4V        -4
+2116   -5V             -5V        -5
+2117   -7V             -7V        -7
+2118   2V              2V         2
+2119   4V              4V         4
+2120   5V              5V         5
+2121   7V              7V         7
+2122   -8V             -8V        -8
+2123   8V              8V         8
+2124   DAC             DAC
+2125   ADRESS          ADRESS
+2126   RO-CHAN         RO-CHAN
+2127   YAHAB-INP       YAHAB-INP
+2128   1V              1V         1
+2129   100usec         100usec    0.0001
+2130   5msec           5msec     0.005
+2131   20V             20V        20
+2132   -2.6V           -2.6V      -2.6
+2133   6.6V            6.6V       6.6
+2134   0.5V            0.5V       0.5
+2135   6.2V            6.2V       6.2
+2136   0.3V            0.3V       0.3
+2137   RG-RESULT       RG-RESULT
+2138   WR-????         WR-????
+2139   RD-????         RD-????
+2140   -1V             -1V        -1
+2141   -1.54V          -1.54V     -1.54
+2142   1.54V           1.54V      1.54
+2143   1.18V           1.18V      1.18
+2144   50mV            50mV      0.05
+2145   -1.18V          -1.18V     -1.18
+2146   40mV            40mV      0.04
+2147   -0.3V           -0.3V      -0.3
+2148   0.3V            0.3V       0.3
+2149   -1.5V           -1.5V      -1.5
+2150   1.5V            1.5V       1.5
+2151   measured H      measured H
+2152   measured L      measured L
+2153   Vin*9/10??      Vin*9/10??
+2154   Vin*K ????      Vin*K ????
+2155   100mV           100mV       0.1
+2156   -100mV          -100mV      -0.1
+2157   50mV            50mV      0.05
+2158   -50mV           -50mV     -0.05
+2159   4A              4A         4
+2160   25V             25V        25
+2161   26V             26V        26
+2162   27V             27V        27
+2163   0 ערוץ          0 ערוץ         0
+2164   1 ערוץ          1 ערוץ         1
+2165   2 ערוץ          2 ערוץ         2
+2166   3 ערוץ          3 ערוץ         3
+2167   4 ערוץ          4 ערוץ         4
+2168   3.5V rms        3.5V rms       3.5
+2169   40 HZ           40 HZ        40
+2170   SPEC1.INI       SPEC1.INI         1
+2171   TIME-OUT        TIME-OUT
+2172   30sec           30sec        30
+2173   SPEC2.INI       SPEC2.INI         2
+2174   SPEC3.INI       SPEC3.INI         3
+2175   SPEC4.INI       SPEC4.INI         4
+2176   SPEC5.INI       SPEC5.INI         5
+2177   SPEC6.INI       SPEC6.INI         6
+2178   SPEC7.INI       SPEC7.INI         7
+2179   SPEC8.INI       SPEC8.INI         8
+2180   SPEC9.INI       SPEC9.INI         9
+2181   SPEC10.INI      SPEC10.INI        10
+2182   SPEC11.INI      SPEC11.INI        11
+2183   GAIN            GAIN
+2184   RG              RG
+2185   SPEC1.DAT       SPEC1.DAT         1
+2186   SPEC2.DAT       SPEC2.DAT         2
+2187   SPEC3.DAT       SPEC3.DAT         3
+2188   SPEC4.DAT       SPEC4.DAT         4
+2189   5 ערוץ          5 ערוץ         5
+2190   SPEC33.INI      SPEC33.INI        33
+2191   SPEC35.INI      SPEC35.INI        35
+2192   SPEC12.INI      SPEC12.INI        12
+2193   SPEC19.INI      SPEC19.INI        19
+2194   SPEC13.INI      SPEC13.INI        13
+2195   SPEC14.INI      SPEC14.INI        14
+2196   SPEC20.INI      SPEC20.INI        20
+2197   SPEC5.DAT       SPEC5.DAT         5
+2198   SPEC6.DAT       SPEC6.DAT         6
+2199   SPEC7.DAT       SPEC7.DAT         7
+2200   SPEC8.DAT       SPEC8.DAT         8
+2201   SPEC9.DAT       SPEC9.DAT         9
+2202   SPEC10.DAT      SPEC10.DAT        10
+2203   SPEC11.DAT      SPEC11.DAT        11
+2204   SPEC12.DAT      SPEC12.DAT        12
+2205   SPEC13.DAT      SPEC13.DAT        13
+2206   SPEC14.DAT      SPEC14.DAT        14
+2207   SPEC15.DAT      SPEC15.DAT        15
+2208   SPEC16.DAT      SPEC16.DAT        16
+2209   SPEC17.DAT      SPEC17.DAT        17
+2210   SPEC18.DAT      SPEC18.DAT        18
+2211   SPEC19.DAT      SPEC19.DAT        19
+2212   0.2V            0.2V       0.2
+2213   3.3V            3.3V       3.3
+2214   -3.1V           -3.1V      -3.1
+2215   0.1V            0.1V       0.1
+2216   1000 HZ         1000 HZ      1000
+2217   -0.1V           -0.1V      -0.1
+2218   RESULT-END      RESULT-END
+2219   OFFSET1         OFFSET1
+2220   4.5V            4.5V       4.5
+2221   -4.5V           -4.5V      -4.5
+2222   L51-1           L51-1        90
+2223   L51-2           L51-2       100
+2224   -0.5V           -0.5V      -0.5
+2225   0.7V            0.7V       0.7
+2226   -0.7V           -0.7V      -0.7
+2227   OFFSET2         OFFSET2
+2228   0.07V           0.07V      0.07
+2229   -0.07V          -0.07V     -0.07
+2230   0.6V            0.6V       0.6
+2231   -0.6V           -0.6V      -0.6
+2232   0.4V            0.4V       0.4
+2233   -0.4V           -0.4V      -0.4
+2234   -0.2V           -0.2V      -0.2
+2235   31.25 KHZ       31.25 KHZ     31.25
+2236   10 KHZ          10 KHZ        10
+2237   20 KHZ          20 KHZ        20
+2238   30 KHZ          30 KHZ        30
+2239   SHIFT           SHIFT
+2240   L33-10          L33-10        91
+2241   L33-2           L33-2        32
+2242   L33-3           L33-3        34
+2243   L34-1           L34-1        40
+2244   L34-2           L34-2        53
+2245   "1"             "1"         0
+2246   "0"             "0"         1
+2247   OFFSET3         OFFSET3
+2248   L90-1           L90-1       244
+2249   L90-2           L90-2       260
+2250   L90-3           L90-3       275
+2251   AGND-OUT        AGND-OUT
+2252   AGND-IN         AGND-IN
+2253   OFFSET          OFFSET
+2254   Vin             Vin
+2255   K for ACND      K for ACND
+2256   K for DAC9      K for DAC9
+2257   K forDAC12      K forDAC12
+2258   0.1 SEC         0.1 SEC       0.1
+2259   16V             16V        16
+2260   40V             40V        40
+2261   200usec         200usec    0.0002
+2262   AZIM            AZIM
+2263   50 SEC          50 SEC        50
+2264   20 SEC          20 SEC        20
+2265   25 SEC          25 SEC        25
+2266   40 SEC          40 SEC        40
+2267   MEASUR(A/D      MEASUR(A/D
+2268   50usec          50usec   0.00005
+2269   L60-1           L60-1        98
+2270   L60-2           L60-2       107
+2271   L60-3           L60-3       115
+2272   L60-4           L60-4       124
+2273   L58-1           L58-1        90
+2274   L58-2           L58-2        99
+2275   L58-3           L58-3       106
+2276   L58-4           L58-4       115
+2277   L12-1           L12-1         3
+2278   MASK-1מונה      MASK-1מונה
+2279   MASK-2מונה      MASK-2מונה
+2280   MEASURE-1       MEASURE-1
+2281   MEASURE-2       MEASURE-2
+2282   CICKLE          CICKLE
+2283   CICKLE-FL       CICKLE-FL
+2284   L46-1           L46-1        13
+2285   L46-2           L46-2        24
+2286   L46-3           L46-3        35
+2287   L46-4           L46-4        39
+2288   L46-5           L46-5        50
+2289   L46-6           L46-6        61
+2290   L46-7           L46-7        72
+2291   L46-8           L46-8        76
+2292   15V             15V        15
+2293   15.5V           15.5V      15.5
+2294   1 SEC           1 SEC         1
+2295   OFFSET4         OFFSET4
+2296   OFFSET5         OFFSET5
+2297   L49-1           L49-1        30
+2298   L73-1           L73-1        16
+2299   L60-5           L60-5       102
+2300   L60-6           L60-6       119
+2301   L58-5           L58-5        94
+2302   L58-6           L58-6       110
+2303   L105-1          L105-1        35
+2304   L105-2          L105-2        48
+2305   L60-7           L60-7       428
+2306   L60-8           L60-8       444
+2307   L60-9           L60-9       431
+2308   L69-1           L69-1        17
+2309   L69-2           L69-2        21
+2310   L69-3           L69-3        25
+2311   L69-4           L69-4        38
+2312   L69-5           L69-5        42
+2313   L69-6           L69-6        46
+2314   L69-7           L69-7        86
+2315   L69-8           L69-8        90
+2316   L69-9           L69-9        94
+2317   0.2 SEC         0.2 SEC       0.2
+2318   PROG-CODE1      PROG-CODE1           F7SS1AS0AS1AC0         SQ1HE1
+2319   L33-4           L33-4        41
+2320   L33-5           L33-5        43
+2321   L33-6           L33-6        49
+2322   L33-7           L33-7        51
+2323   L33-8           L33-8        57
+2324   OFFSET1-1       OFFSET1-1
+2325   0.1HZ           0.1HZ       0.1
+2326   OFFSET4-1       OFFSET4-1
+2327   COUNT           COUNT
+2328   L48-1           L48-1        27
+2329   L48-2           L48-2        29
+2330   L48-3           L48-3       122
+2331   L48-4           L48-4       124
+2332   L33-9           L33-9        59
+2333   L106-1          L106-1        92
+2334   L106-2          L106-2       108
+2335   L106-3          L106-3       124
+2336   ADJUST          ADJUST       106
+2337   מעגל            מעגל        16
+2338   L48-5           L48-5       175
+2339   L48-6           L48-6       177
+2340   L48-7           L48-7       240
+2341   RG-1            RG-1
+2342   RG-2            RG-2
+2343   MEASURE-1       MEASURE-1
+2344   MEASURE-2       MEASURE-2
+2345   MEASURE-3       MEASURE-3
+2346   MEASURE-4       MEASURE-4
+2347   MEASURE-5       MEASURE-5
+2348   MEASURE-6       MEASURE-6
+2349   MEASURE-7       MEASURE-7
+2350   MEASURE-8       MEASURE-8
+2351   MEASURE-9       MEASURE-9
+2352   MEASURE-10      MEASURE-10
+2353   MEASURE-11      MEASURE-11
+2354   MEASURE-12      MEASURE-12
+2355   L109-1          L109-1         7
+2356   L109-2          L109-2        16
+2357   MEASURE-20      MEASURE-20
+2358   MEASURE-21      MEASURE-21
+2359   MEASURE-22      MEASURE-22
+2360   MEASURE-23      MEASURE-23
+2361   MEASURE-24      MEASURE-24
+2362   MEASURE-25      MEASURE-25
+2363   MEASURE-26      MEASURE-26
+2364   MEASURE-27      MEASURE-27
+2365   MEASURE-28      MEASURE-28
+2366   MEASURE-29      MEASURE-29
+2367   MEASURE-30      MEASURE-30
+2368   MEASURE-31      MEASURE-31
+2369   MEASURE-32      MEASURE-32
+2370   L110-1          L110-1        31
+2371   L110-2          L110-2        39
+2372   L110-3          L110-3        46
+2373   L110-4          L110-4        53
+2374   L110-5          L110-5       115
+2375   L110-6          L110-6        66
+2376   L110-7          L110-7        73
+2377   L110-8          L110-8        80
+2378   L110-9          L110-9        87
+2379   SPEC15.INI      SPEC15.INI        15
+2380   L48-8           L48-8       242
+2381   L48-9           L48-9       305
+2382   L48-10          L48-10       307
+2383   L48-11          L48-11       370
+2384   L48-12          L48-12       372
+2385   L48-13          L48-13
+2386   L48-14          L48-14
+2387   L90-4           L90-4        88
+2388   L90-5           L90-5       104
+2389   L90-6           L90-6       120
+2390   L90-7           L90-7       309
+2391   L90-8           L90-8       333
+2392   L90-9           L90-9       357
+2393   L90-10          L90-10       360
+2394   OFFSET-END      OFFSET-END
+2395   RESLT1-END      RESLT1-END
+2396   RESLT2-END      RESLT2-END
+2397   MEASURED-1      MEASURED-1
+2398   MEASURED-2      MEASURED-2
+2399   MEASURED-3      MEASURED-3
+2400   MEASURED-4      MEASURED-4
+2401   ADJUST-1        ADJUST-1
+2402   ADJUST-2        ADJUST-2
+2403   ADJUST-3        ADJUST-3
+2404   ADJUST-4        ADJUST-4
+2405   OFFSET(S2)      OFFSET(S2)
+2406   OFFSET(S6)      OFFSET(S6)
+2407   -               -
+2408   -               -
+2409   -               -
+2410   -               -
+2411   -               -
+2412   -               -
+2413   RG1-1           RG1-1
+2414   RG1-2           RG1-2
+2415   RG1-3           RG1-3
+2416   RG1-4           RG1-4
+2417   RG1-5           RG1-5
+2418   RG2-1           RG2-1
+2419   RG2-2           RG2-2
+2420   RG2-3           RG2-3
+2421   RG2-4           RG2-4
+2422   RG2-5           RG2-5
+2423   RG1             RG1
+2424   RG2             RG2
+2425   RG1-end         RG1-end
+2426   RG2-end         RG2-end
+2427   RG1-END         RG1-END
+2428   L110-10         L110-10        97
+2429   L69-10          L69-10        51
+2430   L69-11          L69-11        55
+2431   L69-12          L69-12        59
+2432   L69-13          L69-13        68
+2433   L69-14          L69-14        72
+2434   L69-15          L69-15        76
+2435   L69-16          L69-16        99
+2436   L69-17          L69-17       103
+2437   L69-18          L69-18       107
+2438   SPEC21.DAT      SPEC21.DAT        21
+2439   SPEC22.DAT      SPEC22.DAT        22
+2440   SPEC23.DAT      SPEC23.DAT        23
+2441   SPEC24.DAT      SPEC24.DAT        24
+2442   SPEC36.INI      SPEC36.INI        36
+2443   spec31.ini      spec31.ini        31
+2444   spec50.ini      spec50.ini        50
+2445   spec42.ini      spec42.ini        42
+2446   spec43.ini      spec43.ini        43
+2447   spec44.ini      spec44.ini        44
+2448   spec45.ini      spec45.ini        45
+2449   spec46.ini      spec46.ini        46
+2450   spec47.ini      spec47.ini        47
+2451   SPEC26.DAT      SPEC26.DAT        26
+2452   L200-1          L200-1        45
+2453   L200-2          L200-2        72
+2454   STAM            STAM      STAM`D ב-ƒ$$▌בhΦC/4	≡

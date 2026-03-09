@@ -1,0 +1,45 @@
+test       |46        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+remark     |======================================================|          |          |          |          |
+CON        |A-J3/81.1 |          |          |          |          |
+TST_YAHAB  |$00C6     |$4029     |-         |MEASURED-1|OK        |
+TST_YAHAB  |$00C6     |$4029     |-         |MEASURED-2|OK        |
+TST_YAHAB  |$00C6     |$4029     |-         |MEASURED-3|OK        |
+TST_YAHAB  |$00C6     |$4029     |-         |MEASURED-4|OK        |
+DISCON     |A-J3/81.1 |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |TEMPERATURE CIRCUIT SCALE FACTOR|          |          |          |          |
+CON        |A-J3/81.3 |          |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |READ A/D S19|          |          |          |          |
+TST_YAHAB  |$00C6     |$4029     |-         |MEASURED  |OK        |
+calculate  |multiply  |MEASURED  |2         |RESULT-END|          |
+comp_param |2V        |TOL ±     |0.5V      |RESULT-END|PASS      |
+DISCON     |A-J3/81.3 |          |          |          |          |
+remark     |----------|          |          |          |          |
+CON        |A-J3/81.2 |          |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |READ A/D S19|          |          |          |          |
+TST_YAHAB  |$00C6     |$4029     |-         |MEASURED  |OK        |
+calculate  |multiply  |MEASURED  |2         |RESULT-END|          |
+comp_param |-3V       |TOL ±     |0.5V      |RESULT-END|PASS      |
+DISCON     |A-J3/81.2 |          |          |          |          |
+remark     |----------|          |          |          |          |
+CON        |A-J3/81.1 |          |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |READ A/D S19|          |          |          |          |
+TST_YAHAB  |$00C6     |$4029     |-         |MEASURED  |OK        |
+calculate  |multiply  |MEASURED  |2         |RESULT-END|          |
+comp_param |-8V       |TOL ±     |0.6V      |RESULT-END|PASS      |
+DISCON     |A-J3/81.1 |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+DISCON     |A-J3/81.1 |          |          |          |          |
+DISCON     |A-J3/81.2 |          |          |          |          |
+DISCON     |A-J3/81.3 |          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |PASS      |
+test_end   |          |          |          |          |          |

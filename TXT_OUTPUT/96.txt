@@ -1,0 +1,78 @@
+test       |69        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |COUNT_ROT_AZ בדיקת כניסה|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0000     |-         |OK        |
+remark     |=================================|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 4 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |=================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FCFE    |0V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+remark     |----------|          |          |          |          |
+remark     |=================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FCFE    |-9V       |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |9V        |TOL ±     |0.3       |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FCFE    |9V        |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-9V       |TOL ±     |0.3       |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FCFE    |-6V       |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |6V        |TOL ±     |0.2       |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FCFE    |6V        |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-6V       |TOL ±     |0.2       |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FCFE    |-3V       |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |3V        |TOL ±     |0.1       |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FCFE    |3V        |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-3V       |TOL ±     |0.1       |RESULT-END|PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

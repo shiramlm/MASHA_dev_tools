@@ -1,0 +1,40 @@
+test       |34        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקת ערוצי פנימיים D/A אל היח''ן|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |READ FROM S16|          |          |          |          |
+TST_YAHAB  |$00C6     |$40F8     |-         |MEASURED  |OK        |
+TST_YAHAB  |$00C6     |$40F8     |-         |MEASURED  |OK        |
+comp_param |-4.94     |TOL ±     |0.075     |MEASURED  |PASS      |
+remark     |---------------------|          |          |          |          |
+remark     |READ FROM S31|          |          |          |          |
+TST_YAHAB  |$00C6     |$40E9     |-         |MEASURED  |OK        |
+TST_YAHAB  |$00C6     |$40E9     |-         |MEASURED  |OK        |
+comp_param |-2.55     |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |---------------------|          |          |          |          |
+remark     |READ FROM D8|          |          |          |          |
+TST_YAHAB  |$00C6     |$470A     |-         |MEASURED  |OK        |
+TST_YAHAB  |$00C6     |$470A     |-         |MEASURED  |OK        |
+comp_param |-1.93     |TOL ±     |0.075     |MEASURED  |PASS      |
+remark     |---------------------|          |          |          |          |
+remark     |READ FROM D15|          |          |          |          |
+TST_YAHAB  |$00C6     |$460B     |-         |MEASURED  |OK        |
+TST_YAHAB  |$00C6     |$460B     |-         |MEASURED  |OK        |
+comp_param |-0.69     |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |---------------------|          |          |          |          |
+remark     |READ FROM D24|          |          |          |          |
+TST_YAHAB  |$00C6     |$780C     |-         |MEASURED  |OK        |
+TST_YAHAB  |$00C6     |$780C     |-         |MEASURED  |OK        |
+comp_param |2.16      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |---------------------|          |          |          |          |
+remark     |READ FROM R5|          |          |          |          |
+TST_YAHAB  |$00C6     |$000D     |-         |MEASURED  |OK        |
+TST_YAHAB  |$00C6     |$000D     |-         |MEASURED  |OK        |
+comp_param |0.65      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

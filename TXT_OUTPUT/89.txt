@@ -1,0 +1,99 @@
+test       |58        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+INIT_SLOOP |          |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקת חוג מהירות מטכו מראה בהגבהה 5.3.19|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+SERVO_GAIN |D2A2      |0         |          |          |          |
+SERVO_GAIN |D2A1      |0         |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+SERVO_GAIN |D2A0      |0         |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |INPUT: A-J3/44|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0047     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Connect LOAD to C_AMP|          |          |          |          |
+CON        |A-J3/02-03|          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J3/44   |A-J4/28GND|          |          |
+SERVO_MUX  |MUXC-7 INP|MUXB-3 INP|MUXA-1 OUT|MUXS-1 INP|          |
+SERVO_CAL  |D2A-2     |0         |10        |1         |          |
+DISCON_MAT |DMM-1     |A-J3/44   |A-J4/28GND|          |          |
+remark     |---------------------------------|          |          |          |          |
+SERVO_MUX  |MUXC-8 INP|MUXD-1 INP|MUXB-4 INP|EMPTY     |          |
+SERVO_MUX  |MUXA-1 OUT|MUXS-1 INP|EMPTY     |EMPTY     |          |
+remark     |LOOP is opened!|          |          |          |          |
+SERVO_GAIN |D2A0      |0         |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+CON_MAT    |SPEC-CH1  |A-J3/44   |A-J4/28GND|          |          |
+CON_MAT    |SPEC-CH2  |A-J2/47   |A-J4/28GND|          |          |
+remark     |---------------------------------|          |          |          |          |
+remark     |Checking only U15(EL-CARD)|          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0020     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+SPEC_INIT  |SPEC11.INI|30        |          |          |          |
+delay      |SEC       |45        |          |          |          |
+BODE_GAL   |SPEC13.DAT|30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+SPEC_INIT  |SPEC12.INI|30        |          |          |          |
+delay      |SEC       |15        |          |          |          |
+BODE_GAL   |SPEC14.DAT|30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+DISCON_MAT |SPEC-CH1  |A-J3/44   |A-J4/28GND|          |          |
+DISCON_MAT |SPEC-CH2  |A-J2/47   |A-J4/28GND|          |          |
+remark     |---------------------------------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0000     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Disconnect LOAD from C_AMP|          |          |          |          |
+DISCON     |A-J3/02-03|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |בדיקות נוספות|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |A-J3/44 ספק מתח V7.0- בפין|          |          |          |          |
+remark     |TACHO_OUT |          |          |          |          |
+SERVO_MUX  |MUXS-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+CON_AO_DC  |for MUXS_2|0V        |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0720     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |OFFSET1   |OK        |
+remark     |READ from S2 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4018     |-         |OFFSET2   |OK        |
+remark     |--------------------------------------------|          |          |          |          |
+CON_AO_DC  |for MUXS_2|0.5V      |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |READ A/D(S6)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-0.23     |TOL ±     |50mV      |RESULT-END|PASS      |
+remark     |-----------|          |          |          |          |
+remark     |READ A/D(S2)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4018     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |RESULT-END|          |
+comp_param |-3.57     |TOL ±     |0.2       |RESULT-END|PASS      |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |for MUXS_2|-0.5V     |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |READ A/D(S6)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |0.23      |TOL ±     |50mV      |RESULT-END|PASS      |
+remark     |-----------|          |          |          |          |
+remark     |READ A/D(S2)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4018     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |RESULT-END|          |
+comp_param |3.57      |TOL ±     |0.2       |RESULT-END|PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+CON_AO_DC  |for MUXS_2|0V        |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

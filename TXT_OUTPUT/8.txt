@@ -1,0 +1,7 @@
+DMM_SETUP  |R-2-WIRES |AUTO-DMM  |MID       |          |          |
+delay      |MIL       |100       |          |          |          |
+CON_MAT    |DMM-1     |IDENT_1   |IDENT_2   |          |          |
+DMM_READ   |          |          |          |          |R-IDENT   |
+DISCON_MAT |DMM-1     |IDENT_1   |IDENT_2   |          |          |
+case       |fail      |SCR       |WRONG ITA |0         |          |
+set_attr   |ch main SC|MAIN SCR  |          |          |          |

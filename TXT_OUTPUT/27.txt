@@ -1,0 +1,24 @@
+test       |6         |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+delay      |SEC       |2         |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |5V SARUG  |          |          |          |          |
+CON_MAT    |DMM-1     |A-J2/27   |A-J2/28GND|          |          |
+DMM_READ   |          |          |          |          |+5V       |
+DISCON_MAT |DMM-1     |A-J2/27   |A-J2/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |24V SARUG |          |          |          |          |
+CON_MAT    |DMM-1     |A-J2/01   |A-J2/10GND|          |          |
+DMM_READ   |          |          |          |          |24V≤2V    |
+DISCON_MAT |DMM-1     |A-J2/01   |A-J2/10GND|          |          |
+remark     |24V LAMP  |          |          |          |          |
+CON_MAT    |DMM-1     |A-J2/17   |A-J2/04GND|          |          |
+DMM_READ   |          |          |          |          |24V≤2V    |
+DISCON_MAT |DMM-1     |A-J2/17   |A-J2/04GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

@@ -1,0 +1,108 @@
+test       |52        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |GYRO אתחול של|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+INIT_SLOOP |          |          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |A-J3/80 , A-J3/90 קצר פינים|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+WR_DIGITAL |K2(CARD)  |1         |1         |          |          |
+WR_DIGITAL |K3(CARD)  |1         |0         |          |          |
+delay      |MIL       |500       |          |          |          |
+CON        |A-J3/90;80|          |          |          |          |
+SERVO_GAIN |D2A2      |0         |          |          |          |
+SERVO_GAIN |D2A1      |0         |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+SERVO_GAIN |D2A0      |0         |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |D2A-2 איפוס מדויק של|          |          |          |          |
+CON_MAT    |DMM-1     |A-J3/79   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+SERVO_MUX  |MUXC-7 INP|MUXB-3 INP|MUXA-4 OUT|MUXV-1 INP|          |
+SERVO_CAL  |D2A-2     |0         |10        |1         |          |
+DISCON_MAT |DMM-1     |A-J3/79   |A-J4/28GND|          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |A-J3/98 & A-J3/79 סגור חוג בקרה בין פינים|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+SERVO_MUX  |MUXZ-2 INP|MUXN-3 OUT|MUXN-4 OUT|EMPTY     |          |
+SERVO_MUX  |MUXC-4 INP|MUXD-1 INP|MUXB-4 INP|EMPTY     |          |
+SERVO_GAIN |D2A0      |-1        |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+DISCON     |A-J3/90;80|          |          |          |          |
+SERVO_MUX  |MUXD-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+CON_AO_DC  |SPI1/SERVO|0         |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |EL אתחול של|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$8000     |-         |OK        |
+CON_AO_DC  |A-J9/25   |0V        |          |          |          |
+CON_AO_DC  |A-J9/26   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 41 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$13FBF    |0V        |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 11 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |0         |-         |OK        |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+remark     |******************************************************|          |          |          |          |
+CON_AO_DC  |SPI1/SERVO|0.1       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |0.5±0.1V  |
+remark     |----------|          |          |          |          |
+CON_AO_DC  |SPI1/SERVO|0.2       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |1±0.2V    |
+remark     |----------|          |          |          |          |
+CON_AO_DC  |SPI1/SERVO|0.3       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |1.5±0.3V  |
+remark     |-------------------------------------------|          |          |          |          |
+CON_AO_DC  |SPI1/SERVO|-0.1      |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-0.5±0.1V |
+remark     |----------|          |          |          |          |
+CON_AO_DC  |SPI1/SERVO|-0.2      |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-1±0.2V   |
+remark     |----------|          |          |          |          |
+CON_AO_DC  |SPI1/SERVO|-0.3      |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-1.5±0.3V |
+remark     |------------------------------------------------------|          |          |          |          |
+INIT_SLOOP |          |          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

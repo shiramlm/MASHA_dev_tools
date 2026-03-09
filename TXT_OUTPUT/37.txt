@@ -1,0 +1,58 @@
+test       |24        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$0000     |-         |OK        |
+TST_YAHAB  |$00C5     |$1092     |$0000     |-         |OK        |
+remark     |בדיקת תקשורת כוונת מפקד|          |          |          |          |
+RS232_INIT |3         |$0002     |$0000     |1         |          |
+WR_DIGITAL |COMS:TX EN|1         |0         |          |          |
+WR_DIGITAL |COMS:RX EN|1         |0         |          |          |
+CON        |COMS_D:TX |          |          |          |          |
+CON        |COMS_D:RX |          |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$0008     |0         |OK        |
+RD_DIGITAL |A-J9/24   |1         |          |          |0         |
+TST_YAHAB  |$00C5     |$1090     |$0002     |0         |OK        |
+RD_DIGITAL |A-J9/24   |1         |          |          |1         |
+RD_DIGITAL |A-J9/21   |1         |          |          |1         |
+TST_YAHAB  |$00C4     |$109A     |$0CFF     |0         |$6D       |
+TST_YAHAB  |$00C5     |$1094     |$0000     |0         |OK        |
+TST_YAHAB  |$00C4     |$109A     |$0CFF     |0         |$6F       |
+RD_DIGITAL |A-J9/21   |1         |          |          |0         |
+WR_DIGITAL |A-J9/22   |1         |0         |          |OK        |
+RD_DIGITAL |A-J9/22   |1         |          |          |OK        |
+TST_YAHAB  |$00A2     |RESULT    |0         |0         |$180      |
+TST_YAHAB  |$00C5     |$1094     |$01FE     |0         |OK        |
+WR_DIGITAL |A-J9/22   |1         |0         |          |OK        |
+RD_DIGITAL |A-J9/22   |1         |          |          |OK        |
+TST_YAHAB  |$00A2     |RESULT    |0         |0         |$1FE      |
+WR_DIGITAL |COMS:TX EN|1         |1         |          |          |
+WR_DIGITAL |COMS:RX EN|1         |1         |          |          |
+RS232_ST   |          |          |          |          |OK        |
+delay      |MIL       |10        |          |          |          |
+TST_YAHAB  |$00C4     |$109A     |$0CFF     |0         |$7D       |
+delay      |MIL       |10        |          |          |          |
+TST_YAHAB  |$00C4     |$1094     |$01FF     |0         |$1AD      |
+delay      |MIL       |10        |          |          |          |
+TST_YAHAB  |$00C4     |$1094     |$01FF     |0         |$67       |
+delay      |MIL       |10        |          |          |          |
+TST_YAHAB  |$00C4     |$1094     |$01FF     |0         |$1F       |
+delay      |MIL       |10        |          |          |          |
+TST_YAHAB  |$00C4     |$1094     |$01FF     |0         |$0000     |
+delay      |MIL       |10        |          |          |          |
+TST_YAHAB  |$00C4     |$1094     |$01FF     |0         |$15X      |
+delay      |MIL       |10        |          |          |          |
+TST_YAHAB  |$00C4     |$1094     |$01FF     |0         |$19C      |
+delay      |MIL       |10        |          |          |          |
+TST_YAHAB  |$00C4     |$1094     |$01FF     |0         |$1E0      |
+delay      |MIL       |10        |          |          |          |
+TST_YAHAB  |$00C4     |$1094     |$01FF     |0         |$1FF      |
+delay      |MIL       |10        |          |          |          |
+TST_YAHAB  |$00C4     |$109A     |$0CFF     |0         |$6D       |
+delay      |MIL       |10        |          |          |          |
+RS232_INIT |3         |$000C     |$0003     |0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

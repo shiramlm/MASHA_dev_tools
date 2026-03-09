@@ -1,0 +1,85 @@
+test       |17        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+RESET_COMM |          |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |SCU       |          |          |          |          |
+remark     |-----------------------------------|          |          |          |          |
+remark     |PORT_SARG (OUT_MINI)|          |          |          |          |
+remark     |-------   |          |          |          |          |
+push_param |SCU-MASTER|TX-to UUT |CLOCK_2   |DATA_OUT 2|          |
+push_param |DATA_IN 6 |31.25 KHZ |BIT9_OFF  |8 bits    |          |
+push_param |INVERT    |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |-------------------------------------------|          |          |          |          |
+INIT_SCU   |          |          |          |          |          |
+SCU_in/out |מט''ל     |$8001     |EMPTY     |EMPTY     |OK        |
+delay      |SEC       |1         |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D4     |$1040     |$0003     |0         |OK        |
+TST_YAHAB  |$00D4     |$1060     |$00FF     |0         |OK        |
+remark     |----------|          |          |          |          |
+INIT_SCU   |          |          |          |          |          |
+SCU_in/out |מט''ל     |$8001     |EMPTY     |EMPTY     |OK        |
+delay      |SEC       |1         |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D4     |$1040     |$0003     |0         |$0000     |
+TST_YAHAB  |$00D4     |$1060     |$00FF     |0         |$80       |
+TST_YAHAB  |$00D4     |$1060     |$00FF     |0         |$1        |
+remark     |-------------------------------------------|          |          |          |          |
+INIT_SCU   |          |          |          |          |          |
+SCU_in/out |מט''ל     |$AABB     |EMPTY     |EMPTY     |OK        |
+delay      |SEC       |1         |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D4     |$1040     |$0003     |0         |$0000     |
+TST_YAHAB  |$00D4     |$1060     |$00FF     |0         |$AA       |
+TST_YAHAB  |$00D4     |$1060     |$00FF     |0         |$BB       |
+remark     |-----------------------|          |          |          |          |
+remark     |PORT_LASR (ML)|          |          |          |          |
+remark     |-------   |          |          |          |          |
+push_param |SCU-MASTER|TX-to UUT |CLOCK_1   |DATA_OUT 1|          |
+push_param |DATA_IN 6 |31.25 KHZ |BIT9_OFF  |8 bits    |          |
+push_param |INVERT    |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |----------|          |          |          |          |
+INIT_SCU   |          |          |          |          |          |
+SCU_in/out |מט''ל     |$8001     |EMPTY     |EMPTY     |OK        |
+delay      |SEC       |1         |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+delay      |SEC       |1         |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+delay      |SEC       |2         |          |          |          |
+TST_YAHAB  |$00D4     |$1040     |$0003     |0         |OK        |
+delay      |SEC       |2         |          |          |          |
+TST_YAHAB  |$00D4     |$1020     |$00FF     |0         |OK        |
+remark     |----------|          |          |          |          |
+INIT_SCU   |          |          |          |          |          |
+SCU_in/out |מט''ל     |$8001     |EMPTY     |EMPTY     |OK        |
+delay      |SEC       |2         |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+delay      |SEC       |1         |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+delay      |SEC       |2         |          |          |          |
+TST_YAHAB  |$00D4     |$1040     |$000C     |0         |$0000     |
+TST_YAHAB  |$00D4     |$1020     |$00FF     |0         |$80       |
+TST_YAHAB  |$00D4     |$1020     |$00FF     |0         |$1        |
+remark     |----------|          |          |          |          |
+INIT_SCU   |          |          |          |          |          |
+SCU_in/out |מט''ל     |$ABBA     |EMPTY     |EMPTY     |OK        |
+delay      |SEC       |2         |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+delay      |SEC       |1         |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+delay      |SEC       |2         |          |          |          |
+TST_YAHAB  |$00D4     |$1040     |$000C     |0         |$0000     |
+TST_YAHAB  |$00D4     |$1020     |$00FF     |0         |$AB       |
+TST_YAHAB  |$00D4     |$1020     |$00FF     |0         |$BA       |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

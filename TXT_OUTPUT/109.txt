@@ -1,0 +1,19 @@
+remark     |******************************************************|          |          |          |          |
+calculate  |minus     |RG-2      |RG-1      |MEASURED  |          |
+remark     |ABSOLUTE  |          |          |          |          |
+comp_param |5         |TOL ±     |5         |MEASURED  |OK        |
+case       |MEAS=PAR 4|LABEL     |L109-1    |1         |FAIL      |
+calculate  |multiply  |MEASURED  |-1        |MEASURED  |PASS      |
+label      |L109-1    |          |          |          |          |
+remark     |---------------------|          |          |          |          |
+remark     |MEASURE   |          |          |          |          |
+comp_param |0.85      |TOL ±     |0.65      |MEASURED  |OK        |
+case       |MEAS=PAR 4|LABEL     |L109-2    |1         |          |
+remark     |---------------------|          |          |          |          |
+remark     |COUNT FAIL|          |          |          |          |
+calculate  |plus      |CICKLE-FL |1         |CICKLE-FL |          |
+remark     |---------------------|          |          |          |          |
+label      |L109-2    |          |          |          |          |
+set        |RG-1      |RG-2      |          |          |          |
+remark     |******************************************************|          |          |          |          |
+return     |2         |          |          |          |          |

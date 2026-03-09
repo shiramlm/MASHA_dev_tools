@@ -1,0 +1,39 @@
+test       |2         |          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+screen     |40        |IN KEY    |          |          |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |Power supply|          |          |          |          |
+CON_PS_HP  |24V       |V-4Hi/4Lo |V/GND     |4A        |          |
+CON        |+5V(PS-02)|          |          |          |          |
+screen     |50        |NO STOP   |          |          |OK        |
+delay      |SEC       |2         |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |24VPS     |          |          |          |          |
+CON_MAT    |DMM-1     |A-J2/53   |A-J2/04GND|          |          |
+delay      |MIL       |200       |          |          |          |
+DMM_READ   |          |          |          |          |24V≤2V    |
+DISCON_MAT |DMM-1     |A-J2/53   |A-J2/04GND|          |          |
+remark     |======================================================|          |          |          |          |
+screen     |41        |IN KEY    |          |          |OK        |
+screen     |50        |NO STOP   |          |          |OK        |
+delay      |SEC       |2         |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |24VPS     |          |          |          |          |
+CON_MAT    |DMM-1     |A-J2/53   |A-J2/04GND|          |          |
+delay      |MIL       |200       |          |          |          |
+DMM_READ   |          |          |          |          |0±5V      |
+DISCON_MAT |DMM-1     |A-J2/53   |A-J2/04GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |B :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

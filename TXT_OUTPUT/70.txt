@@ -1,0 +1,51 @@
+test       |42        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0001     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J3/66   |A-J3/76   |          |          |
+delay      |MIL       |200       |          |          |          |
+DMM_READ   |          |          |          |          |0V        |
+DISCON_MAT |DMM-1     |A-J3/66   |A-J3/76   |          |          |
+remark     |---------------------|          |          |          |          |
+SCOP_SETUP |SCOP-CH1  |40        |0.005     |DC        |          |
+SCOP_SETUP |SCOP-CH2  |40        |0.005     |DC        |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0002     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |SCP-CH1   |A-J3/66   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+SCOP-READ  |SCP-CH1   |VTOP      |1V        |POSITIVE  |14.5 VAC  |
+DISCON_MAT |SCP-CH1   |A-J3/66   |A-J4/28GND|          |          |
+remark     |---------------------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0003     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J3/66   |A-J3/76   |          |          |
+delay      |MIL       |200       |          |          |          |
+DMM_READ   |          |          |          |          |+15V      |
+DISCON_MAT |DMM-1     |A-J3/66   |A-J3/76   |          |          |
+remark     |---------------------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0030     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D S7|          |          |          |          |
+TST_YAHAB  |$00C6     |$4068     |-         |MEASURED  |OK        |
+delay      |SEC       |2         |          |          |          |
+TST_YAHAB  |$00C6     |$4068     |-         |MEASURED  |OK        |
+comp_param |-1V       |TOL ±     |0.2V      |MEASURED  |PASS      |
+remark     |---------------------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0010     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D S7|          |          |          |          |
+TST_YAHAB  |$00C6     |$4068     |-         |MEASURED  |OK        |
+comp_param |3.3V      |TOL ±     |0.5V      |MEASURED  |PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

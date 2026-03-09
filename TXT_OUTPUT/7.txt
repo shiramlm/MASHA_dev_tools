@@ -1,0 +1,14 @@
+remark     |------------------------------------------------------|          |          |          |          |
+case       |fail last |LABEL     |L7-1      |0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |בדיקת PTA עברה בהצלחה|          |          |          |          |
+screen     |ATP OK    |IN KEY    |          |          |OK        |
+case       |uncond    |LABEL     |L7-2      |0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |בדיקת PTA נכשלה|          |          |          |          |
+label      |L7-1      |          |          |          |          |
+screen     |ATP FAIL  |IN KEY    |          |          |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+label      |L7-2      |          |          |          |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+set        |ATP/PART  |PART. TEST|          |          |          |

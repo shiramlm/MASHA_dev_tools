@@ -1,0 +1,101 @@
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |INIT      |          |          |          |          |
+remark     |======================================================|          |          |          |          |
+remark     |Read MEMORY|          |          |          |          |
+TST_YAHAB  |$00C2     |$10560    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C2     |$10200    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C2     |$10201    |$FFFF     |0         |OK        |
+remark     |----------|          |          |          |          |
+remark     |page NO 21|          |          |          |          |
+TST_YAHAB  |$00C2     |$10501    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C2     |$10502    |$FFFF     |0         |OK        |
+remark     |page NO 171|          |          |          |          |
+TST_YAHAB  |$00C2     |$12A81    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C2     |$12A82    |$FFFF     |0         |OK        |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00D2     |$10560    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00D2     |$10200    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00D2     |$10201    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00D2     |$10203    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00D2     |$10205    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00D2     |$10481    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00D2     |$10485    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00D2     |$10501    |$FFFF     |0         |OK        |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C2     |$1054F    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C2     |$10551    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C2     |$10552    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C2     |$10553    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C2     |$10554    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C2     |$10555    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C2     |$10556    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C2     |$10557    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C2     |$10557    |$FFFF     |0         |OK        |
+remark     |======================================================|          |          |          |          |
+remark     |Write MEMORY|          |          |          |          |
+TST_YAHAB  |$00C3     |$1AAAA    |$00AA     |0         |OK        |
+TST_YAHAB  |$00C3     |$15554    |$0055     |0         |OK        |
+TST_YAHAB  |$00C3     |$1AAAA    |$00A0     |0         |OK        |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C3     |$1AAAB    |$00AA     |0         |OK        |
+TST_YAHAB  |$00C3     |$15555    |$0055     |0         |OK        |
+TST_YAHAB  |$00C3     |$1AAAB    |$00A0     |0         |OK        |
+remark     |======================================================|          |          |          |          |
+remark     |Write MEMORY|          |          |          |          |
+TST_YAHAB  |$00D3     |$1AAAA    |$00AA     |0         |OK        |
+TST_YAHAB  |$00D3     |$15554    |$0055     |0         |OK        |
+TST_YAHAB  |$00D3     |$1AAAA    |$00A0     |0         |OK        |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00D3     |$1AAAB    |$00AA     |0         |OK        |
+TST_YAHAB  |$00D3     |$15555    |$0055     |0         |OK        |
+TST_YAHAB  |$00D3     |$1AAAB    |$00A0     |0         |OK        |
+remark     |======================================================|          |          |          |          |
+TST_YAHAB  |$00D3     |$10200    |$0044     |0         |OK        |
+TST_YAHAB  |$00D3     |$10201    |$0055     |0         |OK        |
+remark     |======================================================|          |          |          |          |
+TST_YAHAB  |$00C3     |$10560    |$0022     |0         |OK        |
+TST_YAHAB  |$00C3     |$10200    |$0044     |0         |OK        |
+TST_YAHAB  |$00C3     |$10201    |$0055     |0         |OK        |
+remark     |----------|          |          |          |          |
+remark     |page NO 21|          |          |          |          |
+TST_YAHAB  |$00C3     |$10501    |$0033     |0         |OK        |
+TST_YAHAB  |$00C3     |$10502    |$0055     |0         |OK        |
+remark     |----------|          |          |          |          |
+remark     |page NO 171|          |          |          |          |
+TST_YAHAB  |$00C3     |$12A81    |$0022     |0         |OK        |
+TST_YAHAB  |$00C3     |$12A82    |$0044     |0         |OK        |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C3     |$1054F    |$0011     |0         |OK        |
+TST_YAHAB  |$00C3     |$10551    |$0022     |0         |OK        |
+TST_YAHAB  |$00C3     |$10552    |$0033     |0         |OK        |
+TST_YAHAB  |$00C3     |$10553    |$0044     |0         |OK        |
+TST_YAHAB  |$00C3     |$10554    |$0055     |0         |OK        |
+TST_YAHAB  |$00C3     |$10555    |$0066     |0         |OK        |
+TST_YAHAB  |$00C3     |$10556    |$0077     |0         |OK        |
+TST_YAHAB  |$00C3     |$10557    |$0088     |0         |OK        |
+TST_YAHAB  |$00C3     |$10557    |$0088     |0         |OK        |
+remark     |=======================================|          |          |          |          |
+remark     |======================================================|          |          |          |          |
+remark     |Write to I/O|          |          |          |          |
+TST_YAHAB  |$00C5     |$10540    |$0011     |0         |OK        |
+TST_YAHAB  |$00C5     |$10580    |$0011     |0         |OK        |
+TST_YAHAB  |$00C5     |$12AC0    |$0011     |0         |OK        |
+TST_YAHAB  |$00C5     |$12B00    |$0011     |0         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Read from I/O|          |          |          |          |
+TST_YAHAB  |$00C6     |$10540    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C6     |$10580    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C6     |$12AC0    |$FFFF     |0         |OK        |
+TST_YAHAB  |$00C6     |$12B00    |$FFFF     |0         |OK        |
+remark     |======================================================|          |          |          |          |
+remark     |Clean MEMORY|          |          |          |          |
+TST_YAHAB  |$00C3     |$10540    |$0000     |0         |OK        |
+TST_YAHAB  |$00C3     |$10580    |$0000     |0         |OK        |
+TST_YAHAB  |$00C3     |$12AC0    |$0000     |0         |OK        |
+TST_YAHAB  |$00C3     |$12B00    |$0000     |0         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |

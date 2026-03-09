@@ -1,0 +1,82 @@
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+CON_AO_AC  |1V        |0.1HZ     |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |READ FROM D1 (A/D)|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+CON        |A-J5/80(SR|          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+set        |CICKLE    |0         |          |          |          |
+set        |CICKLE-FL |0         |          |          |          |
+delay      |SEC       |1         |          |          |          |
+label      |L46-1     |          |          |          |          |
+TST_YAHAB  |$00C6     |$400A     |-         |MEASURE-1 |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$400A     |-         |MEASURE-2 |OK        |
+calculate  |minus     |MEASURE-1 |MEASURE-2 |MEASURED  |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |Make ABSOLUTE|          |          |          |          |
+comp_param |5         |TOL ±     |5         |MEASURED  |PASS      |
+case       |pass      |LABEL     |L46-2     |0         |FAIL      |
+dec_failur |1         |          |          |          |          |
+calculate  |multiply  |MEASURED  |-1        |MEASURED  |PASS      |
+label      |L46-2     |          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+tst        |MEASURED  |          |          |          |0.65±0.45 |
+case       |pass      |LABEL     |L46-3     |0         |          |
+dec_failur |1         |          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |COUNT FAIL|          |          |          |          |
+calculate  |plus      |CICKLE-FL |1         |CICKLE-FL |          |
+tst        |CICKLE-FL |          |          |          |3 ERRORS  |
+case       |MEAS=PAR 4|LABEL     |L46-4     |4         |          |
+remark     |-------------------------------------------|          |          |          |          |
+label      |L46-3     |          |          |          |          |
+calculate  |plus      |CICKLE    |1         |CICKLE    |          |
+tst        |CICKLE    |          |          |          |OK        |
+case       |MEAS/PAR 4|LABEL     |L46-1     |10        |          |
+label      |L46-4     |          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+DISCON     |A-J5/80(SR|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |READ FROM D2(A/D)|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+CON        |A-J5/87(SR|          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+set        |CICKLE    |0         |          |          |          |
+set        |CICKLE-FL |0         |          |          |          |
+delay      |SEC       |1         |          |          |          |
+label      |L46-5     |          |          |          |          |
+TST_YAHAB  |$00C6     |$410A     |-         |MEASURE-1 |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$410A     |-         |MEASURE-2 |OK        |
+calculate  |minus     |MEASURE-1 |MEASURE-2 |MEASURED  |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |Make ABSOLUTE|          |          |          |          |
+comp_param |5         |TOL ±     |5         |MEASURED  |PASS      |
+case       |pass      |LABEL     |L46-6     |0         |FAIL      |
+dec_failur |1         |          |          |          |          |
+calculate  |multiply  |MEASURED  |-1        |MEASURED  |PASS      |
+label      |L46-6     |          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+tst        |MEASURED  |          |          |          |0.65±0.45 |
+case       |pass      |LABEL     |L46-7     |0         |          |
+dec_failur |1         |          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |COUNT FAIL|          |          |          |          |
+calculate  |plus      |CICKLE-FL |1         |CICKLE-FL |          |
+tst        |CICKLE-FL |          |          |          |3 ERRORS  |
+case       |MEAS=PAR 4|LABEL     |L46-8     |4         |          |
+remark     |-------------------------------------------|          |          |          |          |
+label      |L46-7     |          |          |          |          |
+calculate  |plus      |CICKLE    |1         |CICKLE    |          |
+tst        |CICKLE    |          |          |          |OK        |
+case       |MEAS/PAR 4|LABEL     |L46-5     |10        |          |
+label      |L46-8     |          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+DISCON     |A-J5/87(SR|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |

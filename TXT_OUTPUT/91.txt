@@ -1,0 +1,37 @@
+test       |55        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקה דיגיטלית|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$5028     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from EL|          |          |          |          |
+TST_YAHAB  |$00C4     |$1194     |$00FF     |-         |$39       |
+remark     |---------------------|          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$A042     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from EL|          |          |          |          |
+TST_YAHAB  |$00C4     |$1194     |$00FF     |-         |$C6       |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Sent RESET via Port 1980 of the card I/O_INT|          |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |$0100     |-         |OK        |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |0         |-         |OK        |
+remark     |+++++++++++++++++++++|          |          |          |          |
+delay      |SEC       |25        |          |          |          |
+remark     |+++++++++++++++++++++|          |          |          |          |
+remark     |Read from EL|          |          |          |          |
+TST_YAHAB  |$00C4     |$1194     |$00FF     |-         |$0000     |
+remark     |------------------------------------------------------|          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

@@ -1,0 +1,307 @@
+test       |30        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |D_A BIT   |          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |0V        |-         |OK        |
+TST_YAHAB  |$00C7     |$1FCFE    |0V        |-         |OK        |
+TST_YAHAB  |$00C7     |$2FCFE    |0V        |-         |OK        |
+TST_YAHAB  |$00C7     |$3FCFE    |0V        |-         |OK        |
+remark     |-----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$F3FB     |0V        |-         |OK        |
+TST_YAHAB  |$00C7     |$1F3FB    |0V        |-         |OK        |
+TST_YAHAB  |$00C7     |$2F3FB    |0V        |-         |OK        |
+TST_YAHAB  |$00C7     |$3F3FB    |0V        |-         |OK        |
+remark     |-----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |0V        |-         |OK        |
+TST_YAHAB  |$00C7     |$1CFEF    |0V        |-         |OK        |
+TST_YAHAB  |$00C7     |$2CFEF    |0V        |-         |OK        |
+TST_YAHAB  |$00C7     |$3CFEF    |0V        |-         |OK        |
+remark     |-----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FBF     |0V        |-         |OK        |
+TST_YAHAB  |$00C7     |$13FBF    |0V        |-         |OK        |
+TST_YAHAB  |$00C7     |$23FBF    |0V        |-         |OK        |
+TST_YAHAB  |$00C7     |$33FBF    |0V        |-         |OK        |
+remark     |-----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.5       |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |******************************************************|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |FOR Vin=±10V|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC1|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC2|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$1FCFE    |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$1FCFE    |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$1FCFE    |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC3|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$2FCFE    |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$2FCFE    |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$2FCFE    |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC4|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FCFE    |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FCFE    |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FCFE    |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC5|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$F3FB     |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$F3FB     |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$F3FB     |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC6|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$1F3FB    |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$1F3FB    |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$1F3FB    |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC7|          |          |          |          |
+TST_YAHAB  |$00C7     |$2F3FB    |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.64      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$2F3FB    |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.38      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$2F3FB    |0V        |-         |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC8|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$3F3FB    |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$3F3FB    |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$3F3FB    |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC9|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC10|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$1CFEF    |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$1CFEF    |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$1CFEF    |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC11|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC12|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$3CFEF    |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$3CFEF    |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$3CFEF    |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC13|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FBF     |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FBF     |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FBF     |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC14|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$13FBF    |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$13FBF    |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$13FBF    |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC15|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$23FBF    |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$23FBF    |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$23FBF    |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE TO DAC16|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

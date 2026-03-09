@@ -1,0 +1,49 @@
+test       |27        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |******************************************************|          |          |          |          |
+INIT_SLOOP |          |          |          |          |          |
+remark     |Connect V via A-J3/44 to card EL|          |          |          |          |
+SERVO_MUX  |MUXS-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+CON_AO_DC  |for MUXS_2|0         |          |          |          |
+CON_MAT    |DMM-1     |A-J9/15   |A-J4/16GND|          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET    |          |
+DISCON_MAT |DMM-1     |A-J9/15   |A-J4/28GND|          |          |
+remark     |----------|          |          |          |          |
+CON_AO_DC  |for MUXS_2|0.4       |          |          |          |
+CON_MAT    |DMM-1     |A-J9/15   |A-J4/16GND|          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J9/15   |A-J4/16GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-6.05±0.2V|
+remark     |----------|          |          |          |          |
+CON_AO_DC  |for MUXS_2|0.6       |          |          |          |
+CON_MAT    |DMM-1     |A-J9/15   |A-J4/16GND|          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J9/15   |A-J4/16GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-9.05±0.25|
+remark     |=================================|          |          |          |          |
+CON_AO_DC  |for MUXS_2|-0.4      |          |          |          |
+CON_MAT    |DMM-1     |A-J9/15   |A-J4/16GND|          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J9/15   |A-J4/16GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |6.05±0.2V |
+remark     |----------|          |          |          |          |
+CON_AO_DC  |for MUXS_2|-0.6      |          |          |          |
+CON_MAT    |DMM-1     |A-J9/15   |A-J4/16GND|          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J9/15   |A-J4/16GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |9.05±0.25V|
+remark     |----------|          |          |          |          |
+CON_AO_DC  |for MUXS_2|0         |          |          |          |
+DCON_AO_DC |for MUXS_2|          |          |          |          |
+remark     |----------|          |          |          |          |
+INIT_SLOOP |          |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |

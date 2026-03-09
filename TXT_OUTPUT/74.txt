@@ -1,0 +1,15 @@
+test       |45        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$00F0     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D S7|          |          |          |          |
+TST_YAHAB  |$00C6     |$4068     |-         |MEASURED  |OK        |
+comp_param |-3.1V     |TOL ±     |0.2V      |MEASURED  |PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

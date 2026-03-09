@@ -1,0 +1,14 @@
+screen     |קוד תקלה  |NO STOP   |          |          |OK        |
+select     |err const |200       |          |          |          |
+select     |err const |201       |          |          |          |
+select     |err const |202       |          |          |          |
+select     |err const |203       |          |          |          |
+select     |err const |204       |          |          |          |
+select     |err const |205       |          |          |          |
+select     |err varia |0         |          |          |          |
+select     |err varia |0         |          |          |          |
+select     |err varia |0         |          |          |          |
+select     |err varia |0         |          |          |          |
+select     |err varia |0         |          |          |          |
+select     |err string|-         |          |          |          |
+select_rd  |          |          |          |          |          |

@@ -1,0 +1,88 @@
+test       |62        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+INIT_SLOOP |          |          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקת מסכם אזימוט יצוב 5.3.21|          |          |          |          |
+remark     |======================================================|          |          |          |          |
+remark     |"TEST MIR VEL AZ" בדיקת כניסה|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |אפס מתחים |          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+CON_AO_DC  |A-J9/27   |0V        |          |          |          |
+CON_AO_DC  |A-J9/28   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 61 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |"AZ OFFSET" ערוץ|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 3 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |"AZ DIG HND" ערוץ|          |          |          |          |
+TST_YAHAB  |$00C7     |$2FCFE    |0         |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |"AZ POS ERR OUT" ערוץ|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+SERVO_MUX  |MUXU-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+remark     |--------------------------------------------|          |          |          |          |
+remark     |A-J7/19 סםק מתח V01- בפין|          |          |          |          |
+remark     |A-J7/19   |          |          |          |          |
+CON_AO_DC  |for MUXU_2|-10V      |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |6.1±0.2V  |
+remark     |----------------------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0100     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+tst        |MEASURED  |          |          |          |-2.87V    |
+remark     |-----------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0300     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+tst        |MEASURED  |          |          |          |-4.23V    |
+remark     |---------------------|          |          |          |          |
+remark     |A-J7/19 סםק מתח V01+ בפין|          |          |          |          |
+remark     |A-J7/19   |          |          |          |          |
+CON_AO_DC  |for MUXU_2|10V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-6.1±0.2V |
+remark     |----------------------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0100     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+tst        |MEASURED  |          |          |          |2.87V     |
+remark     |-----------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0300     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+tst        |MEASURED  |          |          |          |4.2±0.2V  |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

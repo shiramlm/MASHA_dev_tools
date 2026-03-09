@@ -1,0 +1,64 @@
+remark     |******************************************************|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+set        |MEASURED  |0         |          |          |          |
+CON_VREF   |RO-CHAN   |REF EXTERN|1         |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_RO     |RO-CHAN   |YAHAB-INP |          |          |          |
+delay      |SEC       |3         |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+RO_SET     |RO-CHAN   |11.8V     |0         |          |          |
+delay      |SEC       |2         |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+comp_param |0         |TOL ±     |0.022     |MEASURED  |PASS      |
+case       |pass      |LABEL     |L49-1     |0         |          |
+dec_failur |1         |          |          |          |          |
+comp_param |360       |TOL ±     |0.022     |MEASURED  |PASS      |
+label      |L49-1     |          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+RO_SET     |RO-CHAN   |11.8V     |30        |          |          |
+delay      |SEC       |2         |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+comp_param |30        |TOL ±     |0.022     |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+RO_SET     |RO-CHAN   |11.8V     |90        |          |          |
+delay      |SEC       |2         |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+comp_param |90        |TOL ±     |0.022     |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+RO_SET     |RO-CHAN   |11.8V     |135       |          |          |
+delay      |SEC       |2         |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+comp_param |135       |TOL ±     |0.022     |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+RO_SET     |RO-CHAN   |11.8V     |180       |          |          |
+delay      |SEC       |2         |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+comp_param |180       |TOL ±     |0.022     |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+RO_SET     |RO-CHAN   |11.8V     |240       |          |          |
+delay      |SEC       |2         |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+comp_param |240       |TOL ±     |0.022     |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+RO_SET     |RO-CHAN   |11.8V     |315       |          |          |
+delay      |SEC       |2         |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C8     |ADRESS    |-         |MEASURED  |OK        |
+comp_param |315       |TOL ±     |0.022     |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+DISCON_RO  |RO-CHAN   |YAHAB-INP |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+return     |2         |          |          |          |          |

@@ -1,0 +1,77 @@
+test       |43        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |BIT בדיקת |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |(EL) "LOG-BITE" בדיקת|          |          |          |          |
+CMD_3210032|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0001     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0000     |-         |OK        |
+delay      |SEC       |2         |          |          |          |
+set        |MASK      |$000A     |          |          |          |
+TST_YAHAB  |$00C4     |$1190     |MASK      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+case       |MEAS=PAR 4|LABEL     |L200-1    |$0002     |          |
+CMD_3210031|          |          |          |          |          |
+CMD_3210035|          |          |          |          |          |
+remark     |A-J3/80 , A-J3/90 קצר פינים|          |          |          |          |
+WR_DIGITAL |K2(CARD)  |1         |1         |          |          |
+CON        |A-J3/90;80|          |          |          |          |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0001     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+set        |MASK      |$000A     |          |          |          |
+TST_YAHAB  |$00C4     |$1190     |MASK      |-         |$2        |
+delay      |MIL       |200       |          |          |          |
+remark     |----------|          |          |          |          |
+remark     |0.75 V RMS -ספק בפין 09/3J מתח גדול מ|          |          |          |          |
+DISCON     |A-J3/90;80|          |          |          |          |
+WR_DIGITAL |K1(CARD)  |1         |1         |          |          |
+WR_DIGITAL |K2(CARD)  |1         |0         |          |          |
+WR_DIGITAL |K3(CARD)  |1         |0         |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0000     |-         |OK        |
+set        |MASK      |$000A     |          |          |          |
+remark     |READ "BITO"|          |          |          |          |
+TST_YAHAB  |$00C4     |$1190     |MASK      |-         |$0000     |
+delay      |SEC       |10        |          |          |          |
+set        |MASK      |$000A     |          |          |          |
+remark     |READ "BITO"|          |          |          |          |
+TST_YAHAB  |$00C4     |$1190     |MASK      |-         |$2        |
+case       |UNCOND    |LABEL     |L200-2    |-         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+label      |L200-1    |          |          |          |          |
+CMD_3210036|          |          |          |          |          |
+CMD_3210037|          |          |          |          |          |
+CMD_3210038|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0001     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+set        |MASK      |$000A     |          |          |          |
+TST_YAHAB  |$00C4     |$1190     |MASK      |-         |$2        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0000     |-         |OK        |
+TST_YAHAB  |$00C4     |$1190     |MASK      |-         |$2        |
+delay      |SEC       |11        |          |          |          |
+CMD_3210321|          |          |          |          |          |
+WR_DIGITAL |K2(CARD)  |1         |1         |          |          |
+CON        |A-J3/90;80|          |          |          |          |
+CMD_3210322|          |          |          |          |          |
+TST_YAHAB  |$00C4     |$1190     |MASK      |-         |$0000     |
+CMD_3210039|          |          |          |          |          |
+CMD_3210040|          |          |          |          |          |
+DISCON     |A-J3/90;80|          |          |          |          |
+WR_DIGITAL |K1(CARD)  |1         |1         |          |          |
+WR_DIGITAL |K2(CARD)  |1         |0         |          |          |
+WR_DIGITAL |K3(CARD)  |1         |0         |          |          |
+delay      |MIL       |200       |          |          |          |
+CMD_3210041|          |          |          |          |          |
+TST_YAHAB  |$00C4     |$1190     |MASK      |-         |$2        |
+CMD_3210034|          |          |          |          |          |
+label      |L200-2    |          |          |          |          |
+CMD_3210042|          |          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

@@ -1,0 +1,42 @@
+test       |37        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |בדיקת דסקריטיים|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0001     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+set        |MASK      |$0009     |          |          |          |
+TST_YAHAB  |$00C4     |$1190     |MASK      |-         |$0000     |
+remark     |---------------------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+set        |MASK      |$0009     |          |          |          |
+TST_YAHAB  |$00C4     |$1190     |MASK      |-         |$0000     |
+delay      |SEC       |11        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C4     |$1190     |MASK      |-         |$1        |
+remark     |------------------------------------------------------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1190     |$0001     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+set        |MASK      |$0009     |          |          |          |
+TST_YAHAB  |$00C4     |$1190     |MASK      |-         |$0000     |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Sent RESET via Port 1980 of the card I/O_INT|          |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |$0100     |-         |OK        |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |0         |-         |OK        |
+remark     |+++++++++++++++++++++|          |          |          |          |
+delay      |SEC       |25        |          |          |          |
+remark     |+++++++++++++++++++++|          |          |          |          |
+TST_YAHAB  |$00C4     |$1190     |MASK      |-         |$1        |
+remark     |------------------------------------------------------|          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

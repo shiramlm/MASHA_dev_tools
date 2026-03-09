@@ -1,0 +1,27 @@
+RESET      |RESET NO.4|          |          |          |          |
+CON        |+5V(PS-02)|          |          |          |          |
+screen     |44        |IN KEY    |          |          |OK        |
+screen     |83        |IN KEY    |          |          |OK        |
+CMD_3210403|          |          |          |          |          |
+CMD_3210404|          |          |          |          |          |
+CON        |A-J7/22(SR|          |          |          |          |
+CMD_3210405|          |          |          |          |          |
+CON        |A-J1/27(SR|          |          |          |          |
+CMD_3210406|          |          |          |          |          |
+CON        |A-J1/28(SR|          |          |          |          |
+CMD_3210407|          |          |          |          |          |
+CON_PS_HP  |24V       |V-4Hi/4Lo |V/GND     |4A        |          |
+CMD_3210408|          |          |          |          |          |
+CMD_3210409|          |          |          |          |          |
+run        |ver4elbi  |0         |0         |0         |          |
+CMD_3210410|          |          |          |          |          |
+CMD_3210411|          |          |          |          |          |
+screen     |49        |IN KEY    |          |          |OK        |
+DCON_PS_HP |          |          |          |          |          |
+RESET      |RESET NO.4|          |          |          |          |
+CMD_3210412|          |          |          |          |          |
+DISCON     |+5V(PS-02)|          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |B :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+CMD_3210413|          |          |          |          |          |

@@ -1,0 +1,66 @@
+test       |20        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |ELOP INTERRUPT|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |COMMINT   |          |          |          |          |
+remark     |======================================================|          |          |          |          |
+remark     |Clean memory|          |          |          |          |
+TST_YAHAB  |$00C3     |$2FF00    |$0000     |0         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Close interrupt|          |          |          |          |
+WR_DIGITAL |A-J1/04   |1         |0         |          |          |
+TST_YAHAB  |$00C9     |0         |0         |0         |OK        |
+remark     |Check memory|          |          |          |          |
+TST_YAHAB  |$00C2     |$2FF00    |$FFFF     |0         |$0000     |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Open interrupt|          |          |          |          |
+WR_DIGITAL |A-J1/04   |1         |1         |          |          |
+remark     |Check memory|          |          |          |          |
+TST_YAHAB  |$00C2     |$2FF00    |$FFFF     |0         |$4        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Clean memory|          |          |          |          |
+TST_YAHAB  |$00C3     |$2FF00    |$0000     |0         |OK        |
+remark     |Check memory|          |          |          |          |
+TST_YAHAB  |$00C2     |$2FF00    |$FFFF     |0         |$0000     |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Close interrupt|          |          |          |          |
+WR_DIGITAL |A-J1/04   |1         |0         |          |          |
+remark     |======================================================|          |          |          |          |
+remark     |ANGLE0    |          |          |          |          |
+remark     |======================================================|          |          |          |          |
+remark     |Close interrupt|          |          |          |          |
+remark     |Write "0" to "ZIZ_ENABLE" ("ANGLE0")|          |          |          |          |
+TST_YAHAB  |$00C5     |$108C     |$8010     |0         |OK        |
+CON        |A-J5/22(SR|          |          |          |          |
+DISCON     |A-J5/22(SR|          |          |          |          |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C0     |0         |0         |0         |OK        |
+remark     |Check memory|          |          |          |          |
+TST_YAHAB  |$00C2     |$2FF00    |$FFFF     |0         |$0000     |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Open interrupt|          |          |          |          |
+remark     |Write "1" to "ZIZ_ENABLE" (ANGLE0)|          |          |          |          |
+TST_YAHAB  |$00C5     |$108C     |$8000     |0         |OK        |
+CON        |A-J5/22(SR|          |          |          |          |
+DISCON     |A-J5/22(SR|          |          |          |          |
+remark     |----------|          |          |          |          |
+remark     |Check memory|          |          |          |          |
+TST_YAHAB  |$00C2     |$2FF00    |$FFFF     |0         |$3        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Clean memory|          |          |          |          |
+TST_YAHAB  |$00C3     |$2FF00    |$0000     |0         |OK        |
+remark     |Check memory|          |          |          |          |
+TST_YAHAB  |$00C2     |$2FF00    |$FFFF     |0         |$0000     |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Close interrupt|          |          |          |          |
+remark     |Write "0" to "ZIZ_ENABLE" (ANGLE0)|          |          |          |          |
+TST_YAHAB  |$00C5     |$108C     |$8010     |0         |OK        |
+CON        |A-J5/22(SR|          |          |          |          |
+DISCON     |A-J5/22(SR|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

@@ -1,0 +1,38 @@
+screen     |אתחול     |NO STOP   |          |          |OK        |
+RESET      |RESET NO.4|          |          |          |          |
+WR_DIGITAL |SET A     |1         |0         |          |          |
+RESET_COMM |          |          |          |          |          |
+RS422-DIS  |          |          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |INIT for SERVO-LOOP card|          |          |          |          |
+INIT_SLOOP |          |          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |System ON/OFF SWITCH - "ON"|          |          |          |          |
+CON        |A-J2/25-40|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |Power supply|          |          |          |          |
+CON_PS_HP  |24V       |V-4Hi/4Lo |V/GND     |4A        |          |
+CON        |+5V(PS-02)|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+delay      |SEC       |5         |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |Connect communication "GAL"|          |          |          |          |
+CON        |A+:CON/DIS|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+CON        |A-:CON/DIS|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+CON        |B+:CON/DIS|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+CON        |B-:CON/DIS|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+INIT_GAL   |CHAN-B    |YAHAB     |SLAVE     |          |          |
+delay      |SEC       |1         |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |Delay for BUILT-IN test of YAHAB|          |          |          |          |
+delay      |SEC       |5         |          |          |          |
+delay      |SEC       |5         |          |          |          |
+delay      |SEC       |5         |          |          |          |
+delay      |SEC       |5         |          |          |          |
+delay      |SEC       |5         |          |          |          |
+delay      |SEC       |5         |          |          |          |
+dummy      |          |          |          |          |          |

@@ -1,0 +1,17 @@
+test       |18        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |FIFO      |          |          |          |          |
+INIT_FIFO  |11        |          |          |          |          |
+START_FIFO |          |          |          |          |          |
+TST_YAHAB  |$00A3     |$0000     |0         |0         |PASS      |
+TST_YAHAB  |$00A3     |$112233   |0         |0         |PASS      |
+TST_YAHAB  |$00A3     |$1234567  |0         |0         |PASS      |
+STOP_FIFO  |0         |          |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

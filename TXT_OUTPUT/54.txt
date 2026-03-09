@@ -1,0 +1,179 @@
+test       |57        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקת חוג מהירות מג'ירו מראה בהגבהה 5.3.18|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |אפס מתחים |          |          |          |          |
+INIT_SLOOP |          |          |          |          |          |
+remark     |A-J3/44   |          |          |          |          |
+SERVO_MUX  |MUXS-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+remark     |A-J7/12, A-J9/25, A-J9/26|          |          |          |          |
+CON_AO_DC  |A-J7/12   |0V        |          |          |          |
+CON_AO_DC  |A-J9/25   |0V        |          |          |          |
+CON_AO_DC  |A-J9/26   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 41 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$13FBF    |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 11 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |0         |-         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+SERVO_GAIN |D2A2      |0         |          |          |          |
+SERVO_GAIN |D2A1      |0         |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+SERVO_GAIN |D2A0      |0         |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0047     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Connect LOAD to C_AMP|          |          |          |          |
+CON        |A-J3/02-03|          |          |          |          |
+remark     |======================================================|          |          |          |          |
+remark     |INPUT: A-J7/13|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/13   |A-J4/28GND|          |          |
+SERVO_MUX  |MUXC-7 INP|MUXB-3 INP|MUXA-2 OUT|MUXT-1 INP|          |
+SERVO_CAL  |D2A-2     |0         |10        |1         |          |
+DISCON_MAT |DMM-1     |A-J7/13   |A-J4/28GND|          |          |
+remark     |----------|          |          |          |          |
+SERVO_MUX  |MUXC-8 INP|MUXD-1 INP|MUXB-4 INP|EMPTY     |          |
+SERVO_MUX  |MUXA-2 OUT|MUXT-1 INP|EMPTY     |EMPTY     |          |
+SERVO_GAIN |D2A0      |-0.25     |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+CON_MAT    |SPEC-CH1  |A-J7/13   |A-J4/28GND|          |          |
+CON_MAT    |SPEC-CH2  |A-J7/38   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |LOOP is closed!|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |Int1 & Int2|          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$00E0     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+SPEC_INIT  |SPEC1.INI |30        |          |          |          |
+delay      |SEC       |45        |          |          |          |
+BODE_GAL   |SPEC5.DAT |30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+SPEC_INIT  |SPEC2.INI |30        |          |          |          |
+delay      |SEC       |15        |          |          |          |
+BODE_GAL   |SPEC6.DAT |30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+remark     |Int1      |          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$00A0     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+SPEC_INIT  |SPEC1.INI |30        |          |          |          |
+delay      |SEC       |45        |          |          |          |
+BODE_GAL   |SPEC8.DAT |30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+remark     |Int2      |          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0060     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+SPEC_INIT  |SPEC1.INI |30        |          |          |          |
+delay      |SEC       |45        |          |          |          |
+BODE_GAL   |SPEC9.DAT |30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+remark     |Int1 & Int2 : in the mode "invertor"|          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0020     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+SPEC_INIT  |SPEC1.INI |30        |          |          |          |
+delay      |SEC       |45        |          |          |          |
+BODE_GAL   |SPEC11.DAT|30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+remark     |----------|          |          |          |          |
+remark     |LOOP is opened!|          |          |          |          |
+SERVO_GAIN |D2A0      |0         |          |          |          |
+delay      |MIL       |500       |          |          |          |
+SPEC_INIT  |SPEC1.INI |30        |          |          |          |
+delay      |SEC       |45        |          |          |          |
+BODE_GAL   |SPEC10.DAT|30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+DISCON_MAT |SPEC-CH1  |A-J7/13   |A-J4/28GND|          |          |
+DISCON_MAT |SPEC-CH2  |A-J7/38   |A-J4/28GND|          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0000     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Disconnect LOAD from C_AMP|          |          |          |          |
+DISCON     |A-J3/02-03|          |          |          |          |
+remark     |======================================================|          |          |          |          |
+remark     |בדיקות נוספות|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+remark     |J9/26,J9/25,J3/96,J7/13 אפס את מתחי הכניסה בפינים|          |          |          |          |
+remark     |---------------------|          |          |          |          |
+remark     |J7/13     |          |          |          |          |
+CON_AO_DC  |for MUXT_2|0V        |          |          |          |
+SERVO_MUX  |MUXT-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+remark     |---------------------|          |          |          |          |
+remark     |J3/96, J9/25,J9/26|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$8000     |-         |OK        |
+CON_AO_DC  |A-J9/25   |0V        |          |          |          |
+CON_AO_DC  |A-J9/26   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 41 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$13FBF    |0V        |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 11 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |0         |-         |OK        |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+delay      |SEC       |2         |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |          |
+DMM_READ   |          |          |          |          |0±0.1V    |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |VEL_LOOP_OUT|          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+CON_AO_DC  |A-J7/12   |0V        |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0520     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |OFFSET1   |OK        |
+remark     |-------------------------------------------|          |          |          |          |
+AO_SET     |A-J7/12   |0.5V      |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |1.65±0.1V |
+remark     |----------|          |          |          |          |
+AO_SET     |A-J7/12   |-0.5V     |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-1.65±0.1V|
+remark     |-------------------------------------------|          |          |          |          |
+remark     |CONTROL_OUT|          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+CON_AO_DC  |A-J7/12   |0V        |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0920     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |OFFSET1   |OK        |
+remark     |-------------------------------------------|          |          |          |          |
+AO_SET     |A-J7/12   |0.5V      |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-1.37V    |
+remark     |----------|          |          |          |          |
+AO_SET     |A-J7/12   |-0.5V     |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |1.37V     |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

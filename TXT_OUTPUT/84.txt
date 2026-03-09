@@ -1,0 +1,171 @@
+test       |48        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |EL_DIG_HND בדיקת כניסה|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+remark     |J9/26,J9/25,J3/96,J7/13 אפס את מתחי הכניסה בפינים|          |          |          |          |
+remark     |---------------------|          |          |          |          |
+remark     |J7/13     |          |          |          |          |
+CON_AO_DC  |for MUXT_2|0V        |          |          |          |
+SERVO_MUX  |MUXT-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+remark     |---------------------|          |          |          |          |
+remark     |J3/96, J9/25,J9/26|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$8000     |-         |OK        |
+CON_AO_DC  |A-J9/25   |0V        |          |          |          |
+CON_AO_DC  |A-J9/26   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 41 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$13FBF    |0V        |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 11 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |0         |-         |OK        |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+delay      |SEC       |2         |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |          |
+DMM_READ   |          |          |          |          |0±0.1V    |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 11 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |--------------------------------------------|          |          |          |          |
+remark     |+9V       |          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+remark     |Write to D/A (11)|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |9V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |-4.95     |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$4000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |-0.5      |TOL ±     |0.05      |RESULT-END|PASS      |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |+6V       |          |          |          |          |
+remark     |Write to D/A (11)|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |6V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |-3.3      |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$4000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |-0.34     |TOL ±     |0.05      |RESULT-END|PASS      |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |+3V       |          |          |          |          |
+remark     |Write to D/A (11)|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |3V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |-1.65     |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$4000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |-0.17     |TOL ±     |0.05      |RESULT-END|PASS      |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |-3V       |          |          |          |          |
+remark     |Write to D/A (11)|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |-3V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |1.65      |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$4000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |0.17      |TOL ±     |0.05      |RESULT-END|PASS      |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |-6V       |          |          |          |          |
+remark     |Write to D/A (11)|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |-6V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |3.3       |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$4000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |0.34      |TOL ±     |0.05      |RESULT-END|PASS      |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |-9V       |          |          |          |          |
+remark     |Write to D/A (11)|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |-9V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |4.95      |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$4000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |0.5       |TOL ±     |0.05      |RESULT-END|PASS      |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

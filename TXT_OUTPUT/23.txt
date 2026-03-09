@@ -1,0 +1,37 @@
+test       |12        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+delay      |SEC       |2         |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |+10V      |          |          |          |          |
+remark     |METEO     |          |          |          |          |
+CON_MAT    |DMM-1     |A-J6/05   |A-J6/17GND|          |          |
+delay      |MIL       |200       |          |          |          |
+DMM_READ   |          |          |          |          |+10V      |
+store_mes  |dmm-1     |1         |0         |measured H|+10V      |
+DISCON_MAT |DMM-1     |A-J6/05   |A-J6/17GND|          |          |
+remark     |-10V      |          |          |          |          |
+CON_MAT    |DMM-1     |A-J4/27   |A-J6/17GND|          |          |
+delay      |MIL       |200       |          |          |          |
+DMM_READ   |          |          |          |          |-10V      |
+store_mes  |dmm-1     |1         |0         |measured L|+10V      |
+DISCON_MAT |DMM-1     |A-J4/27   |A-J6/17GND|          |          |
+remark     |±10V      |          |          |          |          |
+calculate  |plus      |measured H|measured L|MEASURED  |          |
+tst        |MEASURED  |          |          |          |±20 mV    |
+remark     |--------------------------------|          |          |          |          |
+remark     |+10V      |          |          |          |          |
+CON_MAT    |DMM-1     |A-J4/26   |A-J6/17GND|          |          |
+delay      |MIL       |200       |          |          |          |
+DMM_READ   |          |          |          |          |+10V      |
+store_mes  |dmm-1     |1         |0         |measured H|+10V      |
+DISCON_MAT |DMM-1     |A-J4/26   |A-J6/17GND|          |          |
+remark     |±10V      |          |          |          |          |
+calculate  |plus      |measured H|measured L|MEASURED  |          |
+tst        |MEASURED  |          |          |          |±20 mV    |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

@@ -1,0 +1,97 @@
+test       |25        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |PORT 108A בדיקת STUPTUO של|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |WRITE     |          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$0A05     |-         |OK        |
+RD_DIGITAL |A-J5/66   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J3/31   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J6/46   |0         |          |          |LOW       |
+set        |MASK      |$0080     |          |          |          |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$108E     |MASK      |-         |$80       |
+RD_DIGITAL |A-J5/75   |0         |          |          |LOW       |
+RD_DIGITAL |A-J3/30   |0         |          |          |LOW       |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |WRITE     |          |          |          |          |
+TST_YAHAB  |$00C5     |$108A     |$058A     |-         |OK        |
+RD_DIGITAL |A-J5/66   |0         |          |          |LOW       |
+RD_DIGITAL |A-J3/31   |0         |          |          |LOW       |
+RD_DIGITAL |A-J6/46   |1         |          |          |HIGH      |
+set        |MASK      |$0080     |          |          |          |
+remark     |READ      |          |          |          |          |
+TST_YAHAB  |$00C4     |$108E     |MASK      |-         |$0000     |
+RD_DIGITAL |A-J5/75   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J3/30   |1         |          |          |HIGH      |
+remark     |******************************************************|          |          |          |          |
+remark     |PORT 108C-בדיקת ה|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |OUTPUTS בדיקות|          |          |          |          |
+remark     |WRITE     |          |          |          |          |
+TST_YAHAB  |$00C5     |$108C     |$22B5     |-         |OK        |
+remark     |READ      |          |          |          |          |
+set        |MASK      |$8000     |          |          |          |
+TST_YAHAB  |$00C4     |$1086     |MASK      |-         |$8000     |
+set        |MASK      |$0001     |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK      |-         |$1        |
+set        |MASK      |$8080     |          |          |          |
+TST_YAHAB  |$00C4     |$108C     |MASK      |-         |$8000     |
+set        |MASK      |$8000     |          |          |          |
+TST_YAHAB  |$00C4     |$108E     |MASK      |-         |$0000     |
+remark     |----------|          |          |          |          |
+RD_DIGITAL |A-J4/24   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J4/05   |0         |          |          |LOW       |
+RD_DIGITAL |A-J4/06   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J5/77   |0         |          |          |LOW       |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+CON_MAT    |DMM-1     |A-J4/04   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+DMM_READ   |          |          |          |          |"1"       |
+DISCON_MAT |DMM-1     |A-J4/04   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/100  |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+DMM_READ   |          |          |          |          |"1"       |
+DISCON_MAT |DMM-1     |A-J5/100  |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+DMM_SETUP  |R-2-WIRES |AUTO-DMM  |AUTO-DMM  |          |          |
+delay      |MIL       |500       |          |          |          |
+CON_MAT    |DMM-1     |A-J4/04   |A-J5/100  |          |          |
+delay      |MIL       |500       |          |          |          |
+DMM_READ   |          |          |          |          |SHORT     |
+DISCON_MAT |DMM-1     |A-J4/04   |A-J5/100  |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |הצב ערכים הפוכים|          |          |          |          |
+remark     |WRITE     |          |          |          |          |
+TST_YAHAB  |$00C5     |$108C     |$014A     |-         |OK        |
+remark     |READ      |          |          |          |          |
+set        |MASK      |$8000     |          |          |          |
+TST_YAHAB  |$00C4     |$1086     |MASK      |-         |$0000     |
+set        |MASK      |$0001     |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK      |-         |$0000     |
+set        |MASK      |$8080     |          |          |          |
+TST_YAHAB  |$00C4     |$108C     |MASK      |-         |$80       |
+set        |MASK      |$8000     |          |          |          |
+TST_YAHAB  |$00C4     |$108E     |MASK      |-         |$8000     |
+remark     |----------|          |          |          |          |
+RD_DIGITAL |A-J4/24   |0         |          |          |LOW       |
+RD_DIGITAL |A-J4/05   |1         |          |          |HIGH      |
+RD_DIGITAL |A-J4/06   |0         |          |          |LOW       |
+RD_DIGITAL |A-J5/77   |1         |          |          |HIGH      |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+CON_MAT    |DMM-1     |A-J4/04   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+DMM_READ   |          |          |          |          |"1"       |
+DISCON_MAT |DMM-1     |A-J4/04   |A-J4/28GND|          |          |
+DMM_SETUP  |R-2-WIRES |AUTO-DMM  |AUTO-DMM  |          |          |
+CON_MAT    |DMM-1     |A-J4/04   |A-J5/100  |          |          |
+DMM_READ   |          |          |          |          |OPEN      |
+DISCON_MAT |DMM-1     |A-J4/04   |A-J5/100  |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

@@ -1,0 +1,93 @@
+test       |70        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקת מסכם אזימות כוח 5.3.22|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |AZ_STB_POS_ERR  בדיקת כניסת|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |אפס מתחים |          |          |          |          |
+remark     |A-J9/27, A-J9/28|          |          |          |          |
+CON_AO_DC  |A-J9/27   |0V        |          |          |          |
+CON_AO_DC  |A-J9/28   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 1 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 4 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FCFE    |0         |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0020     |-         |OK        |
+remark     |-------------------------------------------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0F20     |-         |OK        |
+remark     |READ A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |OFFSET2   |OK        |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 1 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |-9V       |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0F20     |-         |OK        |
+remark     |READ A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |4.095V    |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |9V        |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0F20     |-         |OK        |
+remark     |READ A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-4.095V   |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |-6V       |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0F20     |-         |OK        |
+remark     |READ A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |2.73V     |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |6V        |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0F20     |-         |OK        |
+remark     |READ A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-2.73V    |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |-3V       |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0F20     |-         |OK        |
+remark     |READ A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |1.37V     |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |3V        |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0F20     |-         |OK        |
+remark     |READ A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-1.37V    |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

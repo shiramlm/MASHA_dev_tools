@@ -1,0 +1,10 @@
+RESET_COMM |          |          |          |          |          |
+DCON_PS_HP |          |          |          |          |          |
+RESET      |4         |          |          |          |          |
+IdrClrFlg  |CH A:אתחול|EMPTY     |EMPTY     |EMPTY     |          |
+remark     |------------------------------------------           -|          |          |          |          |
+ai_start   |CLOSE CASE|0         |          |          |OK        |
+case       |fail last |LABEL     |L1-1      |0         |          |
+set_attr   |main menu |usual run |          |          |          |
+chng_tps   |..        |325       |          |          |          |
+label      |L1-1      |          |          |          |          |

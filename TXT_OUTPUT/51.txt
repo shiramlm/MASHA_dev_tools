@@ -1,0 +1,81 @@
+test       |47        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |---------------------|          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+set        |SEQ NO.   |52        |          |          |          |
+set        |STRING NO.|1         |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |TEST_MIR_VEL_EL בדיקת כניסה|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+remark     |J9/26,J9/25,J3/96,J7/13 אפס את מתחי הכניסה בפינים|          |          |          |          |
+remark     |---------------------|          |          |          |          |
+remark     |J7/13     |          |          |          |          |
+CON_AO_DC  |for MUXT_2|0V        |          |          |          |
+SERVO_MUX  |MUXT-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+remark     |---------------------|          |          |          |          |
+remark     |J3/96, J9/25,J9/26|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$8000     |-         |OK        |
+CON_AO_DC  |A-J9/25   |0V        |          |          |          |
+CON_AO_DC  |A-J9/26   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 41 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$13FBF    |0V        |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 11 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |0         |-         |OK        |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+delay      |SEC       |2         |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |          |
+DMM_READ   |          |          |          |          |0±0.1V    |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |A-J7/13 ספק מתח V01± בפין|          |          |          |          |
+remark     |+10V      |          |          |          |          |
+AO_SET     |for MUXT_2|10V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+DMM_READ   |          |          |          |          |-5.1V     |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0100     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D (S6)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+comp_param |2.44      |TOL ±     |0.15      |MEASURED  |PASS      |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0300     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D (S6)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+comp_param |4.22      |TOL ±     |0.15      |MEASURED  |PASS      |
+remark     |----------------------|          |          |          |          |
+remark     |-10V      |          |          |          |          |
+AO_SET     |for MUXT_2|-10V      |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+DMM_READ   |          |          |          |          |5.1V      |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0100     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D (S6)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+comp_param |-2.44     |TOL ±     |0.15      |MEASURED  |PASS      |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0300     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ A/D (S6)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+comp_param |-4.22     |TOL ±     |0.15      |MEASURED  |PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

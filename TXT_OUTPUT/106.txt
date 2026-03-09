@@ -1,0 +1,68 @@
+remark     |******************************************************|          |          |          |          |
+set        |RG        |0         |          |          |          |
+set        |RG-RESULT |0         |          |          |          |
+set        |COUNT     |0         |          |          |          |
+remark     |=====================|          |          |          |          |
+CON_MAT    |DMM-1     |A-J3/44   |A-J4/16GND|          |          |
+store_mes  |DMM-1     |1         |0         |RG-RESULT |          |
+DMM_READ   |          |          |          |          |±50 mV    |
+DISCON_MAT |DMM-1     |A-J3/44   |A-J4/16GND|          |          |
+remark     |=====================|          |          |          |          |
+calculate  |multiply  |RG-RESULT |-15       |RG-RESULT |          |
+calculate  |plus      |RG-RESULT |RG        |RG        |          |
+remark     |******************************************************|          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0D00     |-         |OK        |
+remark     |READ A/D S6|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+tst        |MEASURED  |          |          |          |(-3 - +3)V|
+case       |pass      |LABEL     |L106-3    |0         |FAIL      |
+dec_failur |1         |          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+remark     |What is the sign?|          |          |          |          |
+comp_param |5         |TOL ±     |5         |MEASURED  |PASS      |
+case       |pass      |LABEL     |L106-1    |0         |FAIL      |
+dec_failur |1         |          |          |          |          |
+case       |uncond    |LABEL     |L106-2    |0         |FAIL      |
+remark     |---------------------------------|          |          |          |          |
+label      |L106-1    |          |          |          |          |
+remark     |----------|          |          |          |          |
+calculate  |plus      |COUNT     |1         |COUNT     |          |
+tst        |COUNT     |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L106-3    |100       |FAIL      |
+remark     |----------|          |          |          |          |
+calculate  |minus     |RG        |0.1       |RG        |          |
+TST_YAHAB  |$00C7     |$3CFEF    |RG        |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+remark     |READ A/D S6|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+tst        |MEASURED  |          |          |          |(0-3)V    |
+case       |pass      |LABEL     |L106-3    |0         |FAIL      |
+dec_failur |1         |          |          |          |          |
+case       |uncond    |LABEL     |L106-1    |0         |FAIL      |
+remark     |---------------------------------|          |          |          |          |
+label      |L106-2    |          |          |          |          |
+remark     |----------|          |          |          |          |
+calculate  |plus      |COUNT     |1         |COUNT     |          |
+tst        |COUNT     |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L106-3    |100       |FAIL      |
+remark     |----------|          |          |          |          |
+calculate  |plus      |RG        |0.1       |RG        |          |
+TST_YAHAB  |$00C7     |$3CFEF    |RG        |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+remark     |READ A/D S6|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+tst        |MEASURED  |          |          |          |(0-3)V    |
+case       |pass      |LABEL     |L106-3    |0         |FAIL      |
+dec_failur |1         |          |          |          |          |
+case       |uncond    |LABEL     |L106-2    |0         |FAIL      |
+remark     |---------------------------------|          |          |          |          |
+label      |L106-3    |          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0F00     |-         |OK        |
+remark     |READ A/D S6|          |          |          |          |
+TST_YAHAB  |$00C6     |$4098     |-         |MEASURED  |OK        |
+remark     |******************************************************|          |          |          |          |
+return     |2         |          |          |          |          |

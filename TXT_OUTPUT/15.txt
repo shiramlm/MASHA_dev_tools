@@ -1,0 +1,18 @@
+tst_loop   |          |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L15-1     |לא בלולאה |          |
+case       |MEAS/PAR 4|LABEL     |L15-3     |סוף הלולאה|          |
+label      |L15-1     |          |          |          |          |
+tst        |ATP/PART  |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L15-3     |ATP       |          |
+case       |fail last |LABEL     |L15-2     |0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |! הבדיקה עברה בהצלחה|          |          |          |          |
+screen     |MEAS OK   |IN KEY    |          |          |OK        |
+case       |uncond    |LABEL     |L15-3     |0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |! הבדיקה נכשלה|          |          |          |          |
+label      |L15-2     |          |          |          |          |
+screen     |MEAS FAIL |IN KEY    |          |          |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+label      |L15-3     |          |          |          |          |
+return     |2         |          |          |          |          |

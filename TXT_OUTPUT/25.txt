@@ -1,0 +1,21 @@
+test       |9         |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+delay      |SEC       |2         |          |          |          |
+CON_MAT    |DMM-1     |A-J3/15   |A-J3/07GND|          |          |
+DMM_READ   |          |          |          |          |+15V      |
+DISCON_MAT |DMM-1     |A-J3/15   |A-J3/07GND|          |          |
+dummy      |          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J4/02   |A-J4/16GND|          |          |
+DMM_READ   |          |          |          |          |+15V      |
+DISCON_MAT |DMM-1     |A-J4/02   |A-J4/16GND|          |          |
+dummy      |          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J6/10   |A-J6/17GND|          |          |
+DMM_READ   |          |          |          |          |+15V      |
+DISCON_MAT |DMM-1     |A-J6/10   |A-J6/17GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

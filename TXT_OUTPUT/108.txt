@@ -1,0 +1,158 @@
+test       |32        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+CON_AO_AC  |1V        |0.1HZ     |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |READ FROM D1 (A/D)|          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+CON        |A-J5/80(SR|          |          |          |          |
+set        |CICKLE-FL |0         |          |          |          |
+delay      |SEC       |1         |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+TST_YAHAB  |$00C6     |$400A     |-         |MEASURE-1 |OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$400A     |-         |MEASURE-2 |OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$400A     |-         |MEASURE-3 |OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$400A     |-         |MEASURE-4 |OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$400A     |-         |MEASURE-5 |OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$400A     |-         |MEASURE-6 |OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$400A     |-         |MEASURE-7 |OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$400A     |-         |MEASURE-9 |OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$400A     |-         |MEASURE-10|OK        |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 1 |          |          |          |          |
+set        |RG-1      |MEASURE-1 |          |          |          |
+set        |RG-2      |MEASURE-2 |          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 2 |          |          |          |          |
+set        |RG-2      |MEASURE-3 |          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 3 |          |          |          |          |
+set        |RG-2      |MEASURE-4 |          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 4 |          |          |          |          |
+set        |RG-2      |MEASURE-5 |          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 5 |          |          |          |          |
+set        |RG-2      |MEASURE-6 |          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 6 |          |          |          |          |
+set        |RG-2      |MEASURE-7 |          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 7 |          |          |          |          |
+set        |RG-2      |MEASURE-8 |          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 8 |          |          |          |          |
+set        |RG-2      |MEASURE-9 |          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 9 |          |          |          |          |
+set        |RG-2      |MEASURE-10|          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+tst        |CICKLE-FL |          |          |          |3 ERRORS  |
+remark     |-------------------------------------------|          |          |          |          |
+DISCON     |A-J5/80(SR|          |          |          |          |
+remark     |======================================================|          |          |          |          |
+CON_AO_DC  |A-J9/05:06|1V        |          |          |          |
+CON        |A-J9/05(SR|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00C6     |$400A     |-         |MEASURED  |OK        |
+comp_param |-2.48     |TOL ±     |0.1       |MEASURED  |FAIL      |
+DISCON     |A-J9/05(SR|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |READ FROM D2(A/D)|          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+CON        |A-J5/87(SR|          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+set        |CICKLE-FL |0         |          |          |          |
+delay      |SEC       |1         |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+TST_YAHAB  |$00C6     |$410A     |-         |MEASURE-21|OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$410A     |-         |MEASURE-22|OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$410A     |-         |MEASURE-23|OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$410A     |-         |MEASURE-24|OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$410A     |-         |MEASURE-25|OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$410A     |-         |MEASURE-26|OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$410A     |-         |MEASURE-27|OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$410A     |-         |MEASURE-28|OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$410A     |-         |MEASURE-29|OK        |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C6     |$410A     |-         |MEASURE-30|OK        |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 1 |          |          |          |          |
+set        |RG-1      |MEASURE-21|          |          |          |
+set        |RG-2      |MEASURE-22|          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 2 |          |          |          |          |
+set        |RG-2      |MEASURE-23|          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 3 |          |          |          |          |
+set        |RG-2      |MEASURE-24|          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 4 |          |          |          |          |
+set        |RG-2      |MEASURE-25|          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 5 |          |          |          |          |
+set        |RG-2      |MEASURE-26|          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 6 |          |          |          |          |
+set        |RG-2      |MEASURE-27|          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 7 |          |          |          |          |
+set        |RG-2      |MEASURE-28|          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 8 |          |          |          |          |
+set        |RG-2      |MEASURE-29|          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |MEASURE 9 |          |          |          |          |
+set        |RG-2      |MEASURE-30|          |          |          |
+call       |UNCOND    |109       |1         |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+tst        |CICKLE-FL |          |          |          |3 ERRORS  |
+remark     |-------------------------------------------|          |          |          |          |
+set        |CICKLE-FL |0         |          |          |          |
+DISCON     |A-J5/87(SR|          |          |          |          |
+remark     |======================================================|          |          |          |          |
+CON_AO_DC  |A-J9/05:06|1V        |          |          |          |
+CON        |A-J9/06(SR|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00C6     |$410A     |-         |MEASURED  |OK        |
+comp_param |-2.48     |TOL ±     |0.1       |MEASURED  |FAIL      |
+DISCON     |A-J9/06(SR|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

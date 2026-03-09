@@ -1,0 +1,7 @@
+remark     |קוד בדיקה במסגרת שו''ש )ניתוק מתחים(ללקוח|          |          |          |          |
+test       |76        |          |          |          |          |
+RESET      |RESET NO.4|          |          |          |          |
+RESET_COMM |          |          |          |          |          |
+screen     |Go to AIT |NO STOP   |          |          |OK        |
+delay      |SEC       |3         |          |          |          |
+test_end   |          |          |          |          |          |

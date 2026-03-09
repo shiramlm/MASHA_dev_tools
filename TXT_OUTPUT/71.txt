@@ -1,0 +1,34 @@
+test       |16        |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+INIT_GAL   |CHAN-B    |YAHAB     |SLAVE     |          |          |
+delay      |SEC       |1         |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |CPU ELBIT |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |CPU TEST  |          |          |          |          |
+TST_YAHAB  |$00D1     |$0000     |$00D0     |-         |PASS-COM  |
+remark     |RAM TEST  |          |          |          |          |
+TST_YAHAB  |$00D1     |$0000     |$00D1     |-         |PASS-COM  |
+remark     |PROM TEST |          |          |          |          |
+TST_YAHAB  |$00D1     |$0000     |$00D2     |-         |PASS-COM  |
+remark     |RTC TEST  |          |          |          |          |
+TST_YAHAB  |$00D1     |$0000     |$00D3     |-         |PASS-COM  |
+remark     |WATCHDOG TEST|          |          |          |          |
+TST_YAHAB  |$00D1     |$0000     |$00D4     |-         |PASS-COM  |
+remark     |GENERAL CLOCK TEST|          |          |          |          |
+TST_YAHAB  |$00D1     |$0000     |$00D5     |-         |PASS-COM  |
+remark     |PIC TEST  |          |          |          |          |
+remark     |(PROGRAMMABLE INTERRUPT CONTROLLER)|          |          |          |          |
+TST_YAHAB  |$00D1     |$0000     |$00D6     |-         |PASS-COM  |
+remark     |EEPROM TEST|          |          |          |          |
+TST_YAHAB  |$00D1     |$0000     |$00D7     |-         |PASS-COM  |
+remark     |======================================================|          |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

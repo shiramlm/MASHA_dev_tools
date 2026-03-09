@@ -1,0 +1,664 @@
+test       |31        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקת ערוצים חיצוניים|          |          |          |          |
+remark     |          |          |          |          |          |
+set        |SEQ NO.   |47        |          |          |          |
+set        |STRING NO.|1         |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |READ FROM S1|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |A-J3/28   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4008     |-         |OFFSET    |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/28   |-9V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4008     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |4.47      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/28   |-6V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4008     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |2.98      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/28   |-3V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4008     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |1.49      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/28   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4008     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |0V        |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/28   |3V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4008     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-1.49     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/28   |6V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4008     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-2.98     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/28   |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4008     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-4.47     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/28   |0V        |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |READ FROM S3|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |A-J4/30   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4028     |-         |OFFSET    |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/30   |-9V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4028     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |4.47      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/30   |-6V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4028     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |2.98      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/30   |-3V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4028     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |1.49      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/30   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4028     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |0V        |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/30   |3V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4028     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-1.49     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/30   |6V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4028     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-2.98     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/30   |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4028     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-4.47     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/30   |0V        |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |READ FROM S17|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |A-J3/29   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4009     |-         |OFFSET    |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/29   |-9V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4009     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |4.47      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/29   |-6V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4009     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |2.98      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/29   |-3V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4009     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |1.49      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/29   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4009     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |0V        |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/29   |3V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4009     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-1.49     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/29   |6V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4009     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-2.98     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/29   |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4009     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-4.47     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J3/29   |0V        |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |READ FROM D4|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |A-J5/41   |0V        |          |          |          |
+CON_AO_DC  |A-J5/40   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430A     |-         |OFFSET    |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/40   |-9V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |4.47      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/40   |-6V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |2.98      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/40   |-3V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |1.49      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/40   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |0V        |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/40   |3V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-1.49     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/40   |6V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-2.98     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/40   |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-4.47     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/40   |0V        |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |READ FROM D6|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |A-J9/26   |0V        |          |          |          |
+CON_AO_DC  |A-J9/25   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$450A     |-         |OFFSET    |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/25   |-9V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$450A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |4.47      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/25   |-6V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$450A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |2.98      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/25   |-3V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$450A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |1.49      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/25   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$450A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |0V        |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/25   |3V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$450A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-1.49     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/25   |6V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$450A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-2.98     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/25   |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$450A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-4.47     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/25   |0V        |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |READ FROM D7|          |          |          |          |
+CON_AO_DC  |A-J9/28   |0V        |          |          |          |
+CON_AO_DC  |A-J9/27   |0V        |          |          |          |
+set        |DAC       |A-J9/27   |          |          |          |
+set        |ADRESS    |$460A     |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |A-J9/27   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$460A     |-         |OFFSET    |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/27   |-9V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$460A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |4.47      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/27   |-6V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$460A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |2.98      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/27   |-3V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$460A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |1.49      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/27   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$460A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |0V        |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/27   |3V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$460A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-1.49     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/27   |6V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$460A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-2.98     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/27   |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$460A     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-4.47     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J9/27   |0V        |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |READ FROM D10|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |A-J6/01   |0V        |          |          |          |
+CON_AO_DC  |A-J6/42   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$410B     |-         |OFFSET    |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/42   |-9V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$410B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |4.47      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/42   |-6V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$410B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |2.98      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/42   |-3V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$410B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |1.49      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/42   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$410B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |0V        |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/42   |3V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$410B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-1.49     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/42   |6V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$410B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-2.98     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/42   |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$410B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-4.47     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/42   |0V        |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |READ FROM D11|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |A-J6/01   |0V        |          |          |          |
+CON_AO_DC  |A-J6/43   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$420B     |-         |OFFSET    |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/43   |-9V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$420B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |4.47      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/43   |-6V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$420B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |2.98      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/43   |-3V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$420B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |1.49      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/43   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$420B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |0V        |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/43   |3V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$420B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-1.49     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/43   |6V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$420B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-2.98     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/43   |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$420B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-4.47     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J6/43   |0V        |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |READ FROM D12|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |A-J4/21   |0V        |          |          |          |
+CON_AO_DC  |A-J4/20   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430B     |-         |OFFSET    |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/20   |-9V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |4.47      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/20   |-6V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |2.98      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/20   |-3V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |1.49      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/20   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |0V        |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/20   |3V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-1.49     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/20   |6V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-2.98     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/20   |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$430B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-4.47     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/20   |0V        |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |READ FROM D13|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |A-J4/22   |0V        |          |          |          |
+CON_AO_DC  |A-J4/23   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$440B     |-         |OFFSET    |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/23   |-9V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$440B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |4.47      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/23   |-6V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$440B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |2.98      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/23   |-3V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$440B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |1.49      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/23   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$440B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |0V        |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/23   |3V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$440B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-1.49     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/23   |6V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$440B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-2.98     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/23   |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$440B     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-4.47     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J4/23   |0V        |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |READ FROM D17|          |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |A-J5/97   |0V        |          |          |          |
+CON_AO_DC  |A-J5/90   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$400C     |-         |OFFSET    |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/90   |-9V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$400C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |4.47      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/90   |-6V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$400C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |2.98      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/90   |-3V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$400C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |1.49      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/90   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$400C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |0V        |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/90   |3V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$400C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-1.49     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/90   |6V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$400C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-2.98     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/90   |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$400C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-4.47     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/90   |0V        |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Check V_BACK|          |          |          |          |
+CMD_3210005|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$4000     |-         |OK        |
+remark     |READ FROM D19 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$500C     |-         |MEASURED  |OK        |
+comp_param |-1.8      |TOL ±     |0.2       |MEASURED  |PASS      |
+CMD_3210008|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$0000     |-         |OK        |
+CMD_3210007|          |          |          |          |          |
+TST_YAHAB  |$00C6     |$500C     |-         |MEASURED  |OK        |
+comp_param |0         |TOL ±     |0.5       |MEASURED  |PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |READ FROM D20|          |          |          |          |
+CON_AO_DC  |A-J5/38   |0V        |          |          |          |
+set        |DAC       |A-J5/39   |          |          |          |
+set        |ADRESS    |$580C     |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+CON_AO_DC  |A-J5/38   |0V        |          |          |          |
+CON_AO_DC  |A-J5/39   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$580C     |-         |OFFSET    |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/39   |-9V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$580C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |4.47      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/39   |-6V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$580C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |2.98      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/39   |-3V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$580C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |1.49      |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/39   |0V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$580C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |0V        |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/39   |3V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$580C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-1.49     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/39   |6V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$580C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-2.98     |TOL ±     |0.1       |MEASURED  |PASS      |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/39   |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$580C     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET    |MEASURED  |          |
+comp_param |-4.47     |TOL ±     |0.1       |MEASURED  |PASS      |
+TST_YAHAB  |$00C4     |$1184     |-         |MEASURED  |OK        |
+remark     |--------------------------------|          |          |          |          |
+AO_SET     |A-J5/39   |0V        |          |          |          |
+delay      |MIL       |500       |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |Sent RESET via Port 1980 of the card I/O_INT|          |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |$0100     |-         |OK        |
+delay      |SEC       |1         |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |0         |-         |OK        |
+remark     |+++++++++++++++++++++|          |          |          |          |
+delay      |SEC       |25        |          |          |          |
+remark     |+++++++++++++++++++++|          |          |          |          |
+TST_YAHAB  |$00C4     |$1184     |-         |MEASURED  |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |******************************************************|          |          |          |          |
+test_end   |          |          |          |          |          |

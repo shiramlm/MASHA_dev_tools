@@ -1,0 +1,8 @@
+screen     |יציה ממתח |NO STOP   |          |          |OK        |
+RESET_COMM |          |          |          |          |          |
+DCON_PS_HP |          |          |          |          |          |
+RESET      |4         |          |          |          |          |
+DISCON     |+5V(PS-02)|          |          |          |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |B :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+dummy      |          |          |          |          |          |

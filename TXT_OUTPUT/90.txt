@@ -1,0 +1,391 @@
+test       |59        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+INIT_SLOOP |          |          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+set        |RG        |0         |          |          |          |
+set        |COUNT     |0         |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקת חוג מצב מטכו מראה בהגבהה  5.3.20|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+SERVO_GAIN |D2A2      |0         |          |          |          |
+SERVO_GAIN |D2A1      |0         |          |          |          |
+SERVO_GAIN |D2A0      |0         |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |J9/26,J9/25,J3/96 אפס את מתחי הכניסה בפינים|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |J3/96, J9/25,J9/26|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$8000     |-         |OK        |
+CON_AO_DC  |A-J9/25   |0V        |          |          |          |
+CON_AO_DC  |A-J9/26   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 41 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$13FBF    |0V        |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 11 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |0         |-         |OK        |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+delay      |SEC       |2         |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |אפס מתחים |          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 9 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 21 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$3CFEF    |0         |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |SET to A-J7/13 Vin=0V|          |          |          |          |
+CON_AO_DC  |for MUXT_2|0V        |          |          |          |
+SERVO_MUX  |MUXT-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+remark     |----------|          |          |          |          |
+SPEC_INIT  |SPEC6.INI |30        |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |INPUT: A-J3/44|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0047     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Connect LOAD to C_AMP|          |          |          |          |
+CON        |A-J3/02-03|          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+SERVO_MUX  |MUXC-8 INP|MUXD-1 INP|MUXB-4 INP|EMPTY     |          |
+SERVO_MUX  |MUXA-1 OUT|MUXS-1 INP|EMPTY     |EMPTY     |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |Checking U7 & U15|          |          |          |          |
+delay      |SEC       |2         |          |          |          |
+remark     |======================================================|          |          |          |          |
+remark     |======================================================|          |          |          |          |
+remark     |Adjusting for LOOP|          |          |          |          |
+set        |RG        |0         |          |          |          |
+set        |RG-RESULT |0         |          |          |          |
+set        |COUNT     |0         |          |          |          |
+remark     |=====================|          |          |          |          |
+CON_MAT    |DMM-1     |A-J3/44   |A-J4/16GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |DMM-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J3/44   |A-J4/16GND|          |          |
+remark     |Calculate RESULT|          |          |          |          |
+calculate  |multiply  |RG-RESULT |-15       |RG-RESULT |          |
+calculate  |plus      |RG-RESULT |RG        |RG        |          |
+remark     |=====================|          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0D00     |-         |OK        |
+remark     |READ A/D S6|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+comp_param |0         |TOL ±     |3         |MEASURED  |OK        |
+case       |MEAS=PAR 4|LABEL     |L90-6     |1         |FAIL      |
+remark     |---------------------------------|          |          |          |          |
+remark     |SIGN???   |          |          |          |          |
+comp_param |5         |TOL ±     |5         |MEASURED  |OK        |
+remark     |MEAS=PAR4 ------> PASS|          |          |          |          |
+case       |MEAS=PAR 4|LABEL     |L90-4     |1         |FAIL      |
+case       |uncond    |LABEL     |L90-5     |0         |FAIL      |
+remark     |---------------------------------|          |          |          |          |
+label      |L90-4     |          |          |          |          |
+remark     |----------|          |          |          |          |
+calculate  |plus      |COUNT     |1         |COUNT     |          |
+tst        |COUNT     |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L90-6     |200       |FAIL      |
+remark     |----------|          |          |          |          |
+calculate  |minus     |RG        |0.1       |RG        |          |
+TST_YAHAB  |$00C7     |$3CFEF    |RG        |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+remark     |READ A/D S6|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+comp_param |1.5       |TOL ±     |1.5       |MEASURED  |OK        |
+remark     |MEAS=PAR4 -------> PASS|          |          |          |          |
+case       |MEAS=PAR 4|LABEL     |L90-6     |1         |FAIL      |
+case       |uncond    |LABEL     |L90-4     |0         |FAIL      |
+remark     |---------------------------------|          |          |          |          |
+label      |L90-5     |          |          |          |          |
+remark     |----------|          |          |          |          |
+calculate  |plus      |COUNT     |1         |COUNT     |          |
+tst        |COUNT     |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L90-6     |200       |FAIL      |
+remark     |----------|          |          |          |          |
+calculate  |plus      |RG        |0.1       |RG        |          |
+TST_YAHAB  |$00C7     |$3CFEF    |RG        |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+remark     |READ A/D S6|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+comp_param |1.5       |TOL ±     |1.5       |MEASURED  |OK        |
+remark     |MEAS=PAR4 -------> PASS|          |          |          |          |
+case       |MEAS=PAR 4|LABEL     |L90-6     |1         |FAIL      |
+case       |uncond    |LABEL     |L90-5     |0         |FAIL      |
+remark     |---------------------------------|          |          |          |          |
+label      |L90-6     |          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0F00     |-         |OK        |
+remark     |READ A/D S6|          |          |          |          |
+TST_YAHAB  |$00C6     |$4098     |-         |MEASURED  |OK        |
+remark     |======================================================|          |          |          |          |
+remark     |======================================================|          |          |          |          |
+CON_MAT    |SPEC-CH1  |A-J3/44   |A-J4/28GND|          |          |
+CON_MAT    |SPEC-CH2  |A-J2/47   |A-J4/28GND|          |          |
+remark     |---------------------------------|          |          |          |          |
+delay      |SEC       |2         |          |          |          |
+SPEC_INIT  |SPEC13.INI|30        |          |          |          |
+delay      |SEC       |15        |          |          |          |
+BODE_GAL   |SPEC15.DAT|30        |          |          |PASS      |
+remark     |---------------------------------|          |          |          |          |
+DISCON_MAT |SPEC-CH1  |A-J3/44   |A-J4/28GND|          |          |
+DISCON_MAT |SPEC-CH2  |A-J2/47   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0000     |-         |OK        |
+remark     |Disconnect load from C_AMP|          |          |          |          |
+DISCON     |A-J3/02-03|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |בדיקות נוספות|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+remark     |J9/26,J9/25,J3/96,J7/13 אפס את מתחי הכניסה בפינים|          |          |          |          |
+remark     |---------------------|          |          |          |          |
+remark     |J7/13     |          |          |          |          |
+CON_AO_DC  |for MUXT_2|0V        |          |          |          |
+SERVO_MUX  |MUXT-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+remark     |---------------------|          |          |          |          |
+remark     |J3/96, J9/25,J9/26|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$8000     |-         |OK        |
+CON_AO_DC  |A-J9/25   |0V        |          |          |          |
+CON_AO_DC  |A-J9/26   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 41 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$13FBF    |0V        |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 11 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |0         |-         |OK        |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+delay      |SEC       |2         |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |          |
+DMM_READ   |          |          |          |          |0±0.1V    |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 6 ע''פ מפרט תקשורת|          |          |          |          |
+TST_YAHAB  |$00C7     |$1F3FB    |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 9 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 21 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$3CFEF    |0         |-         |OK        |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |CHECK D/A NO.9|          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |SET to A-J3/44 V=0V|          |          |          |          |
+CON_AO_DC  |for MUXS_2|0V        |          |          |          |
+SERVO_MUX  |MUXS-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0F20     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |OFFSET1   |OK        |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 9 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |5V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-2.27     |TOL ±     |0.05      |RESULT-END|PASS      |
+remark     |==========|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+DMM_READ   |          |          |          |          |4.9V      |
+DISCON_MAT |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+remark     |----------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 9 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |-5V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |2.27      |TOL ±     |0.05      |RESULT-END|PASS      |
+remark     |==========|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+DMM_READ   |          |          |          |          |-4.9V     |
+DISCON_MAT |DMM-1     |A-J5/58   |A-J5/48   |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 9 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |0V        |-         |OK        |
+remark     |======================================================|          |          |          |          |
+remark     |CHECK D/A NO.12|          |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 6 ע''פ מפרט תקשורת|          |          |          |          |
+TST_YAHAB  |$00C7     |$1F3FB    |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 9 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 21 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$3CFEF    |0         |-         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |SET to A-J3/44 V=0V|          |          |          |          |
+CON_AO_DC  |for MUXS_2|0V        |          |          |          |
+SERVO_MUX  |MUXS-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+set        |OFFSET1   |0         |          |          |          |
+remark     |----------|          |          |          |          |
+remark     |A-J3/44   |          |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J3/44   |A-J4/16GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET2   |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET2   |          |
+DISCON_MAT |DMM-1     |A-J3/44   |A-J4/16GND|          |          |
+remark     |----------|          |          |          |          |
+comp_param |-1        |TOL ±     |1         |OFFSET2   |OK        |
+case       |MEAS=PAR 4|LABEL     |L90-2     |"FAIL"    |          |
+remark     |=====     |          |          |          |          |
+label      |L90-1     |          |          |          |          |
+remark     |----------|          |          |          |          |
+calculate  |plus      |COUNT     |1         |COUNT     |          |
+tst        |COUNT     |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L90-3     |300       |FAIL      |
+remark     |----------|          |          |          |          |
+calculate  |plus      |OFFSET1   |0.001     |OFFSET1   |          |
+AO_SET     |for MUXS_2|OFFSET1   |          |          |          |
+CON_MAT    |DMM-1     |A-J3/44   |A-J4/16GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET2   |          |
+DISCON_MAT |DMM-1     |A-J3/44   |A-J4/16GND|          |          |
+comp_param |0         |TOL ±     |0.001     |OFFSET2   |OK        |
+case       |MEAS=PAR 4|LABEL     |L90-1     |"FAIL"    |          |
+case       |uncond    |LABEL     |L90-3     |0         |          |
+remark     |=====     |          |          |          |          |
+label      |L90-2     |          |          |          |          |
+remark     |----------|          |          |          |          |
+calculate  |plus      |COUNT     |1         |COUNT     |          |
+tst        |COUNT     |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L90-3     |300       |FAIL      |
+remark     |----------|          |          |          |          |
+calculate  |plus      |OFFSET1   |-0.001    |OFFSET1   |          |
+AO_SET     |for MUXS_2|OFFSET1   |          |          |          |
+CON_MAT    |DMM-1     |A-J3/44   |A-J4/16GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET2   |          |
+DISCON_MAT |DMM-1     |A-J3/44   |A-J4/16GND|          |          |
+comp_param |0         |TOL ±     |0.001     |OFFSET2   |OK        |
+case       |MEAS=PAR 4|LABEL     |L90-2     |"FAIL"    |          |
+remark     |----------|          |          |          |          |
+label      |L90-3     |          |          |          |          |
+delay      |MIL       |400       |          |          |          |
+remark     |READ from S2 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4018     |-         |OFFSET(S2)|OK        |
+delay      |MIL       |500       |          |          |          |
+TST_YAHAB  |$00C6     |$4018     |-         |OFFSET(S2)|OK        |
+calculate  |divide    |OFFSET(S2)|-0.465    |AGND-OUT  |          |
+calculate  |divide    |AGND-OUT  |-14       |AGND-IN   |          |
+calculate  |plus      |OFFSET1   |AGND-IN   |OFFSET1-1 |          |
+AO_SET     |for MUXS_2|OFFSET1-1 |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 9 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 21 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$3CFEF    |0         |-         |OK        |
+remark     |-------------------------------------------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0D00     |-         |OK        |
+delay      |SEC       |2         |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |OFFSET(S6)|OK        |
+delay      |MIL       |500       |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |OFFSET(S6)|OK        |
+comp_param |0         |TOL ±     |0.2       |OFFSET(S6)|OK        |
+case       |MEAS=PAR 4|LABEL     |L90-9     |1         |          |
+remark     |******************************************************|          |          |          |          |
+set        |ADJUST-1  |0         |          |          |          |
+set        |COUNT     |0         |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |OFFSET(S6)|OK        |
+delay      |MIL       |500       |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |OFFSET(S6)|OK        |
+comp_param |5         |TOL ±     |5         |OFFSET(S6)|OK        |
+case       |MEAS=PAR 4|LABEL     |L90-8     |"PASS"    |          |
+remark     |-------------------------------------------|          |          |          |          |
+label      |L90-7     |          |          |          |          |
+remark     |----------|          |          |          |          |
+calculate  |plus      |COUNT     |1         |COUNT     |          |
+tst        |COUNT     |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L90-10    |200       |FAIL      |
+remark     |----------|          |          |          |          |
+calculate  |plus      |ADJUST-1  |0.005     |ADJUST-1  |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 9 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |ADJUST-1  |-         |OK        |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |RG1-1     |OK        |
+TST_YAHAB  |$00C6     |$4058     |-         |RG1-2     |OK        |
+TST_YAHAB  |$00C6     |$4058     |-         |RG1-3     |OK        |
+TST_YAHAB  |$00C6     |$4058     |-         |RG1-4     |OK        |
+TST_YAHAB  |$00C6     |$4058     |-         |RG1-5     |OK        |
+calculate  |plus      |RG1-1     |RG1-2     |RG1       |          |
+calculate  |plus      |RG1       |RG1-3     |RG1       |          |
+calculate  |plus      |RG1       |RG1-4     |RG1       |          |
+calculate  |plus      |RG1       |RG1-5     |RG1       |          |
+calculate  |divide    |RG1       |5         |RG1-end   |          |
+comp_param |0         |TOL ±     |0.2       |RG1-END   |OK        |
+case       |MEAS=PAR 4|LABEL     |L90-7     |0         |          |
+case       |uncond    |LABEL     |L90-10    |0         |          |
+remark     |-------------------------------------------|          |          |          |          |
+label      |L90-8     |          |          |          |          |
+remark     |----------|          |          |          |          |
+calculate  |plus      |COUNT     |1         |COUNT     |          |
+tst        |COUNT     |          |          |          |OK        |
+case       |MEAS=PAR 4|LABEL     |L90-9     |200       |FAIL      |
+remark     |----------|          |          |          |          |
+calculate  |minus     |ADJUST-1  |0.005     |ADJUST-1  |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 9 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |ADJUST-1  |-         |OK        |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |RG1-1     |OK        |
+TST_YAHAB  |$00C6     |$4058     |-         |RG1-2     |OK        |
+TST_YAHAB  |$00C6     |$4058     |-         |RG1-3     |OK        |
+TST_YAHAB  |$00C6     |$4058     |-         |RG1-4     |OK        |
+TST_YAHAB  |$00C6     |$4058     |-         |RG1-5     |OK        |
+calculate  |plus      |RG1-1     |RG1-2     |RG1       |          |
+calculate  |plus      |RG1       |RG1-3     |RG1       |          |
+calculate  |plus      |RG1       |RG1-4     |RG1       |          |
+calculate  |plus      |RG1       |RG1-5     |RG1       |          |
+calculate  |divide    |RG1       |5         |RG1-end   |          |
+comp_param |0         |TOL ±     |0.2       |RG1-end   |OK        |
+case       |MEAS=PAR 4|LABEL     |L90-8     |0         |          |
+case       |uncond    |LABEL     |L90-10    |0         |          |
+remark     |******************************************************|          |          |          |          |
+label      |L90-9     |          |          |          |          |
+set        |RG1-end   |OFFSET(S6)|          |          |          |
+remark     |----------|          |          |          |          |
+label      |L90-10    |          |          |          |          |
+remark     |----------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 21 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$3CFEF    |0.05      |-         |OK        |
+delay      |SEC       |2         |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED-1|OK        |
+calculate  |minus     |MEASURED-1|RG1-end   |MEASURED-2|          |
+calculate  |divide    |MEASURED-2|-0.465    |RESLT1-END|          |
+tst        |RESLT1-END|          |          |          |-7±1.5V   |
+remark     |----------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 21 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$3CFEF    |-0.05     |-         |OK        |
+delay      |SEC       |2         |          |          |          |
+remark     |Read from S6 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4058     |-         |MEASURED-3|OK        |
+calculate  |minus     |MEASURED-3|RG1-end   |MEASURED-4|          |
+calculate  |divide    |MEASURED-4|-0.465    |RESLT2-END|          |
+tst        |RESLT2-END|          |          |          |7±1.5V    |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 9 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$CFEF     |0V        |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 21 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$3CFEF    |0V        |-         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+AO_SET     |for MUXS_2|0V        |          |          |          |
+AO_SET     |for MUXT_2|0V        |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

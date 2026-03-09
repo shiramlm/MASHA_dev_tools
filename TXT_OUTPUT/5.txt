@@ -1,0 +1,5 @@
+screen     |ATP START |NO STOP   |          |          |OK        |
+RESET_COMM |          |          |          |          |          |
+RESET      |RESET NO.4|          |          |          |          |
+set        |ATP/PART  |ATP       |          |          |          |
+ai_start   |RESULT    |0         |          |          |OK        |

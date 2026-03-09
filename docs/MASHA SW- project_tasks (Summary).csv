@@ -1,0 +1,33 @@
+Metric,Done,Total,%,Done,,,
+Wrapper Functions (C#),22,72 (excl. 39 OTM flow),31%,,,,
+Sequences in OTM DB,5 + 2 demo,142,4%,,,,
+Sequences ready to insert (all functions implemented),~70,142,~50%,"DMM, PS, Scope, Matrix, AO, WR_DIGITAL",,,
+Hardware Drivers,3,7,50%,"DMM,PS,~scope",,,
+Test Recipes (JSON),142,142,100%,,,,
+,,,,,,,
+,,,,,,,
+Statistics,,,,,,,
+Total Tasks,44,,,,,,
+DONE,1,,,,,,
+IN PROGRESS,6,,,,,,
+BLOCKED,5,,,,,,
+NOT STARTED,32,,,,,,
+,,,,,,,
+,,,,,,,
+By Owners,,,,,,,
+Owner,,,,,,,
+Shiran,,,,,,,
+Yaniv,,,,,,,
+Alexei,,,,,,,
+Alex,,,,,,,
+Shiran,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,Item,Details
+,,,,,,DEMO test (#900),PS + DMM hardware validation - verified working on target
+,,,,,,OTM report execution,Test reports running successfully with pass/fail criteria
+,,,,,,PS + DMM wrapper,"Full wrapper functions - CON_PS, PS_V_SET, PS_I_SET, PS_READ, DMM_SETUP, DMM_READ"
+,,,,,,Automation pipeline,"TXT -> JSON -> OTM DB pipeline complete (parse_tests.py, create_otm_test.py)"
+,,,,,,Test file conversion,142 legacy .SEQ files decoded to TXT and parsed to JSON recipes
+,,,,,,function_mapping.json,370 entries mapping all CHK functions to C# classes
+,,,,,,tolerance_mapping.json,349 tolerance definitions (pass/fail criteria)

@@ -1,0 +1,122 @@
+test       |77        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+TST_YAHAB  |$00D5     |$0022     |$0004     |0         |OK        |
+remark     |Write to RTC:|          |          |          |          |
+remark     |---------------------|          |          |          |          |
+remark     |1/100 sec |          |          |          |          |
+TST_YAHAB  |$00D5     |$0000     |$0060     |0         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |HOUR      |          |          |          |          |
+TST_YAHAB  |$00D5     |$0002     |$0001     |0         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |MIN.      |          |          |          |          |
+TST_YAHAB  |$00D5     |$0004     |$0020     |0         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |SEC.      |          |          |          |          |
+TST_YAHAB  |$00D5     |$0006     |$0037     |0         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Write     |          |          |          |          |
+TST_YAHAB  |$00D5     |$0022     |$000C     |0         |OK        |
+delay      |MIL       |500       |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+delay      |SEC       |180       |          |          |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Read from RTC:|          |          |          |          |
+remark     |---------------------|          |          |          |          |
+remark     |1/100 sec |          |          |          |          |
+TST_YAHAB  |$00D4     |$0000     |$00FF     |0         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |MIN.      |          |          |          |          |
+TST_YAHAB  |$00D4     |$0004     |$00FF     |0         |$24       |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |
+CON_RO     |A-J2/11DIO|L-01-02   |          |          |          |
+CMD_0      |          |          |          |          |OK        |
+CON_RO     |L-02-02   |          |          |          |          |
+DISCON_RO  |0.1E / 5ms|          |          |          |          |
+DISCON     |          |          |          |          |          |
+beep       |          |          |          |          |          |
+CON_DO_10  |          |          |          |          |          |
+case       |          |          |          |          |          |
+CMD_1.401298464324817e-45|          |          |          |          |          |
+CMD_0      |          |          |          |          |OK        |
+CON_RO     |L-02-02   |          |          |          |          |
+DISCON_RO  |          |          |          |          |          |
+DISCON_MAT |L-03-02   |          |          |          |          |
+beep       |          |          |          |          |SHORT     |
+CMD_2.802596928649634e-45|          |          |          |          |          |
+CON_RO     |          |          |          |          |          |
+CMD_0      |          |          |          |          |OK        |
+CON_RO     |L-02-01   |          |          |          |          |
+CON        |L-02-03   |          |          |          |          |
+DISCON_MAT |L-03-02   |          |          |          |          |
+beep       |          |          |          |          |SHORT     |
+CMD_4.203895392974451e-45|          |          |          |          |$0003     |
+CMD_4.203895392974451e-45|          |          |          |          |          |
+CMD_0      |          |          |          |          |OK        |
+CON_RO     |L-02-01   |          |          |          |          |
+CON        |L-02-03   |          |          |          |          |
+DISCON_MAT |L-03-02   |          |          |          |          |
+beep       |          |          |          |          |SHORT     |
+CMD_19980  |          |          |          |          |          |
+CMD_5.605193857299268e-45|          |          |          |          |          |
+CMD_0.0    |          |          |          |          |$0000     |
+CMD_19980  |          |          |          |          |          |
+CMD_0      |          |          |          |          |          |
+CMD_0      |          |          |          |          |0         |
+CMD_0      |          |          |          |          |          |
+CMD_0      |          |          |          |          |          |
+CMD_19970310|          |          |          |          |          |
+case       |          |          |          |          |          |
+CON_VREF   |          |          |          |          |          |
+case       |          |          |          |          |          |
+case       |L-01-02   |          |          |          |          |
+screen     |          |          |          |          |          |
+CMD_0      |          |          |          |          |          |
+case       |          |          |          |          |          |
+CON_RO     |          |          |          |          |          |
+screen     |          |          |          |          |          |
+CON        |          |          |          |          |          |
+DISCON_RO  |          |          |          |          |          |
+DISCON_MAT |          |          |          |          |          |
+DISCON     |          |          |          |          |          |
+beep       |          |          |          |          |          |
+CON_DO_10  |          |          |          |          |          |
+case       |          |          |          |          |          |
+CON_DO_10  |          |          |          |          |          |
+CON_RO     |          |          |          |          |          |
+DISCON     |          |          |          |          |          |
+DISCON     |          |          |          |          |          |
+CMD_1000   |          |          |          |          |          |
+CMD_0      |          |          |          |          |          |
+case       |          |          |          |          |          |
+CON_RO     |          |          |          |          |          |
+CMD_0      |          |          |          |          |OPEN      |
+CON_VREF   |0         |          |          |          |          |
+CMD_0      |          |          |          |          |          |
+CMD_0      |          |          |          |          |OK        |
+CMD_0      |          |          |          |          |0         |
+DISCON_RO  |          |          |          |          |          |
+CMD_0      |          |          |          |          |          |
+CON_DO_10  |          |          |          |          |          |
+CON_DO_10  |          |          |          |          |          |
+CMD_0      |          |          |          |          |          |
+CMD_0      |          |          |          |          |          |
+CMD_0      |          |          |          |          |          |
+CMD_0      |          |          |          |          |          |
+case       |          |          |          |          |          |
+CON_RO     |          |          |          |          |          |
+screen     |L-02-02   |L-02-03   |          |          |9V        |
+START-SCOP |          |          |          |          |          |
+INIT_SCU   |          |          |          |          |          |
+push_param |          |          |          |          |          |
+case       |          |          |          |          |          |

@@ -1,0 +1,87 @@
+test       |50        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |COM_VEL_IN בדיקת כניסה|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+remark     |J9/26,J9/25,J3/96,J7/13 אפס את מתחי הכניסה בפינים|          |          |          |          |
+remark     |---------------------|          |          |          |          |
+remark     |J7/13     |          |          |          |          |
+CON_AO_DC  |for MUXT_2|0V        |          |          |          |
+SERVO_MUX  |MUXT-2 INP|EMPTY     |EMPTY     |EMPTY     |          |
+remark     |---------------------|          |          |          |          |
+remark     |J3/96, J9/25,J9/26|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$8000     |-         |OK        |
+CON_AO_DC  |A-J9/25   |0V        |          |          |          |
+CON_AO_DC  |A-J9/26   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 41 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$13FBF    |0V        |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 11 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$2CFEF    |0         |-         |OK        |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+delay      |SEC       |2         |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |          |
+DMM_READ   |          |          |          |          |0±0.1V    |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$8000     |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |-9V       |          |          |          |          |
+CON_AO_DC  |A-J9/26   |0V        |          |          |          |
+CON_AO_DC  |A-J9/25   |-9V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |-4.95     |TOL ±     |0.25      |RESULT-END|PASS      |
+remark     |---------------------|          |          |          |          |
+remark     |+9V       |          |          |          |          |
+AO_SET     |A-J9/25   |9V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |4.95      |TOL ±     |0.25      |RESULT-END|PASS      |
+remark     |---------------------|          |          |          |          |
+remark     |+5V       |          |          |          |          |
+AO_SET     |A-J9/25   |5V        |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |2.75      |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |---------------------|          |          |          |          |
+remark     |-5V       |          |          |          |          |
+AO_SET     |A-J9/25   |-5V       |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |RG-RESULT |          |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+calculate  |minus     |RG-RESULT |OFFSET1   |RESULT-END|          |
+comp_param |-2.75     |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |----------------------------------|          |          |          |          |
+remark     |Write to EL|          |          |          |          |
+TST_YAHAB  |$00C5     |$1194     |$0000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+DMM_READ   |          |          |          |          |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/11   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

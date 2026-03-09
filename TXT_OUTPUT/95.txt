@@ -1,0 +1,171 @@
+test       |68        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |COM_VEL_IN בדיקת כניסה|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |אפס מתחים |          |          |          |          |
+remark     |A-J9/27, A-J9/28|          |          |          |          |
+CON_AO_DC  |A-J9/27   |0V        |          |          |          |
+CON_AO_DC  |A-J9/28   |0V        |          |          |          |
+DCON_AO_DC |A-J5/60   |          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 1 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 4 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FCFE    |0         |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$1000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |----------|          |          |          |          |
+remark     |"INPUT VEL. AZ"|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+remark     |================================|          |          |          |          |
+AO_SET     |A-J9/27   |-9V       |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-9V       |TOL ±     |0.25      |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+AO_SET     |A-J9/27   |9V        |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |9V        |TOL ±     |0.25      |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+AO_SET     |A-J9/27   |-5V       |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-5V       |TOL ±     |0.14      |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+AO_SET     |A-J9/27   |5V        |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |5V        |TOL ±     |0.14      |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+AO_SET     |A-J9/27   |0V        |          |          |          |
+AO_SET     |A-J9/28   |-9V       |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |9V        |TOL ±     |0.25      |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+AO_SET     |A-J9/28   |9V        |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-9V       |TOL ±     |0.25      |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+AO_SET     |A-J9/28   |-5V       |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |5V        |TOL ±     |0.14      |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+AO_SET     |A-J9/28   |5V        |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-5V       |TOL ±     |0.14      |RESULT-END|PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+DCON_AO_DC |A-J9/27   |          |          |          |          |
+DCON_AO_DC |A-J9/28   |          |          |          |          |
+CON_AO_DC  |A-J5/60   |0V        |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+CON_AO_DC  |A-J5/60   |0V        |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |500       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |          |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+AO_SET     |A-J5/60   |-5V       |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-7.5      |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+AO_SET     |A-J5/60   |5V        |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |7.5       |TOL ±     |0.15      |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+AO_SET     |A-J5/60   |2.5       |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |3.75      |TOL ±     |0.1       |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+AO_SET     |A-J5/60   |-2.5      |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-3.75     |TOL ±     |0.1       |RESULT-END|PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0000     |-         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+AO_SET     |A-J5/60   |0V        |          |          |          |
+remark     |----------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+remark     |----------|          |          |          |          |
+AO_SET     |A-J5/60   |5V        |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+delay      |MIL       |400       |          |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |5V        |TOL ±     |0.1       |RESULT-END|PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+DCON_AO_DC |A-J9/27   |          |          |          |          |
+DCON_AO_DC |A-J9/28   |          |          |          |          |
+DCON_AO_DC |A-J5/60   |          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

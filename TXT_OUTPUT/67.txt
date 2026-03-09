@@ -1,0 +1,13 @@
+test       |33        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |READ FROM S9|          |          |          |          |
+TST_YAHAB  |$00C6     |$4088     |-         |MEASURED  |OK        |
+TST_YAHAB  |$00C6     |$4088     |-         |MEASURED  |OK        |
+comp_param |-4.92     |TOL ±     |0.075     |MEASURED  |PASS      |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

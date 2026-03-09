@@ -1,0 +1,19 @@
+remark     |******************************************************|          |          |          |          |
+remark     |---------------------------------|          |          |          |          |
+remark     |WRITE FOR DAC|          |          |          |          |
+TST_YAHAB  |$00C7     |CHAN CODE |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.76      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+remark     |WRITE FOR DAC|          |          |          |          |
+TST_YAHAB  |$00C7     |CHAN CODE |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |READ FROM S23 (A/D)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4069     |-         |MEASURED  |OK        |
+comp_param |0.25      |TOL ±     |0.05      |MEASURED  |PASS      |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C7     |CHAN CODE |0V        |-         |OK        |
+remark     |---------------------------------|          |          |          |          |
+return     |2         |          |          |          |          |

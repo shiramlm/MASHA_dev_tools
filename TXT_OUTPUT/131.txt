@@ -1,0 +1,55 @@
+RESET      |RESET NO.4|          |          |          |          |
+CON        |+5V(PS-02)|          |          |          |          |
+screen     |44        |IN KEY    |          |          |OK        |
+screen     |82        |IN KEY    |          |          |OK        |
+CMD_3210336|          |          |          |          |          |
+CMD_3210337|          |          |          |          |          |
+CON        |A-J7/21(SR|          |          |          |          |
+CMD_3210338|          |          |          |          |          |
+CON        |A-J7/33(SR|          |          |          |          |
+CMD_3210339|          |          |          |          |          |
+CON        |A-J7/47(SR|          |          |          |          |
+CMD_3210340|          |          |          |          |          |
+CON_PS_HP  |24V       |V-4Hi/4Lo |V/GND     |4A        |          |
+CMD_3210341|          |          |          |          |          |
+CMD_3210342|          |          |          |          |          |
+run        |han_eo_1  |0         |0         |0         |          |
+CMD_3210343|          |          |          |          |          |
+CMD_3210344|          |          |          |          |          |
+screen     |49        |IN KEY    |          |          |OK        |
+DCON_PS_HP |          |          |          |          |          |
+RESET      |RESET NO.4|          |          |          |          |
+CMD_3210345|          |          |          |          |          |
+DISCON     |+5V(PS-02)|          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |B :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+CMD_3210346|          |          |          |          |          |
+dummy      |          |          |          |          |          |
+RESET      |RESET NO.4|          |          |          |          |
+CON        |+5V(PS-02)|          |          |          |          |
+screen     |44        |IN KEY    |          |          |OK        |
+screen     |83        |IN KEY    |          |          |OK        |
+CMD_3210325|          |          |          |          |          |
+CMD_3210326|          |          |          |          |          |
+CON        |A-J7/22(SR|          |          |          |          |
+CMD_3210327|          |          |          |          |          |
+CON        |A-J1/27(SR|          |          |          |          |
+CMD_3210328|          |          |          |          |          |
+CON        |A-J1/28(SR|          |          |          |          |
+CMD_3210329|          |          |          |          |          |
+CON_PS_HP  |24V       |V-4Hi/4Lo |V/GND     |4A        |          |
+CMD_3210330|          |          |          |          |          |
+CMD_3210331|          |          |          |          |          |
+run        |han_eo_1  |0         |0         |0         |          |
+CMD_3210332|          |          |          |          |          |
+CMD_3210333|          |          |          |          |          |
+screen     |49        |IN KEY    |          |          |OK        |
+DCON_PS_HP |          |          |          |          |          |
+RESET      |RESET NO.4|          |          |          |          |
+CMD_3210334|          |          |          |          |          |
+DISCON     |+5V(PS-02)|          |          |          |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |B :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+CMD_3210335|          |          |          |          |          |

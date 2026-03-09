@@ -1,0 +1,4 @@
+idr        |CH A:אתחול|EMPTY     |EMPTY     |EMPTY     |          |
+set        |ATP/PART  |ATP       |          |          |          |
+screen     |51        |NO STOP   |          |          |OK        |
+ai_start   |AUTOMATIC |סיום אבחון|          |          |OK        |

@@ -1,0 +1,76 @@
+test       |64        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקת מסקם אזימוט יצוב 5.3.21|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |AZ_OFFSET בדיקת כניסה|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |אפס מתחים |          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+CON_AO_DC  |A-J9/27   |0V        |          |          |          |
+CON_AO_DC  |A-J9/28   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 61 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |"AZ OFFSET" ערוץ|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 3 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |"AZ DIG HND" ערוץ|          |          |          |          |
+TST_YAHAB  |$00C7     |$2FCFE    |0         |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |"AZ POS ERR OUT" ערוץ|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 61 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |0V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |0         |TOL ±     |0.002     |RESULT-END|PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 61 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |-9V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |0.024     |TOL ±     |0.002     |RESULT-END|PASS      |
+remark     |(כתוב ל- A/D )קוד זיהוי 61 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |9V        |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-0.024    |TOL ±     |0.002     |RESULT-END|PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 61 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |-10V      |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |0.026     |TOL ±     |0.002     |RESULT-END|PASS      |
+remark     |(כתוב ל- A/D )קוד זיהוי 61 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |10V       |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-0.026    |TOL ±     |0.002     |RESULT-END|PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

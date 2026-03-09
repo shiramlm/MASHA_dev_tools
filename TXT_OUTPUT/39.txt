@@ -1,0 +1,80 @@
+test       |28        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+remark     |******************************************************|          |          |          |          |
+remark     |O U T P U T S|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |PORT 1980 |          |          |          |          |
+remark     |Write to PORT $1980|          |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |$0AAA     |-         |$OK       |
+CON        |A-J6/14   |          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Read OUTs of the PORT $1980|          |          |          |          |
+RD_DIGITAL |A-J2/05   |1         |          |          |1         |
+RD_DIGITAL |A-J2/02   |1         |          |          |0         |
+RD_DIGITAL |A-J2/03   |1         |          |          |1         |
+RD_DIGITAL |A-J2/08   |1         |          |          |0         |
+RD_DIGITAL |A-J2/19   |1         |          |          |0         |
+RD_DIGITAL |A-J2/52   |1         |          |          |1         |
+RD_DIGITAL |A-J1/01   |1         |          |          |0         |
+RD_DIGITAL |A-J5/70   |1         |          |          |0         |
+remark     |---------------------|          |          |          |          |
+remark     |---------------------|          |          |          |          |
+RD_DIGITAL |A-J6/15   |1         |          |          |0         |
+RD_DIGITAL |A-J2/11DIO|1         |          |          |1         |
+RD_DIGITAL |A-J5/09   |1         |          |          |0         |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |D8="1"  &  D0="1" כתוב לכתובת HA801 ערך|          |          |          |          |
+TST_YAHAB  |$00D5     |$108A     |$0101     |-         |$OK       |
+remark     |כתוב לכתובת H0891 ערך הפוך לכל ביט|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |$0555     |-         |$OK       |
+delay      |MIL       |200       |          |          |          |
+RD_DIGITAL |A-J2/05   |1         |          |          |0         |
+RD_DIGITAL |A-J2/02   |1         |          |          |1         |
+RD_DIGITAL |A-J2/03   |1         |          |          |0         |
+RD_DIGITAL |A-J2/08   |1         |          |          |1         |
+RD_DIGITAL |A-J2/19   |1         |          |          |1         |
+RD_DIGITAL |A-J2/52   |1         |          |          |0         |
+RD_DIGITAL |A-J1/01   |1         |          |          |1         |
+RD_DIGITAL |A-J5/70   |1         |          |          |1         |
+remark     |---------------------|          |          |          |          |
+remark     |---------------------|          |          |          |          |
+RD_DIGITAL |A-J6/15   |1         |          |          |1         |
+RD_DIGITAL |A-J2/11DIO|1         |          |          |0         |
+RD_DIGITAL |A-J5/09   |1         |          |          |1         |
+remark     |---------------------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Apply RESET via PORT 1980|          |          |          |          |
+remark     |D8="0" כתוב לכתובת H0891 ערך|          |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |$0100     |-         |$OK       |
+TST_YAHAB  |$00D5     |$1980     |$0000     |-         |$OK       |
+delay      |SEC       |30        |          |          |          |
+remark     |D8="0"  &  D0="0" קרא כתובת HA801 ובדוק ערך|          |          |          |          |
+set        |MASK      |$0101     |          |          |          |
+TST_YAHAB  |$00C4     |$108A     |MASK      |-         |$0000     |
+DISCON     |A-J6/14   |          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+RD_DIGITAL |A-J6/15   |1         |          |          |1         |
+RD_DIGITAL |A-J2/11DIO|1         |          |          |1         |
+RD_DIGITAL |A-J5/09   |1         |          |          |1         |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |(PORT 1880) "MSTRGAL" בדיקת פולס|          |          |          |          |
+TST_YAHAB  |$00D5     |$1980     |$0080     |-         |$OK       |
+SCOP_SETUP |SCOP-CH1  |8V        |1 SEC     |DC        |          |
+CON_MAT    |SCOP-CH1  |A-J5/70   |A-J4/16GND|          |          |
+delay      |MIL       |400       |          |          |          |
+START-SCOP |SCOP-CH1  |2V        |POSITIVE  |          |          |
+TST_YAHAB  |$00D5     |$1880     |$0000     |-         |$OK       |
+SCOP-READ  |SCOP-CH1  |PWID      |2V        |POSITIVE  |650 msec  |
+DISCON_MAT |SCOP-CH1  |A-J5/70   |A-J4/16GND|          |          |
+remark     |******************************************************|          |          |          |          |
+IdrClrFlg  |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+IdrClrFlg  |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |יציה ממתח |EMPTY     |EMPTY     |EMPTY     |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+remark     |******************************************************|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

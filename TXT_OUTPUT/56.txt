@@ -1,0 +1,88 @@
+test       |67        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+INIT_SLOOP |          |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקת מסכם אזימות כוח 5.3.22|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |AZ_STB_POS_ERR  בדיקת כניסת|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |אפס מתחים |          |          |          |          |
+remark     |A-J9/27, A-J9/28|          |          |          |          |
+CON_AO_DC  |A-J9/27   |0V        |          |          |          |
+CON_AO_DC  |A-J9/28   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 1 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 4 ע''פ מפרט תקשורות|          |          |          |          |
+TST_YAHAB  |$00C7     |$3FCFE    |0         |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0020     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |"INPUT VEL. AZ"|          |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 1 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |-9V       |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-8.8      |TOL ±     |0.1       |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |9V        |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |8.8       |TOL ±     |0.1       |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |-6V       |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-5.87     |TOL ±     |0.1       |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |6V        |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |5.87      |TOL ±     |0.1       |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |-3V       |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |-2.93     |TOL ±     |0.1       |RESULT-END|PASS      |
+remark     |================================|          |          |          |          |
+TST_YAHAB  |$00C7     |$FCFE     |3V        |-         |OK        |
+remark     |----------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_MAT    |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+store_mes  |dmm-1     |1         |0         |MEASURED  |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J5/61   |A-J5/60   |          |          |
+calculate  |minus     |MEASURED  |OFFSET1   |RESULT-END|          |
+comp_param |2.93      |TOL ±     |0.1       |RESULT-END|PASS      |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

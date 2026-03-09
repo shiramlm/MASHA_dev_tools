@@ -1,0 +1,399 @@
+test       |60        |          |          |          |          |
+idr        |CH A:אתחול|EMPTY     |EMPTY     |EMPTY     |          |
+screen     |אתחול     |NO STOP   |          |          |OK        |
+CMD_3210470|          |          |          |          |          |
+RESET      |RESET NO.4|          |          |          |          |
+WR_DIGITAL |SET A     |1         |0         |          |          |
+RESET_COMM |          |          |          |          |          |
+RS422-DIS  |          |          |          |          |          |
+DISCON     |A-J5/12   |          |          |          |          |
+CMD_3210471|          |          |          |          |          |
+CMD_3210472|          |          |          |          |          |
+CMD_3210473|          |          |          |          |          |
+CON        |L-01-01   |          |          |          |          |
+CMD_3210474|          |          |          |          |          |
+CMD_3210475|          |          |          |          |          |
+INIT_SLOOP |          |          |          |          |          |
+CMD_3210476|          |          |          |          |          |
+CMD_3210477|          |          |          |          |          |
+CON        |A-J2/25-40|          |          |          |          |
+CMD_3210478|          |          |          |          |          |
+CMD_3210479|          |          |          |          |          |
+CON_PS_HP  |24V       |V-4Hi/4Lo |V/GND     |4A        |          |
+CON        |+5V(PS-02)|          |          |          |          |
+CMD_3210480|          |          |          |          |          |
+INIT_GAL   |CHAN-A    |YAHAB     |SLAVE     |          |          |
+CMD_3210481|          |          |          |          |          |
+CON        |A+:CON/DIS|          |          |          |          |
+CON        |A-:CON/DIS|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+CON        |B+:CON/DIS|          |          |          |          |
+delay      |SEC       |1         |          |          |          |
+CON        |B-:CON/DIS|          |          |          |          |
+delay      |SEC       |3         |          |          |          |
+CMD_3210482|          |          |          |          |          |
+CMD_3210483|          |          |          |          |          |
+delay      |SEC       |5         |          |          |          |
+delay      |SEC       |5         |          |          |          |
+delay      |SEC       |5         |          |          |          |
+delay      |SEC       |5         |          |          |          |
+delay      |SEC       |5         |          |          |          |
+delay      |SEC       |5         |          |          |          |
+CMD_3210484|          |          |          |          |          |
+screen     |50        |NO STOP   |          |          |OK        |
+CMD_3210485|          |          |          |          |          |
+CMD_3210486|          |          |          |          |          |
+test       |97        |          |          |          |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+INIT_SLOOP |          |          |          |          |          |
+CMD_3210487|          |          |          |          |          |
+CMD_3210488|          |          |          |          |          |
+CMD_3210489|          |          |          |          |          |
+CMD_3210490|          |          |          |          |          |
+CMD_3210491|          |          |          |          |          |
+CMD_3210492|          |          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+CON_AO_DC  |A-J9/27   |0V        |          |          |          |
+CON_AO_DC  |A-J9/28   |0V        |          |          |          |
+CMD_3210493|          |          |          |          |          |
+CMD_3210494|          |          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |0         |-         |OK        |
+CMD_3210495|          |          |          |          |          |
+CMD_3210496|          |          |          |          |          |
+TST_YAHAB  |$00C7     |$2FCFE    |0         |-         |OK        |
+CMD_3210497|          |          |          |          |          |
+CMD_3210498|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CMD_3210499|          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+CMD_3210500|          |          |          |          |          |
+CMD_3210501|          |          |          |          |          |
+CON        |A-J9/01(SR|          |          |          |          |
+CON        |A-J9/02(SR|          |          |          |          |
+CMD_3210502|          |          |          |          |          |
+CON_VREF   |RO-01     |REF EXTERN|1         |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_RO     |RO-01     |A-J3/19;21|          |          |          |
+delay      |SEC       |1         |          |          |          |
+RO_SET     |RO-01     |11.8V     |0         |          |          |
+delay      |SEC       |3         |          |          |          |
+CMD_3210503|          |          |          |          |          |
+SERVO_GAIN |D2A2      |0         |          |          |          |
+SERVO_GAIN |D2A1      |0         |          |          |          |
+CMD_3210504|          |          |          |          |          |
+SERVO_GAIN |D2A0      |0         |          |          |          |
+CMD_3210505|          |          |          |          |          |
+CMD_3210506|          |          |          |          |          |
+CMD_3210507|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$00A0     |-         |OK        |
+CMD_3210508|          |          |          |          |          |
+CMD_3210509|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0047     |-         |OK        |
+CMD_3210510|          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/19   |A-J4/28GND|          |          |
+SERVO_MUX  |MUXC-7 INP|MUXB-3 INP|MUXA-3 OUT|MUXU-1 INP|          |
+SERVO_CAL  |D2A-2     |0         |10        |1         |          |
+DISCON_MAT |DMM-1     |A-J7/19   |A-J4/28GND|          |          |
+CMD_3210511|          |          |          |          |          |
+SERVO_MUX  |MUXC-6 INP|MUXD-1 INP|MUXB-4 INP|EMPTY     |          |
+SERVO_MUX  |MUXA-3 OUT|MUXU-1 INP|EMPTY     |EMPTY     |          |
+CMD_3210512|          |          |          |          |          |
+SERVO_GAIN |D2A0      |0.15      |          |          |          |
+CON        |A-J3/24-45|          |          |          |          |
+delay      |SEC       |5         |          |          |          |
+CMD_3210513|          |          |          |          |          |
+CON_MAT    |SPEC-CH1  |A-J7/19   |A-J4/28GND|          |          |
+CON_MAT    |SPEC-CH2  |A-J2/48   |A-J4/28GND|          |          |
+delay      |SEC       |10        |          |          |          |
+SPEC_INIT  |SPEC11.INI|30        |          |          |          |
+delay      |SEC       |40        |          |          |          |
+BODE_GAL   |SPEC16.DAT|30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+SPEC_INIT  |SPEC12.INI|50        |          |          |          |
+delay      |SEC       |20        |          |          |          |
+BODE_GAL   |SPEC17.DAT|30        |          |          |PASS      |
+CMD_3210514|          |          |          |          |          |
+CMD_3210515|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0020     |-         |OK        |
+SERVO_GAIN |D2A0      |0         |          |          |          |
+delay      |SEC       |10        |          |          |          |
+SPEC_INIT  |SPEC11.INI|30        |          |          |          |
+delay      |SEC       |40        |          |          |          |
+BODE_GAL   |SPEC19.DAT|30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+DISCON_MAT |SPEC-CH1  |A-J7/19   |A-J4/28GND|          |          |
+DISCON_MAT |SPEC-CH2  |A-J2/48   |A-J4/28GND|          |          |
+CMD_3210516|          |          |          |          |          |
+INIT_SLOOP |          |          |          |          |          |
+SERVO_GAIN |D2A0      |0         |          |          |          |
+CMD_3210517|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0000     |-         |OK        |
+CMD_3210518|          |          |          |          |          |
+CMD_3210519|          |          |          |          |          |
+DISCON     |A-J3/24-45|          |          |          |          |
+CMD_3210520|          |          |          |          |          |
+CMD_3210521|          |          |          |          |          |
+CMD_3210522|          |          |          |          |          |
+CMD_3210523|          |          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+CON_AO_DC  |A-J9/27   |0V        |          |          |          |
+CON_AO_DC  |A-J9/28   |0V        |          |          |          |
+CMD_3210524|          |          |          |          |          |
+CMD_3210525|          |          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |0         |-         |OK        |
+CMD_3210526|          |          |          |          |          |
+CMD_3210527|          |          |          |          |          |
+TST_YAHAB  |$00C7     |$2FCFE    |0         |-         |OK        |
+CMD_3210528|          |          |          |          |          |
+CMD_3210529|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CMD_3210530|          |          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+CMD_3210531|          |          |          |          |          |
+CON_AO_DC  |A-J7/10   |0V        |          |          |          |
+CMD_3210532|          |          |          |          |          |
+CMD_3210533|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0500     |-         |OK        |
+delay      |SEC       |1         |          |          |          |
+CMD_3210534|          |          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |OFFSET1   |OK        |
+TST_YAHAB  |$00C6     |$4049     |-         |OFFSET1   |OK        |
+CMD_3210535|          |          |          |          |          |
+CMD_3210536|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0920     |-         |OK        |
+delay      |SEC       |1         |          |          |          |
+CMD_3210537|          |          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |OFFSET2   |OK        |
+TST_YAHAB  |$00C6     |$4049     |-         |OFFSET2   |OK        |
+CMD_3210538|          |          |          |          |          |
+CON_AO_DC  |A-J7/10   |-0.3V     |          |          |          |
+CMD_3210539|          |          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+CMD_3210540|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0500     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CMD_3210541|          |          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET1   |RG-RESULT |          |
+calculate  |divide    |RG-RESULT |-0.465    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-5.7±0.2V |
+CMD_3210542|          |          |          |          |          |
+CMD_3210543|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0920     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CMD_3210544|          |          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |RG-RESULT |          |
+calculate  |divide    |RG-RESULT |-0.465    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |3.37±0.1V |
+CMD_3210545|          |          |          |          |          |
+CON_AO_DC  |A-J7/10   |0.3V      |          |          |          |
+CMD_3210546|          |          |          |          |          |
+CMD_3210547|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0500     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CMD_3210548|          |          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET1   |RG-RESULT |          |
+calculate  |divide    |RG-RESULT |-0.465    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |5.7±0.2V  |
+CMD_3210549|          |          |          |          |          |
+CMD_3210550|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0920     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+CMD_3210551|          |          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |RG-RESULT |          |
+calculate  |divide    |RG-RESULT |-0.465    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-3.37±0.1V|
+CMD_3210552|          |          |          |          |          |
+CMD_3210553|          |          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+CMD_3210554|          |          |          |          |          |
+test_end   |          |          |          |          |          |
+idr        |          |          |          |          |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |AUTO-DMM  |          |          |
+INIT_SLOOP |          |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקת חוג מהירות מג'ירו מראה באזימוט 5.3.23|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |בדיקת תמסורת|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |אפס מתחים |          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+CON_AO_DC  |A-J9/27   |0V        |          |          |          |
+CON_AO_DC  |A-J9/28   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 61 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |"AZ OFFSET" ערוץ|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 3 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |"AZ DIG HND" ערוץ|          |          |          |          |
+TST_YAHAB  |$00C7     |$2FCFE    |0         |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |"AZ POS ERR OUT" ערוץ|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |Connect Vref to RESOLVER|          |          |          |          |
+CON        |A-J9/01(SR|          |          |          |          |
+CON        |A-J9/02(SR|          |          |          |          |
+remark     |(3 ערוץ רזולבר "מראה בצידוד"         )ערוץ|          |          |          |          |
+CON_VREF   |RO-01     |REF EXTERN|1         |          |          |
+delay      |MIL       |200       |          |          |          |
+CON_RO     |RO-01     |A-J3/19;21|          |          |          |
+delay      |SEC       |1         |          |          |          |
+RO_SET     |RO-01     |11.8V     |0         |          |          |
+delay      |SEC       |3         |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+SERVO_GAIN |D2A2      |0         |          |          |          |
+SERVO_GAIN |D2A1      |0         |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+SERVO_GAIN |D2A0      |0         |          |          |          |
+remark     |-------------------------------------------|          |          |          |          |
+remark     |Write to AZ|          |          |          |          |
+remark     |U6=Int    |          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$00A0     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0047     |-         |OK        |
+remark     |------------------------------------------------------|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/19   |A-J4/28GND|          |          |
+SERVO_MUX  |MUXC-7 INP|MUXB-3 INP|MUXA-3 OUT|MUXU-1 INP|          |
+SERVO_CAL  |D2A-2     |0         |10        |1         |          |
+DISCON_MAT |DMM-1     |A-J7/19   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+SERVO_MUX  |MUXC-6 INP|MUXD-1 INP|MUXB-4 INP|EMPTY     |          |
+SERVO_MUX  |MUXA-3 OUT|MUXU-1 INP|EMPTY     |EMPTY     |          |
+remark     |LOOP is closed|          |          |          |          |
+SERVO_GAIN |D2A0      |0.15      |          |          |          |
+CON        |A-J3/24-45|          |          |          |          |
+delay      |SEC       |5         |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+CON_MAT    |SPEC-CH1  |A-J7/19   |A-J4/28GND|          |          |
+CON_MAT    |SPEC-CH2  |A-J2/48   |A-J4/28GND|          |          |
+delay      |SEC       |10        |          |          |          |
+SPEC_INIT  |SPEC11.INI|30        |          |          |          |
+delay      |SEC       |40        |          |          |          |
+BODE_GAL   |SPEC16.DAT|30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+SPEC_INIT  |SPEC12.INI|50        |          |          |          |
+delay      |SEC       |20        |          |          |          |
+BODE_GAL   |SPEC17.DAT|30        |          |          |PASS      |
+remark     |Write to AZ|          |          |          |          |
+remark     |U6=Invertor(LOOP is opened)|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0020     |-         |OK        |
+SERVO_GAIN |D2A0      |0         |          |          |          |
+delay      |SEC       |10        |          |          |          |
+SPEC_INIT  |SPEC11.INI|30        |          |          |          |
+delay      |SEC       |40        |          |          |          |
+BODE_GAL   |SPEC19.DAT|30        |          |          |PASS      |
+delay      |SEC       |1         |          |          |          |
+DISCON_MAT |SPEC-CH1  |A-J7/19   |A-J4/28GND|          |          |
+DISCON_MAT |SPEC-CH2  |A-J2/48   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+INIT_SLOOP |          |          |          |          |          |
+SERVO_GAIN |D2A0      |0         |          |          |          |
+remark     |Write to C_AMP|          |          |          |          |
+TST_YAHAB  |$00C5     |$1196     |$0000     |-         |OK        |
+remark     |----------|          |          |          |          |
+remark     |Disconnect LOAD from C_AMP|          |          |          |          |
+DISCON     |A-J3/24-45|          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |בדיקות נוספות|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |אפס מתחים |          |          |          |          |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+CON_AO_DC  |A-J9/27   |0V        |          |          |          |
+CON_AO_DC  |A-J9/28   |0V        |          |          |          |
+remark     |(כתוב ל- A/D )קוד זיהוי 61 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |"AZ OFFSET" ערוץ|          |          |          |          |
+TST_YAHAB  |$00C7     |$33FBF    |0         |-         |OK        |
+remark     |(כתוב ל- A/D )קוד זיהוי 3 ע''פ מפרט תקשורות|          |          |          |          |
+remark     |"AZ DIG HND" ערוץ|          |          |          |          |
+TST_YAHAB  |$00C7     |$2FCFE    |0         |-         |OK        |
+remark     |---------------------|          |          |          |          |
+remark     |Write to card AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |"AZ POS ERR OUT" ערוץ|          |          |          |          |
+CON_MAT    |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+delay      |MIL       |200       |          |          |          |
+store_mes  |dmm-1     |1         |0         |OFFSET1   |0V±100mV  |
+DISCON_MAT |DMM-1     |A-J7/40   |A-J4/28GND|          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+CON_AO_DC  |A-J7/10   |0V        |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |Write to AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0500     |-         |OK        |
+delay      |SEC       |1         |          |          |          |
+remark     |Read A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |OFFSET1   |OK        |
+TST_YAHAB  |$00C6     |$4049     |-         |OFFSET1   |OK        |
+remark     |--------------------------------|          |          |          |          |
+remark     |Write to AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0920     |-         |OK        |
+delay      |SEC       |1         |          |          |          |
+remark     |Read A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |OFFSET2   |OK        |
+TST_YAHAB  |$00C6     |$4049     |-         |OFFSET2   |OK        |
+remark     |+++++++++++++++++++++++++++++++++++++++++++|          |          |          |          |
+CON_AO_DC  |A-J7/10   |-0.3V     |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+remark     |Write to AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0500     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Read A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET1   |RG-RESULT |          |
+calculate  |divide    |RG-RESULT |-0.465    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-5.7±0.2V |
+remark     |--------------------------------|          |          |          |          |
+remark     |Write to AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0920     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Read A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |RG-RESULT |          |
+calculate  |divide    |RG-RESULT |-0.465    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |3.37±0.1V |
+remark     |------------------------------------------------------|          |          |          |          |
+CON_AO_DC  |A-J7/10   |0.3V      |          |          |          |
+remark     |--------------------------------|          |          |          |          |
+remark     |Write to AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0500     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Read A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET1   |RG-RESULT |          |
+calculate  |divide    |RG-RESULT |-0.465    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |5.7±0.2V  |
+remark     |================================|          |          |          |          |
+remark     |Write to AZ|          |          |          |          |
+TST_YAHAB  |$00C5     |$1192     |$0920     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+remark     |Read A/D (S21)|          |          |          |          |
+TST_YAHAB  |$00C6     |$4049     |-         |MEASURED  |OK        |
+calculate  |minus     |MEASURED  |OFFSET2   |RG-RESULT |          |
+calculate  |divide    |RG-RESULT |-0.465    |RESULT-END|          |
+tst        |RESULT-END|          |          |          |-3.37±0.1V|
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |

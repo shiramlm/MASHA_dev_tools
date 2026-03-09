@@ -1,0 +1,248 @@
+test       |22        |          |          |          |          |
+idr        |A :אתחול  |EMPTY     |EMPTY     |EMPTY     |          |
+screen     |50        |NO STOP   |          |          |OK        |
+DMM_SETUP  |VDC       |AUTO-DMM  |MID       |          |          |
+DISCON     |A-J5/12   |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |PORT 1090 |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+WR_DIGITAL |A-J4/34   |1         |0         |          |          |
+DISCON     |A-J6/51(SR|          |          |          |          |
+CON        |A-J6/54   |          |          |          |          |
+DISCON     |A-J6/52   |          |          |          |          |
+WR_DIGITAL |A-J9/23   |1         |0         |          |          |
+TST_YAHAB  |$00C5     |$1090     |$0040     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+set        |MASK      |$FF80     |          |          |          |
+TST_YAHAB  |$00C4     |$1090     |MASK      |-         |$6580     |
+remark     |---------------------|          |          |          |          |
+remark     |Invert inputs|          |          |          |          |
+WR_DIGITAL |A-J4/34   |1         |1         |          |          |
+CON        |A-J6/51(SR|          |          |          |          |
+DISCON     |A-J6/54   |          |          |          |          |
+CON        |A-J6/52   |          |          |          |          |
+WR_DIGITAL |A-J9/23   |1         |1         |          |          |
+TST_YAHAB  |$00C5     |$1090     |$0080     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+set        |MASK      |$FF80     |          |          |          |
+TST_YAHAB  |$00C4     |$1090     |MASK      |-         |$FA00     |
+delay      |MIL       |200       |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |SPEED ENABLE : "1"=D4 כתוב|          |          |          |          |
+remark     |(כתוב 51D="1/0")לאפוס מונה של DEEPS פנימי|          |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$8000     |-         |OK        |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$0010     |-         |OK        |
+remark     |שלח פולסים|          |          |          |          |
+remark     |---------------------|          |          |          |          |
+set        |SHIFT     |0         |          |          |          |
+delay      |MIL       |200       |          |          |          |
+label      |L34-1     |          |          |          |          |
+delay      |MIL       |100       |          |          |          |
+WR_DIGITAL |A-J6/55   |1         |0         |          |          |
+WR_DIGITAL |A-J6/55   |1         |1         |          |          |
+calculate  |plus      |SHIFT     |1         |SHIFT     |          |
+tst        |SHIFT     |          |          |          |OK        |
+case       |MEAS/PAR 4|LABEL     |L34-1     |42        |          |
+remark     |READ      |          |          |          |          |
+set        |MASK      |$007F     |          |          |          |
+TST_YAHAB  |$00C4     |$1090     |MASK      |-         |$2A       |
+remark     |---------------------|          |          |          |          |
+set        |SHIFT     |0         |          |          |          |
+delay      |MIL       |200       |          |          |          |
+label      |L34-2     |          |          |          |          |
+delay      |MIL       |100       |          |          |          |
+WR_DIGITAL |A-J6/55   |1         |0         |          |          |
+WR_DIGITAL |A-J6/55   |1         |1         |          |          |
+calculate  |plus      |SHIFT     |1         |SHIFT     |          |
+tst        |SHIFT     |          |          |          |OK        |
+case       |MEAS/PAR 4|LABEL     |L34-2     |43        |          |
+remark     |READ      |          |          |          |          |
+set        |MASK      |$007F     |          |          |          |
+delay      |MIL       |500       |          |          |          |
+TST_YAHAB  |$00C4     |$1090     |MASK      |-         |$55       |
+remark     |-----------------------------|          |          |          |          |
+remark     |SPEED DISABLE : "0"=D4 כתוב|          |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$0000     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+remark     |******************************************************|          |          |          |          |
+remark     |PORT 1092 |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+CON        |A-J5/64(SR|          |          |          |          |
+remark     |PORT      |          |          |          |          |
+DISCON     |A-J5/91(SR|          |          |          |          |
+CON        |A-J5/54(SR|          |          |          |          |
+DISCON     |A-J5/86(SR|          |          |          |          |
+CON        |A-J5/50(SR|          |          |          |          |
+DISCON     |A-J5/49(SR|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$0000     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+set        |MASK      |$00FF     |          |          |          |
+TST_YAHAB  |$00C4     |$1092     |MASK      |-         |$75       |
+remark     |PORT      |          |          |          |          |
+CON        |A-J5/91(SR|          |          |          |          |
+DISCON     |A-J5/54(SR|          |          |          |          |
+CON        |A-J5/86(SR|          |          |          |          |
+DISCON     |A-J5/50(SR|          |          |          |          |
+CON        |A-J5/49(SR|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$8000     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+set        |MASK      |$00FF     |          |          |          |
+TST_YAHAB  |$00C4     |$1092     |MASK      |-         |$EA       |
+DISCON     |A-J5/64(SR|          |          |          |          |
+delay      |MIL       |200       |          |          |          |
+set        |MASK      |$00FF     |          |          |          |
+TST_YAHAB  |$00C4     |$1092     |MASK      |-         |$FF       |
+remark     |------------------------------------------------------|          |          |          |          |
+set        |MASK      |$8080     |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$0000     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+TST_YAHAB  |$00C4     |$109A     |MASK      |-         |$8000     |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$0002     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+TST_YAHAB  |$00C4     |$109A     |MASK      |-         |$80       |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |*******************************************|          |          |          |          |
+remark     |Reset U4  |          |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$0001     |-         |OK        |
+remark     |Preparation for count "+"|          |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$8000     |-         |OK        |
+WR_DIGITAL |SET Q     |1         |0         |          |          |
+set        |MASK      |$1FFF     |          |          |          |
+TST_YAHAB  |$00C4     |$109C     |MASK      |-         |$0000     |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |461       |          |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C4     |$109C     |MASK      |-         |$1555     |
+remark     |---------------------|          |          |          |          |
+remark     |Reset U4  |          |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$0001     |-         |OK        |
+remark     |Preparation for count "+"|          |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$8000     |-         |OK        |
+WR_DIGITAL |SET Q     |1         |0         |          |          |
+set        |MASK      |$1FFF     |          |          |          |
+TST_YAHAB  |$00C4     |$109C     |MASK      |-         |$0000     |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |730       |          |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C4     |$109C     |MASK      |-         |$AAA      |
+remark     |*******************************************|          |          |          |          |
+remark     |Reset U4  |          |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$0001     |-         |OK        |
+remark     |Preparation for count "-"|          |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$8000     |-         |OK        |
+WR_DIGITAL |SET Q     |1         |1         |          |          |
+set        |MASK      |$1FFF     |          |          |          |
+TST_YAHAB  |$00C4     |$109C     |MASK      |-         |$0000     |
+remark     |---------------------|          |          |          |          |
+remark     |Set counter to FFFF|          |          |          |          |
+WR_DIGITAL |SET A     |1         |1         |          |          |
+delay      |MIL       |100       |          |          |          |
+WR_DIGITAL |SET A     |1         |0         |          |          |
+delay      |MIL       |100       |          |          |          |
+remark     |Count     |          |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |730       |          |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C4     |$109C     |MASK      |-         |$1555     |
+remark     |*******************************************|          |          |          |          |
+remark     |Reset U4  |          |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$0001     |-         |OK        |
+CMD_3210000|          |          |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$8000     |-         |OK        |
+WR_DIGITAL |SET Q     |1         |1         |          |          |
+set        |MASK      |$1FFF     |          |          |          |
+TST_YAHAB  |$00C4     |$109C     |MASK      |-         |$0000     |
+CMD_3210001|          |          |          |          |          |
+CMD_3210002|          |          |          |          |          |
+WR_DIGITAL |SET A     |1         |1         |          |          |
+delay      |MIL       |100       |          |          |          |
+WR_DIGITAL |SET A     |1         |0         |          |          |
+delay      |MIL       |100       |          |          |          |
+CMD_3210003|          |          |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |1000      |          |
+delay      |MIL       |100       |          |          |          |
+SET_DG_PLS |SET A     |1         |1         |461       |          |
+delay      |MIL       |100       |          |          |          |
+TST_YAHAB  |$00C4     |$109C     |MASK      |-         |$AAA      |
+CMD_3210004|          |          |          |          |          |
+set        |MASK      |$C000     |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$8000     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+TST_YAHAB  |$00C4     |$109C     |MASK      |-         |$0000     |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$0001     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+TST_YAHAB  |$00C4     |$109C     |MASK      |-         |$C000     |
+remark     |----------|          |          |          |          |
+remark     |U2 : disable|          |          |          |          |
+TST_YAHAB  |$00C5     |$1092     |$0100     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+TST_YAHAB  |$00C4     |$109C     |MASK      |-         |$0000     |
+remark     |******************************************************|          |          |          |          |
+remark     |PORT 109A |          |          |          |          |
+remark     |******************************************************|          |          |          |          |
+WR_DIGITAL |A-J9/18   |1         |"0"       |          |          |
+WR_DIGITAL |A-J9/19   |1         |"1"       |          |          |
+WR_DIGITAL |A-J5/33   |1         |"1"       |          |          |
+TST_YAHAB  |$00C5     |$1092     |$0000     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+remark     |----------|          |          |          |          |
+set        |MASK      |$F380     |          |          |          |
+TST_YAHAB  |$00C4     |$109A     |MASK      |-         |$F100     |
+remark     |------------------------------------------------------|          |          |          |          |
+WR_DIGITAL |A-J9/18   |1         |"1"       |          |          |
+WR_DIGITAL |A-J9/19   |1         |"0"       |          |          |
+WR_DIGITAL |A-J5/33   |1         |"0"       |          |          |
+TST_YAHAB  |$00C5     |$1092     |$0002     |-         |OK        |
+delay      |MIL       |500       |          |          |          |
+remark     |----------|          |          |          |          |
+TST_YAHAB  |$00C4     |$109A     |MASK      |-         |$6280     |
+remark     |------------------------------------------------------|          |          |          |          |
+CON        |A-J5/64(SR|          |          |          |          |
+remark     |----------|          |          |          |          |
+DISCON     |A-J6/52   |          |          |          |          |
+DISCON     |A-J6/54   |          |          |          |          |
+DISCON     |A-J5/49(SR|          |          |          |          |
+remark     |----------|          |          |          |          |
+DISCON     |A-J5/91(SR|          |          |          |          |
+DISCON     |A-J5/54(SR|          |          |          |          |
+DISCON     |A-J5/86(SR|          |          |          |          |
+DISCON     |A-J5/50(SR|          |          |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+TST_YAHAB  |$00C5     |$1090     |$0000     |-         |OK        |
+TST_YAHAB  |$00C5     |$1092     |$0000     |-         |OK        |
+WR_DIGITAL |A-J9/18   |1         |"0"       |          |          |
+WR_DIGITAL |A-J9/19   |1         |"0"       |          |          |
+WR_DIGITAL |A-J5/33   |1         |"0"       |          |          |
+remark     |------------------------------------------------------|          |          |          |          |
+remark     |קטע סטנדרטי לחיווי תוצאות בדיקה|          |          |          |          |
+call       |UNCOND    |קטע סטנדרט|התחלת הקטע|0         |          |
+remark     |------------------------------------------------------|          |          |          |          |
+test_end   |          |          |          |          |          |
