@@ -1,0 +1,687 @@
+{
+  "1": {
+    "name_he": "אתחול",
+    "name_en": "Initialization",
+    "source": "utility"
+  },
+  "2": {
+    "name_he": "קוד תקלה",
+    "name_en": "Fault Code",
+    "source": "utility"
+  },
+  "3": {
+    "name_he": "אתחול",
+    "name_en": "Initialization",
+    "source": "utility"
+  },
+  "4": {
+    "name_he": "אתחול",
+    "name_en": "Initialization",
+    "source": "utility"
+  },
+  "5": {
+    "name_he": "ATP START",
+    "name_en": "ATP Start",
+    "source": "utility"
+  },
+  "7": {
+    "name_he": "בדיקת PTA עברה בהצלחה",
+    "name_en": "PTA Test Passed Successfully",
+    "source": "utility"
+  },
+  "9": {
+    "name_he": "הבדיקה עברה בהצלחה",
+    "name_en": "Test Passed Successfully",
+    "source": "utility"
+  },
+  "10": {
+    "name_he": "POWER OFF",
+    "name_en": "Power Off",
+    "source": "test"
+  },
+  "11": {
+    "name_he": "CON CABLES",
+    "name_en": "Connect Cables",
+    "source": "utility"
+  },
+  "12": {
+    "name_he": "אתחול",
+    "name_en": "Initialization",
+    "source": "utility"
+  },
+  "13": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  },
+  "14": {
+    "name_he": "רצב זה מופעל במקרה של כשלון מדידה )עקב אי בהירות או",
+    "name_en": "Retry on Measurement Failure (Ambiguity or Operator Error)",
+    "source": "utility"
+  },
+  "15": {
+    "name_he": "! הבדיקה עברה בהצלחה",
+    "name_en": "Test Passed Successfully!",
+    "source": "utility"
+  },
+  "16": {
+    "name_he": "אתחול",
+    "name_en": "Initialization",
+    "source": "utility"
+  },
+  "17": {
+    "name_he": "PART. TEST",
+    "name_en": "Partial Test",
+    "source": "system"
+  },
+  "18": {
+    "name_he": "RESET",
+    "name_en": "Reset",
+    "source": "system"
+  },
+  "19": {
+    "name_he": "מפסק הפעלה",
+    "name_en": "Power Switch",
+    "source": "test"
+  },
+  "20": {
+    "name_he": "מוליכות",
+    "name_en": "Conductivity",
+    "source": "test"
+  },
+  "21": {
+    "name_he": "ספק +5V",
+    "name_en": "+5V Power Supply",
+    "source": "test"
+  },
+  "22": {
+    "name_he": "ספק +8.6V",
+    "name_en": "+8.6V Power Supply",
+    "source": "test"
+  },
+  "23": {
+    "name_he": "מתחי יחוס מה D/A",
+    "name_en": "D/A Reference Voltages",
+    "source": "test"
+  },
+  "24": {
+    "name_he": "פסיקות CPU2",
+    "name_en": "CPU2 Interrupts",
+    "source": "test"
+  },
+  "25": {
+    "name_he": "ספק +15V",
+    "name_en": "+15V Power Supply",
+    "source": "test"
+  },
+  "26": {
+    "name_he": "ספק -15V",
+    "name_en": "-15V Power Supply",
+    "source": "test"
+  },
+  "27": {
+    "name_he": "ספק CENTRAL",
+    "name_en": "Central Power Supply",
+    "source": "test"
+  },
+  "28": {
+    "name_he": "צריבה מרצפ'ית ELBIT",
+    "name_en": "ELBIT Sequential Programming",
+    "source": "system"
+  },
+  "29": {
+    "name_he": "ספק 26VAC 400HZ",
+    "name_en": "26VAC 400HZ Power Supply",
+    "source": "test"
+  },
+  "30": {
+    "name_he": "בקרה CPU2",
+    "name_en": "CPU2 Control",
+    "source": "test"
+  },
+  "31": {
+    "name_he": "ערוץ תקשורת SCU",
+    "name_en": "SCU Communication Channel",
+    "source": "test"
+  },
+  "32": {
+    "name_he": "בקרה CPU1",
+    "name_en": "CPU1 Control",
+    "source": "test"
+  },
+  "33": {
+    "name_he": "program cpu elop",
+    "name_en": "Program CPU ELOP",
+    "source": "utility"
+  },
+  "34": {
+    "name_he": "דיסק' כנ' I/O-2",
+    "name_en": "I/O-2 Discrete Inputs",
+    "source": "test"
+  },
+  "35": {
+    "name_he": "דיסק' כנ' I/O-1",
+    "name_en": "I/O-1 Discrete Inputs",
+    "source": "test"
+  },
+  "36": {
+    "name_he": "בדיקת נורית",
+    "name_en": "LED Test",
+    "source": "test"
+  },
+  "37": {
+    "name_he": "תקש' כוונת מפקד",
+    "name_en": "Commander Aiming Communication",
+    "source": "test"
+  },
+  "38": {
+    "name_he": "תקש' FIFO לע''א",
+    "name_en": "FIFO Communication to PLA",
+    "source": "test"
+  },
+  "39": {
+    "name_he": "יציאות I/O-INT",
+    "name_en": "I/O-INT Outputs",
+    "source": "test"
+  },
+  "40": {
+    "name_he": "יציאות מכרט' D/A",
+    "name_en": "D/A Card Outputs",
+    "source": "test"
+  },
+  "42": {
+    "name_he": "BIT כרטיס D/A",
+    "name_en": "D/A Card BIT",
+    "source": "test"
+  },
+  "43": {
+    "name_he": "WRITE FOR DAC",
+    "name_en": "Write for DAC",
+    "source": "utility"
+  },
+  "44": {
+    "name_he": "פסיקות CPU1",
+    "name_en": "CPU1 Interrupts",
+    "source": "test"
+  },
+  "45": {
+    "name_he": "אתחול",
+    "name_en": "Initialization",
+    "source": "utility"
+  },
+  "46": {
+    "name_he": "כניסות DC ל-A/D",
+    "name_en": "DC Inputs to A/D",
+    "source": "test"
+  },
+  "48": {
+    "name_he": "בדיקת רזולברים",
+    "name_en": "Resolvers Test",
+    "source": "test"
+  },
+  "50": {
+    "name_he": "תמס' הגב' ג'ירו",
+    "name_en": "Gyro Elevation Transducer",
+    "source": "test"
+  },
+  "51": {
+    "name_he": "מה' מר' יצוב ג'",
+    "name_en": "Gyro Stabilization Speed Response",
+    "source": "test"
+  },
+  "52": {
+    "name_he": "אפס את מתחי הכניסה בפינים J9/26,J9/25,J3/96,J7/13",
+    "name_en": "Reset Input Voltages at Pins J9/26,J9/25,J3/96,J7/13",
+    "source": "utility"
+  },
+  "53": {
+    "name_he": "שג' מצב כח הגבה",
+    "name_en": "Elevation Force Mode Error",
+    "source": "test"
+  },
+  "54": {
+    "name_he": "חוג ג'ירו מראה 1",
+    "name_en": "Gyro Mirror Loop 1",
+    "source": "test"
+  },
+  "55": {
+    "name_he": "מה' מר' יצוב ציד",
+    "name_en": "Azimuth Stabilization Speed Response",
+    "source": "test"
+  },
+  "56": {
+    "name_he": "שג' מצב כח ציד 1",
+    "name_en": "Azimuth Force Mode Error 1",
+    "source": "test"
+  },
+  "57": {
+    "name_he": "תמס' ג'ירו צידוד",
+    "name_en": "Azimuth Gyro Transducer",
+    "source": "test"
+  },
+  "58": {
+    "name_he": "הגבהה במגבר זר",
+    "name_en": "Elevation in Current Amplifier",
+    "source": "test"
+  },
+  "59": {
+    "name_he": "אפס מתחים",
+    "name_en": "Reset Voltages",
+    "source": "utility"
+  },
+  "60": {
+    "name_he": "צידוד במגבר זרם",
+    "name_en": "Azimuth in Current Amplifier",
+    "source": "test"
+  },
+  "61": {
+    "name_he": "program cpu elbit",
+    "name_en": "Program CPU ELBIT",
+    "source": "utility"
+  },
+  "62": {
+    "name_he": "program cpu elop",
+    "name_en": "Program CPU ELOP",
+    "source": "utility"
+  },
+  "63": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  },
+  "64": {
+    "name_he": "יציאות I/O-1",
+    "name_en": "I/O-1 Outputs",
+    "source": "test"
+  },
+  "65": {
+    "name_he": "יציאות I/O-2",
+    "name_en": "I/O-2 Outputs",
+    "source": "test"
+  },
+  "66": {
+    "name_he": "ערוץ טכו מראה",
+    "name_en": "Mirror Tacho Channel",
+    "source": "test"
+  },
+  "67": {
+    "name_he": "בדיקת 10V מה-D/A",
+    "name_en": "D/A 10V Test",
+    "source": "test"
+  },
+  "68": {
+    "name_he": "מתחי ייחוס מ-A/D",
+    "name_en": "A/D Reference Voltages",
+    "source": "test"
+  },
+  "69": {
+    "name_he": "מתחי אספ' ג'ירו",
+    "name_en": "Gyro Supply Voltages",
+    "source": "test"
+  },
+  "70": {
+    "name_he": "הת' מתח אס' ג'ירו",
+    "name_en": "Gyro Supply Voltage Resistance",
+    "source": "test"
+  },
+  "71": {
+    "name_he": "תקשורת GAL-B",
+    "name_en": "GAL-B Communication",
+    "source": "test"
+  },
+  "72": {
+    "name_he": "תאריך CPU2",
+    "name_en": "CPU2 Date",
+    "source": "test"
+  },
+  "73": {
+    "name_he": "MEAS=PAR4 -----> PASS",
+    "name_en": "Measurement Result Pass",
+    "source": "utility"
+  },
+  "74": {
+    "name_he": "טמפ' יחוס ג'ירו",
+    "name_en": "Gyro Reference Temperature",
+    "source": "test"
+  },
+  "75": {
+    "name_he": "דיסקרטי ג'ירו",
+    "name_en": "Gyro Discrete",
+    "source": "test"
+  },
+  "76": {
+    "name_he": "דמ' הגבהה ג'ירו",
+    "name_en": "Gyro Elevation Simulation",
+    "source": "test"
+  },
+  "77": {
+    "name_he": "דמ' צידוד ג'ירו",
+    "name_en": "Gyro Azimuth Simulation",
+    "source": "test"
+  },
+  "78": {
+    "name_he": "BIT הגבהה ג'ירו",
+    "name_en": "Gyro Elevation BIT",
+    "source": "test"
+  },
+  "79": {
+    "name_he": "BIT צידוד ג'ירו",
+    "name_en": "Gyro Azimuth BIT",
+    "source": "test"
+  },
+  "80": {
+    "name_he": "תמס' ציד' ג'ירו",
+    "name_en": "Gyro Azimuth Transducer",
+    "source": "test"
+  },
+  "81": {
+    "name_he": "חישן טמפ' ג'ירו",
+    "name_en": "Gyro Temperature Sensor",
+    "source": "test"
+  },
+  "82": {
+    "name_he": "ג'ירו מר' הגבהה",
+    "name_en": "Gyro Elevation Speed",
+    "source": "test"
+  },
+  "83": {
+    "name_he": "כנ' ג'ירו צידוד",
+    "name_en": "Gyro Azimuth Input",
+    "source": "test"
+  },
+  "84": {
+    "name_he": "יציות בהגבהה",
+    "name_en": "Elevation Outputs",
+    "source": "test"
+  },
+  "85": {
+    "name_he": "איפוס סח' הגבהה",
+    "name_en": "Elevation Drift Reset",
+    "source": "test"
+  },
+  "86": {
+    "name_he": "הסט נגדי בהגבהה",
+    "name_en": "Elevation Counter Offset",
+    "source": "test"
+  },
+  "87": {
+    "name_he": "מה' מפ' כח הגבה",
+    "name_en": "Elevation Force Response Speed",
+    "source": "test"
+  },
+  "88": {
+    "name_he": "מה' מפ' יצוב הגבהה",
+    "name_en": "Elevation Stabilization Response Speed",
+    "source": "test"
+  },
+  "89": {
+    "name_he": "חוג ג'ירו מראה 2",
+    "name_en": "Gyro Mirror Loop 2",
+    "source": "test"
+  },
+  "90": {
+    "name_he": "חוג ג'ירו מראה 3",
+    "name_en": "Gyro Mirror Loop 3",
+    "source": "test"
+  },
+  "91": {
+    "name_he": "דיסק' כר' הגבהה",
+    "name_en": "Elevation Card Discrete",
+    "source": "test"
+  },
+  "92": {
+    "name_he": "איפוס סח' צידוד",
+    "name_en": "Azimuth Drift Reset",
+    "source": "test"
+  },
+  "93": {
+    "name_he": "יציות בצידוד",
+    "name_en": "Azimuth Outputs",
+    "source": "test"
+  },
+  "94": {
+    "name_he": "מה' מפ' יצ' ציד",
+    "name_en": "Azimuth Stabilization Response Speed",
+    "source": "test"
+  },
+  "95": {
+    "name_he": "מה' מפ' כח ציד'",
+    "name_en": "Azimuth Force Response Speed",
+    "source": "test"
+  },
+  "96": {
+    "name_he": "היסט נגדי צידוד",
+    "name_en": "Azimuth Counter Offset",
+    "source": "test"
+  },
+  "97": {
+    "name_he": "שג' מצב כח ציד 2",
+    "name_en": "Azimuth Force Mode Error 2",
+    "source": "test"
+  },
+  "98": {
+    "name_he": "רזולבר בצידוד",
+    "name_en": "Azimuth Resolver",
+    "source": "test"
+  },
+  "99": {
+    "name_he": "דיסק' כר' צידוד",
+    "name_en": "Azimuth Card Discrete",
+    "source": "test"
+  },
+  "100": {
+    "name_he": "דיסקרט מגבר זרם",
+    "name_en": "Current Amplifier Discrete",
+    "source": "test"
+  },
+  "101": {
+    "name_he": "דיסק' כרט' CPU2",
+    "name_en": "CPU2 Card Discrete",
+    "source": "test"
+  },
+  "102": {
+    "name_he": "בדיקת סוללה",
+    "name_en": "Battery Test",
+    "source": "test"
+  },
+  "103": {
+    "name_he": "בדיקת קו DAC7",
+    "name_en": "DAC7 Line Test",
+    "source": "test"
+  },
+  "104": {
+    "name_he": "שג' מצב כח ציד 3",
+    "name_en": "Azimuth Force Mode Error 3",
+    "source": "test"
+  },
+  "105": {
+    "name_he": "אתחול",
+    "name_en": "Initialization",
+    "source": "utility"
+  },
+  "106": {
+    "name_he": "Write to EL",
+    "name_en": "Write to Elevation",
+    "source": "utility"
+  },
+  "107": {
+    "name_he": "אפס את מתחי הכניסה בפינים J9/26,J9/25,J3/96,J7/13",
+    "name_en": "Reset Input Voltages at Pins J9/26,J9/25,J3/96,J7/13",
+    "source": "utility"
+  },
+  "108": {
+    "name_he": "כנ' AC לכר' A/D",
+    "name_en": "AC Input to A/D Card",
+    "source": "test"
+  },
+  "109": {
+    "name_he": "ABSOLUTE",
+    "name_en": "Absolute",
+    "source": "utility"
+  },
+  "110": {
+    "name_he": "כניסות I/O-1",
+    "name_en": "I/O-1 Inputs",
+    "source": "test"
+  },
+  "111": {
+    "name_he": "זכרון CPU2: RAM",
+    "name_en": "CPU2 Memory: RAM",
+    "source": "test"
+  },
+  "112": {
+    "name_he": "זכרון CPU2: PROM",
+    "name_en": "CPU2 Memory: PROM",
+    "source": "test"
+  },
+  "113": {
+    "name_he": "זכרון CPU2: EEPROM",
+    "name_en": "CPU2 Memory: EEPROM",
+    "source": "test"
+  },
+  "114": {
+    "name_he": "CPU2: WATCHDOG",
+    "name_en": "CPU2: Watchdog",
+    "source": "test"
+  },
+  "115": {
+    "name_he": "בקר פסיקות CPU2",
+    "name_en": "CPU2 Interrupt Controller",
+    "source": "test"
+  },
+  "116": {
+    "name_he": "מתנד CPU2",
+    "name_en": "CPU2 Oscillator",
+    "source": "test"
+  },
+  "117": {
+    "name_he": "CPU2: RTC",
+    "name_en": "CPU2: Real-Time Clock",
+    "source": "test"
+  },
+  "118": {
+    "name_he": "זכרון CPU1: RAM",
+    "name_en": "CPU1 Memory: RAM",
+    "source": "test"
+  },
+  "119": {
+    "name_he": "זכרון CPU1: PROM",
+    "name_en": "CPU1 Memory: PROM",
+    "source": "test"
+  },
+  "120": {
+    "name_he": "זכרון CPU1: EEPROM",
+    "name_en": "CPU1 Memory: EEPROM",
+    "source": "test"
+  },
+  "121": {
+    "name_he": "CPU1: WATCHDOG",
+    "name_en": "CPU1: Watchdog",
+    "source": "test"
+  },
+  "122": {
+    "name_he": "בקר פסיקות CPU1",
+    "name_en": "CPU1 Interrupt Controller",
+    "source": "test"
+  },
+  "123": {
+    "name_he": "מתנד CPU1",
+    "name_en": "CPU1 Oscillator",
+    "source": "test"
+  },
+  "124": {
+    "name_he": "CPU1: RTC",
+    "name_en": "CPU1: Real-Time Clock",
+    "source": "test"
+  },
+  "125": {
+    "name_he": "ערוץ תקשורת SDLC",
+    "name_en": "SDLC Communication Channel",
+    "source": "test"
+  },
+  "126": {
+    "name_he": "אתחול ל-CPU1:DSP",
+    "name_en": "CPU1:DSP Initialization",
+    "source": "test"
+  },
+  "127": {
+    "name_he": "אתחול",
+    "name_en": "Initialization",
+    "source": "utility"
+  },
+  "128": {
+    "name_he": "FIFO",
+    "name_en": "FIFO",
+    "source": "utility"
+  },
+  "129": {
+    "name_he": "program cpu elbit",
+    "name_en": "Program CPU ELBIT",
+    "source": "utility"
+  },
+  "130": {
+    "name_he": "אתחול",
+    "name_en": "Initialization",
+    "source": "utility"
+  },
+  "131": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  },
+  "132": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  },
+  "133": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  },
+  "134": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  },
+  "135": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  },
+  "136": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  },
+  "137": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  },
+  "138": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  },
+  "139": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  },
+  "140": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  },
+  "141": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  },
+  "142": {
+    "name_he": "יציה ממתח",
+    "name_en": "Exit from Voltage",
+    "source": "utility"
+  }
+}

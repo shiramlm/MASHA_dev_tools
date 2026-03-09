@@ -1,0 +1,6342 @@
+{
+  "version": "1.0",
+  "generated_by": "build_mapping.py",
+  "dll_path": "MASHA_Wrapper.dll",
+  "namespace": "MASHA_Wrapper",
+  "source_files": {
+    "chk_file": "C:\\Users\\User\\Documents\\GitHub\\MASHA\\TXT_OUTPUT\\parms & funcs\\CHK.TXT",
+    "tol_file": "C:\\Users\\User\\Documents\\GitHub\\MASHA\\TXT_OUTPUT\\parms & funcs\\TOL.TXT",
+    "wrapper_dir": "C:\\Users\\User\\Documents\\GitHub\\MASHA\\MASHA_Wrapper",
+    "txt_output_dir": "C:\\Users\\User\\Documents\\GitHub\\MASHA\\TXT_OUTPUT"
+  },
+  "categories": {
+    "wrapper": "Function implemented in MASHA_Wrapper.dll - configure in OTM with DLL/Class/Function",
+    "wrapper_pending": "Hardware function not yet in wrapper - needs C# implementation",
+    "otm_flow": "OTM-internal flow control - no DLL call, configure via OTM UI",
+    "unresolvable": "CMD_* artifact from binary conversion - skip",
+    "unknown": "Found in TXT files but not in CHK.TBL catalog"
+  },
+  "wrapper_classes": {
+    "DigitalFunctions": {
+      "file": "DigitalFunctions.cs",
+      "methods": [
+        "WR_DIGITAL"
+      ]
+    },
+    "CounterFunctions": {
+      "file": "CounterFunctions.cs",
+      "methods": [
+        "TC_SETUP",
+        "TC_READ",
+        "SET_DG_PLS"
+      ]
+    },
+    "DmmFunctions": {
+      "file": "DmmFunctions.cs",
+      "methods": [
+        "DMM_READ",
+        "DMM_SETUP"
+      ]
+    },
+    "MatrixFunctions": {
+      "file": "MatrixFunctions.cs",
+      "methods": [
+        "CON",
+        "CON_MAT",
+        "DISCON",
+        "DISCON_MAT"
+      ]
+    },
+    "MeasurementFunctions": {
+      "file": "MeasurementFunctions.cs",
+      "methods": [
+        "comp_param",
+        "store_mes",
+        "tst"
+      ]
+    },
+    "PowerSupplyFunctions": {
+      "file": "PowerSupplyFunctions.cs",
+      "methods": [
+        "CON_AO_DC",
+        "CON_PS",
+        "DCON_AO_AC",
+        "DCON_PS"
+      ]
+    },
+    "ServoFunctions": {
+      "file": "ServoFunctions.cs",
+      "methods": [
+        "SERVO_CAL",
+        "SERVO_GAIN",
+        "SERVO_MUX"
+      ]
+    },
+    "SystemFunctions": {
+      "file": "SystemFunctions.cs",
+      "methods": [
+        "DCON_PS_HP",
+        "INIT_SLOOP",
+        "IdrClrFlg",
+        "RESET",
+        "RESET_COMM",
+        "idr"
+      ]
+    },
+    "YahabFunctions": {
+      "file": "YahabFunctions.cs",
+      "methods": [
+        "TST_YAHAB"
+      ]
+    }
+  },
+  "statistics": {
+    "total_chk_functions": 111,
+    "total_wrapper_methods": 24,
+    "total_txt_unique_functions": 334,
+    "total_txt_function_calls": 10841,
+    "category_counts": {
+      "otm_flow": 39,
+      "wrapper_pending": 50,
+      "wrapper": 22,
+      "unresolvable": 259
+    },
+    "signature_mismatches": 5
+  },
+  "functions": {
+    "AO_SET": {
+      "chk_index": 89,
+      "chk_code": 141,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 159,
+      "category": "wrapper",
+      "class": "AnalogOutputFunctions",
+      "method": "AO_SET",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "A-J3/28",
+            "A-J3/29",
+            "A-J4/30",
+            "A-J5/40",
+            "A-J9/25"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "-3V",
+            "-6V",
+            "-9V",
+            "0V",
+            "3V"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "AnalogOutputFunctions",
+        "function": "AO_SET",
+        "note": ""
+      }
+    },
+    "ATP_SCR": {
+      "chk_index": 108,
+      "chk_code": 426,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "ATP_SCR",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "BODE_GAL": {
+      "chk_index": 95,
+      "chk_code": 169,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 19,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "SPEC1.DAT",
+            "SPEC2.DAT",
+            "SPEC5.DAT",
+            "SPEC6.DAT",
+            "SPEC8.DAT"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "30"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "BODE_GAL",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "BUZ_MST_RD": {
+      "chk_index": 80,
+      "chk_code": 161,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 0,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string"
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string"
+        },
+        {
+          "index": 4,
+          "name": "param4",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "BUZ_MST_RD",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "BUZ_MST_WR": {
+      "chk_index": 79,
+      "chk_code": 158,
+      "chk_params": 3,
+      "description": "",
+      "usage_count": 0,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string"
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "BUZ_MST_WR",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "CMD_0": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 19,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_0.0": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_1.401298464324817e-45": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_1000": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_19970310": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_19980": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 2,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_2.802596928649634e-45": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210000": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210001": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210002": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210003": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210004": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210005": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210007": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210008": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210031": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210032": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210034": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210035": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210036": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210037": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210038": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210039": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210040": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210041": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210042": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210321": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210322": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210325": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210326": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210327": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210328": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210329": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210330": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210331": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210332": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210333": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210334": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210335": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210336": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210337": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210338": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210339": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210340": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210341": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210342": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210343": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210344": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210345": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210346": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210347": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210348": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210349": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210350": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210351": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210352": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210353": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210354": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210355": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210356": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210357": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210358": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210359": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210360": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210361": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210362": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210363": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210364": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210365": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210366": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210367": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210368": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210369": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210370": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 2,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210371": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 2,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210372": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 2,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210373": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 2,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210374": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 2,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210375": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 2,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210376": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 2,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210377": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 2,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210378": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 2,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210379": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 2,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210380": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210381": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210382": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210383": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210384": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210385": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210386": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210387": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210388": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210389": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210390": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210391": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210403": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210404": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210405": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210406": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210407": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210408": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210409": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210410": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210411": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210412": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210413": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210414": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210415": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210416": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210417": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210418": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210419": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210420": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210421": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210422": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210423": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210424": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210426": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210427": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210428": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210429": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210430": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210431": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210432": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210433": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210434": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210435": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210436": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210437": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210438": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210439": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210440": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210441": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210442": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210443": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210444": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210445": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210446": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210447": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210448": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210449": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210450": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210451": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210452": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210453": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210454": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210455": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210456": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210457": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210458": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210459": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210460": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210461": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210462": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210463": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210464": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210465": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210466": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210467": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210468": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210469": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210470": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210471": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210472": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210473": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210474": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210475": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210476": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210477": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210478": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210479": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210480": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210481": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210482": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210483": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210484": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210485": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210486": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210487": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210488": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210489": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210490": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210491": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210492": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210493": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210494": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210495": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210496": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210497": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210498": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210499": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210500": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210501": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210502": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210503": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210504": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210505": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210506": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210507": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210508": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210509": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210510": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210511": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210512": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210513": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210514": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210515": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210516": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210517": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210518": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210519": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210520": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210521": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210522": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210523": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210524": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210525": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210526": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210527": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210528": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210529": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210530": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210531": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210532": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210533": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210534": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210535": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210536": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210537": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210538": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210539": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210540": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210541": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210542": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210543": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210544": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210545": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210546": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210547": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210548": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210549": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210550": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210551": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210552": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210553": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210554": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210555": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210556": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210557": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210558": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210559": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210560": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210561": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210562": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210563": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210564": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_3210565": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_4.203895392974451e-45": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 2,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "CMD_5.605193857299268e-45": {
+      "chk_index": null,
+      "chk_code": null,
+      "chk_params": null,
+      "description": "",
+      "usage_count": 1,
+      "category": "unresolvable",
+      "class": null,
+      "method": null,
+      "otm_config": null
+    },
+    "COMPARE_RD": {
+      "chk_index": 74,
+      "chk_code": 321,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 0,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "COMPARE_RD",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "COMSLFTEST": {
+      "chk_index": 84,
+      "chk_code": 180,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 0,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "COMSLFTEST",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "CON": {
+      "chk_index": 4,
+      "chk_code": 300,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 217,
+      "category": "wrapper",
+      "class": "MatrixFunctions",
+      "method": "CON",
+      "file": "MatrixFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "device",
+          "type": "string",
+          "examples": [
+            "A-J3/24-45",
+            "A-J5/80(SR",
+            "A-J9/01(SR",
+            "A-J9/02(SR",
+            "L-02-03"
+          ]
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.MatrixFunctions",
+        "function": "CON",
+        "inputs": [
+          "Param1->device"
+        ],
+        "outputs": []
+      }
+    },
+    "CON_10V": {
+      "chk_index": 58,
+      "chk_code": 317,
+      "chk_params": 1,
+      "description": "חיבור ספקי V01 למחבר",
+      "usage_count": 0,
+      "category": "wrapper",
+      "class": "PowerSupplyFunctions",
+      "method": "CON_10V",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "PowerSupplyFunctions",
+        "function": "CON_10V",
+        "note": ""
+      }
+    },
+    "CON_AO_AC": {
+      "chk_index": 53,
+      "chk_code": 315,
+      "chk_params": 2,
+      "description": "חיבור ערוץ CA בכרטסת IXV לפין במחבר",
+      "usage_count": 2,
+      "category": "wrapper",
+      "class": "AnalogOutputFunctions",
+      "method": "CON_AO_AC",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "1V"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "0.1HZ"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "AnalogOutputFunctions",
+        "function": "CON_AO_AC",
+        "note": ""
+      }
+    },
+    "CON_AO_DC": {
+      "chk_index": 17,
+      "chk_code": 312,
+      "chk_params": 2,
+      "description": "חיבור ערוץ CD מכרטסת IXV לפין במחבר",
+      "usage_count": 171,
+      "category": "wrapper",
+      "class": "AnalogOutputFunctions",
+      "method": "CON_AO_DC",
+      "file": "AnalogOutputFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "channel",
+          "type": "string",
+          "examples": [
+            "A-J9/25",
+            "A-J9/26",
+            "A-J9/27",
+            "A-J9/28",
+            "for MUXT_2"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "voltage",
+          "type": "string",
+          "examples": [
+            "-0.1",
+            "0",
+            "0.1",
+            "0V",
+            "1V"
+          ]
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.AnalogOutputFunctions",
+        "function": "CON_AO_DC",
+        "inputs": [
+          "Param1->channel",
+          "Param2->voltage"
+        ],
+        "outputs": []
+      }
+    },
+    "CON_DO_10": {
+      "chk_index": 9,
+      "chk_code": 302,
+      "chk_params": 2,
+      "description": "מחבר מתח במחבר ממשק ליח\"ן",
+      "usage_count": 5,
+      "category": "wrapper",
+      "class": "PowerSupplyFunctions",
+      "method": "CON_DO_10",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "PowerSupplyFunctions",
+        "function": "CON_DO_10",
+        "note": ""
+      }
+    },
+    "CON_MAT": {
+      "chk_index": 14,
+      "chk_code": 303,
+      "chk_params": 3,
+      "description": "מחבר מכשיר מדידה לזוג פינים",
+      "usage_count": 359,
+      "category": "wrapper",
+      "class": "MatrixFunctions",
+      "method": "CON_MAT",
+      "file": "MatrixFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "device",
+          "type": "string",
+          "examples": [
+            "CNTR-CH1",
+            "CNTR-CH2",
+            "DMM-1",
+            "SCOP-CH1",
+            "SPEC-CH1"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "pin1",
+          "type": "string",
+          "examples": [
+            "A-J2/48",
+            "A-J3/44",
+            "A-J4/04",
+            "A-J7/11",
+            "A-J7/40"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "pin2",
+          "type": "string",
+          "examples": [
+            "A-J2/04GND",
+            "A-J4/16GND",
+            "A-J4/28GND",
+            "A-J5/100",
+            "A-J8/C;D"
+          ]
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.MatrixFunctions",
+        "function": "CON_MAT",
+        "inputs": [
+          "Param1->device",
+          "Param2->pin1",
+          "Param3->pin2"
+        ],
+        "outputs": []
+      }
+    },
+    "CON_PS_HP": {
+      "chk_index": 63,
+      "chk_code": 134,
+      "chk_params": 4,
+      "description": "מוציא מתח מספק המתח הגבוה )PH( להדקיו",
+      "usage_count": 28,
+      "category": "wrapper",
+      "class": "PowerSupplyFunctions",
+      "method": "CON_PS_HP",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "24V"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "V-4Hi/4Lo"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string",
+          "examples": [
+            "V/GND"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "param4",
+          "type": "string",
+          "examples": [
+            "4A"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "PowerSupplyFunctions",
+        "function": "CON_PS_HP",
+        "note": ""
+      }
+    },
+    "CON_READ": {
+      "chk_index": 107,
+      "chk_code": 187,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 3,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "A-J4/04",
+            "A-J5/12MAT"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "A-J4/28GND",
+            "GND"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "CON_READ",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "CON_RO": {
+      "chk_index": 2,
+      "chk_code": 305,
+      "chk_params": 2,
+      "description": "מחבר רזולבר סימולטור ל-4 פינים במחבר",
+      "usage_count": 34,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "A-J2/11DIO",
+            "L-02-01",
+            "L-02-02",
+            "RO-01",
+            "RO-02"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "A-J3/08;27",
+            "A-J3/10;12",
+            "A-J3/19;21",
+            "A-J6/12;13",
+            "L-01-02"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "CON_RO",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "CON_RSL": {
+      "chk_index": 12,
+      "chk_code": 308,
+      "chk_params": 1,
+      "description": "API מחבר רזולבר למכשיר",
+      "usage_count": 0,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "CON_RSL",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "CON_VREF": {
+      "chk_index": 10,
+      "chk_code": 307,
+      "chk_params": 3,
+      "description": "מחבר מתח ייחוס פנימי או חיצוני לרז.סימ",
+      "usage_count": 17,
+      "category": "wrapper",
+      "class": "PowerSupplyFunctions",
+      "method": "CON_VREF",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "0",
+            "RO-01",
+            "RO-02",
+            "RO-CHAN"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "REF EXTERN"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string",
+          "examples": [
+            "1"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "PowerSupplyFunctions",
+        "function": "CON_VREF",
+        "note": ""
+      }
+    },
+    "DCON_AO_AC": {
+      "chk_index": 54,
+      "chk_code": 316,
+      "chk_params": 0,
+      "description": "VXI ניתוק ערוץ CA בכרטסת",
+      "usage_count": 2,
+      "category": "wrapper",
+      "class": "AnalogOutputFunctions",
+      "method": "DCON_AO_AC",
+      "file": "AnalogOutputFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "channel",
+          "type": "string"
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.AnalogOutputFunctions",
+        "function": "DCON_AO_AC",
+        "inputs": [
+          "Param1->channel"
+        ],
+        "outputs": []
+      },
+      "signature_mismatch": {
+        "chk_params": 0,
+        "cs_input_params": 1,
+        "cs_total_params": 1,
+        "note": "CHK.TBL declares 0 params, C# has 1 input params. TXT files use CHK.TBL count."
+      }
+    },
+    "DCON_AO_DC": {
+      "chk_index": 18,
+      "chk_code": 313,
+      "chk_params": 1,
+      "description": "VXI ניתוק ערוץ CD מכרטסת",
+      "usage_count": 13,
+      "category": "wrapper",
+      "class": "AnalogOutputFunctions",
+      "method": "DCON_AO_DC",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "A-J5/48",
+            "A-J5/60",
+            "A-J9/25",
+            "A-J9/26",
+            "for MUXS_2"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "AnalogOutputFunctions",
+        "function": "DCON_AO_DC",
+        "note": ""
+      }
+    },
+    "DCON_PS_HP": {
+      "chk_index": 71,
+      "chk_code": 133,
+      "chk_params": 0,
+      "description": "מנתק את ספק המתח הגבוה",
+      "usage_count": 24,
+      "category": "wrapper",
+      "class": "PowerSupplyFunctions",
+      "method": "DCON_PS_HP",
+      "file": "PowerSupplyFunctions.cs",
+      "parameters": [],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.PowerSupplyFunctions",
+        "function": "DCON_PS_HP",
+        "inputs": [],
+        "outputs": []
+      }
+    },
+    "DISCON": {
+      "chk_index": 7,
+      "chk_code": 301,
+      "chk_params": 1,
+      "description": "ניתוק ממסר",
+      "usage_count": 132,
+      "category": "wrapper",
+      "class": "MatrixFunctions",
+      "method": "DISCON",
+      "file": "MatrixFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "device",
+          "type": "string",
+          "examples": [
+            "A-J3/24-45",
+            "A-J5/80(SR",
+            "A-J5/87(SR",
+            "A-J9/05(SR",
+            "A-J9/06(SR"
+          ]
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.MatrixFunctions",
+        "function": "DISCON",
+        "inputs": [
+          "Param1->device"
+        ],
+        "outputs": []
+      }
+    },
+    "DISCON_10V": {
+      "chk_index": 57,
+      "chk_code": 318,
+      "chk_params": 1,
+      "description": "ניתוק ספקי V01 מהמחבר",
+      "usage_count": 0,
+      "category": "wrapper",
+      "class": "PowerSupplyFunctions",
+      "method": "DISCON_10V",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "PowerSupplyFunctions",
+        "function": "DISCON_10V",
+        "note": ""
+      }
+    },
+    "DISCON_MAT": {
+      "chk_index": 6,
+      "chk_code": 304,
+      "chk_params": 3,
+      "description": "ניתוק מכשיר מדידה מזוג פינים",
+      "usage_count": 365,
+      "category": "wrapper",
+      "class": "MatrixFunctions",
+      "method": "DISCON_MAT",
+      "file": "MatrixFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "device",
+          "type": "string",
+          "examples": [
+            "CNTR-CH1",
+            "CNTR-CH2",
+            "DMM-1",
+            "L-03-02",
+            "SCOP-CH1"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "pin1",
+          "type": "string",
+          "examples": [
+            "A-J2/48",
+            "A-J3/44",
+            "A-J4/04",
+            "A-J7/11",
+            "A-J7/40"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "pin2",
+          "type": "string",
+          "examples": [
+            "A-J2/04GND",
+            "A-J4/16GND",
+            "A-J4/28GND",
+            "A-J5/100",
+            "A-J8/C;D"
+          ]
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.MatrixFunctions",
+        "function": "DISCON_MAT",
+        "inputs": [
+          "Param1->device",
+          "Param2->pin1",
+          "Param3->pin2"
+        ],
+        "outputs": []
+      }
+    },
+    "DISCON_RO": {
+      "chk_index": 5,
+      "chk_code": 306,
+      "chk_params": 2,
+      "description": "מנתק רזולבר סימולטור מ-4 פינים במחבר",
+      "usage_count": 13,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "0.1E / 5ms",
+            "RO-01",
+            "RO-02",
+            "RO-CHAN"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "A-J3/08;27",
+            "A-J3/10;12",
+            "A-J3/19;21",
+            "A-J6/08;03",
+            "A-J6/12;13"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "DISCON_RO",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "DISCON_RSL": {
+      "chk_index": 11,
+      "chk_code": 309,
+      "chk_params": 1,
+      "description": "API ניתוק רזולבר ממכשיר",
+      "usage_count": 0,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "DISCON_RSL",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "DMM_READ": {
+      "chk_index": 23,
+      "chk_code": 331,
+      "chk_params": 0,
+      "description": "DMM מדידה בעזרת",
+      "usage_count": 151,
+      "category": "wrapper",
+      "class": "DmmFunctions",
+      "method": "DMM_READ",
+      "file": "DmmFunctions.cs",
+      "parameters": [],
+      "output_parameters": [
+        {
+          "name": "result",
+          "type": "double"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.DmmFunctions",
+        "function": "DMM_READ",
+        "inputs": [],
+        "outputs": [
+          "result (double)"
+        ]
+      }
+    },
+    "DMM_SETUP": {
+      "chk_index": 24,
+      "chk_code": 330,
+      "chk_params": 3,
+      "description": "DMM-איתחול ה",
+      "usage_count": 85,
+      "category": "wrapper",
+      "class": "DmmFunctions",
+      "method": "DMM_SETUP",
+      "file": "DmmFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "mode",
+          "type": "string",
+          "examples": [
+            "R-2-WIRES",
+            "VAC",
+            "VDC"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "range",
+          "type": "string",
+          "examples": [
+            "AUTO-DMM"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "resolution",
+          "type": "string",
+          "examples": [
+            "AUTO-DMM",
+            "MID"
+          ]
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.DmmFunctions",
+        "function": "DMM_SETUP",
+        "inputs": [
+          "Param1->mode",
+          "Param2->range",
+          "Param3->resolution"
+        ],
+        "outputs": []
+      }
+    },
+    "DUMPTIME": {
+      "chk_index": 69,
+      "chk_code": 123,
+      "chk_params": 0,
+      "description": "",
+      "usage_count": 0,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "DUMPTIME",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "FLIR_TX_RX": {
+      "chk_index": 103,
+      "chk_code": 179,
+      "chk_params": 3,
+      "description": "",
+      "usage_count": 2,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "$3290",
+            "$32FF"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "CONTROL"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string",
+          "examples": [
+            "0"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "FLIR_TX_RX",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "GALMASTR": {
+      "chk_index": 66,
+      "chk_code": 143,
+      "chk_params": 3,
+      "description": "",
+      "usage_count": 0,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string"
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "GALMASTR",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "GALSLAVE": {
+      "chk_index": 67,
+      "chk_code": 145,
+      "chk_params": 3,
+      "description": "INIT_GAL עונה בתקשורת גל לפי",
+      "usage_count": 4,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "4"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "1",
+            "27",
+            "28",
+            "29"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string",
+          "examples": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "GALSLAVE",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "GAL_MEAS": {
+      "chk_index": 68,
+      "chk_code": 144,
+      "chk_params": 3,
+      "description": "",
+      "usage_count": 0,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string"
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "GAL_MEAS",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "INIT_FIFO": {
+      "chk_index": 104,
+      "chk_code": 200,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 1,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "11"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "INIT_FIFO",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "INIT_GAL": {
+      "chk_index": 64,
+      "chk_code": 142,
+      "chk_params": 3,
+      "description": "",
+      "usage_count": 22,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "CHAN-A",
+            "CHAN-B"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "MAARAH INT",
+            "YAHAB"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string",
+          "examples": [
+            "SLAVE"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "INIT_GAL",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "INIT_SCU": {
+      "chk_index": 99,
+      "chk_code": 167,
+      "chk_params": 0,
+      "description": "",
+      "usage_count": 7,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "INIT_SCU",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "INIT_SDLC": {
+      "chk_index": 102,
+      "chk_code": 178,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 2,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "תרמי"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "SDLC SLAVE"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "INIT_SDLC",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "INIT_SLOOP": {
+      "chk_index": 97,
+      "chk_code": 174,
+      "chk_params": 0,
+      "description": "",
+      "usage_count": 25,
+      "category": "wrapper",
+      "class": "SystemFunctions",
+      "method": "INIT_SLOOP",
+      "file": "SystemFunctions.cs",
+      "parameters": [],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.SystemFunctions",
+        "function": "INIT_SLOOP",
+        "inputs": [],
+        "outputs": []
+      }
+    },
+    "IdrClrFlg": {
+      "chk_index": 83,
+      "chk_code": 154,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 101,
+      "category": "wrapper",
+      "class": "SystemFunctions",
+      "method": "IdrClrFlg",
+      "file": "SystemFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "label",
+          "type": "string",
+          "examples": [
+            "A :אתחול",
+            "B :אתחול",
+            "CH A:אתחול",
+            "יציה ממתח"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string"
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string"
+        },
+        {
+          "index": 4,
+          "name": "param4",
+          "type": "string"
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.SystemFunctions",
+        "function": "IdrClrFlg",
+        "inputs": [
+          "Param1->label",
+          "Param2->param2",
+          "Param3->param3",
+          "Param4->param4"
+        ],
+        "outputs": []
+      }
+    },
+    "PS_I_SET": {
+      "chk_index": 21,
+      "chk_code": 326,
+      "chk_params": 1,
+      "description": "(HP קביעת מגבלת זרם של ספק 10-SP )ספק",
+      "usage_count": 0,
+      "category": "wrapper",
+      "class": "PowerSupplyFunctions",
+      "method": "PS_I_SET",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "PowerSupplyFunctions",
+        "function": "PS_I_SET",
+        "note": ""
+      }
+    },
+    "PS_READ": {
+      "chk_index": 22,
+      "chk_code": 327,
+      "chk_params": 1,
+      "description": "קריאת נתוני המוצא של הספק",
+      "usage_count": 0,
+      "category": "wrapper",
+      "class": "PowerSupplyFunctions",
+      "method": "PS_READ",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "PowerSupplyFunctions",
+        "function": "PS_READ",
+        "note": ""
+      }
+    },
+    "PS_V_SET": {
+      "chk_index": 20,
+      "chk_code": 325,
+      "chk_params": 1,
+      "description": "(HP קביעת מתח מוצא של ספק 10-SP )ספק",
+      "usage_count": 0,
+      "category": "wrapper",
+      "class": "PowerSupplyFunctions",
+      "method": "PS_V_SET",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "PowerSupplyFunctions",
+        "function": "PS_V_SET",
+        "note": ""
+      }
+    },
+    "RD_DIGITAL": {
+      "chk_index": 16,
+      "chk_code": 311,
+      "chk_params": 2,
+      "description": "קריאת ערכים בינאריים מפינים במחבר",
+      "usage_count": 81,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "A-J1/41",
+            "A-J4/05",
+            "A-J4/06",
+            "A-J4/24",
+            "A-J5/77"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "RD_DIGITAL",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "READ_SHAFT": {
+      "chk_index": 27,
+      "chk_code": 51,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 0,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "READ_SHAFT",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "RESET": {
+      "chk_index": 56,
+      "chk_code": 322,
+      "chk_params": 1,
+      "description": "DIO ,VXI ,מבצע TESER לכרטסת ראדא",
+      "usage_count": 48,
+      "category": "wrapper",
+      "class": "SystemFunctions",
+      "method": "RESET",
+      "file": "SystemFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "mode",
+          "type": "string",
+          "examples": [
+            "4",
+            "RESET NO.4"
+          ]
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.SystemFunctions",
+        "function": "RESET",
+        "inputs": [
+          "Param1->mode"
+        ],
+        "outputs": []
+      }
+    },
+    "RESET_COMM": {
+      "chk_index": 76,
+      "chk_code": 156,
+      "chk_params": 0,
+      "description": "",
+      "usage_count": 11,
+      "category": "wrapper",
+      "class": "SystemFunctions",
+      "method": "RESET_COMM",
+      "file": "SystemFunctions.cs",
+      "parameters": [],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.SystemFunctions",
+        "function": "RESET_COMM",
+        "inputs": [],
+        "outputs": []
+      }
+    },
+    "RI_01_RD": {
+      "chk_index": 25,
+      "chk_code": 50,
+      "chk_params": 0,
+      "description": "אלביט",
+      "usage_count": 0,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "RI_01_RD",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "RO_SET": {
+      "chk_index": 90,
+      "chk_code": 328,
+      "chk_params": 3,
+      "description": "",
+      "usage_count": 75,
+      "category": "wrapper",
+      "class": "PowerSupplyFunctions",
+      "method": "RO_SET",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "RO-01",
+            "RO-02",
+            "RO-CHAN"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "11.8V"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string",
+          "examples": [
+            "0",
+            "12",
+            "18",
+            "30",
+            "6"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "PowerSupplyFunctions",
+        "function": "RO_SET",
+        "note": ""
+      }
+    },
+    "RS232_INIT": {
+      "chk_index": 109,
+      "chk_code": 197,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 2,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "3"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "$0002",
+            "$000C"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string",
+          "examples": [
+            "$0000",
+            "$0003"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "param4",
+          "type": "string",
+          "examples": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "RS232_INIT",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "RS232_ST": {
+      "chk_index": 110,
+      "chk_code": 199,
+      "chk_params": 0,
+      "description": "",
+      "usage_count": 1,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "RS232_ST",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "RS422-DIS": {
+      "chk_index": 86,
+      "chk_code": 319,
+      "chk_params": 0,
+      "description": "",
+      "usage_count": 4,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "RS422-DIS",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "RS422_TXD": {
+      "chk_index": 87,
+      "chk_code": 320,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 0,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "RS422_TXD",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "SCOP-READ": {
+      "chk_index": 91,
+      "chk_code": 340,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 33,
+      "category": "wrapper",
+      "class": "ScopeFunctions",
+      "method": "SCOP_READ",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "SCOP-CH1",
+            "SCP-CH1"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "DUTY",
+            "FREQ",
+            "NWID",
+            "PWID",
+            "TIME"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string",
+          "examples": [
+            "-2",
+            "-3",
+            "0",
+            "2",
+            "2V"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "param4",
+          "type": "string",
+          "examples": [
+            "NEGATIVE",
+            "POSITIVE"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "ScopeFunctions",
+        "function": "SCOP_READ",
+        "note": ""
+      }
+    },
+    "SCOP_SETUP": {
+      "chk_index": 81,
+      "chk_code": 339,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 14,
+      "category": "wrapper",
+      "class": "ScopeFunctions",
+      "method": "SCOP_SETUP",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "SCOP-CH1",
+            "SCOP-CH2",
+            "SCP-CH1"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "16V",
+            "40",
+            "40V",
+            "8V"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string",
+          "examples": [
+            "0.06",
+            "1 SEC",
+            "20 SEC",
+            "40 SEC",
+            "50usec"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "param4",
+          "type": "string",
+          "examples": [
+            "0",
+            "1005",
+            "AC",
+            "DC"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "ScopeFunctions",
+        "function": "SCOP_SETUP",
+        "note": ""
+      }
+    },
+    "SCU_in/out": {
+      "chk_index": 101,
+      "chk_code": 166,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 6,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "מט''ל"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "$8001",
+            "$AABB",
+            "$ABBA"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string"
+        },
+        {
+          "index": 4,
+          "name": "param4",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "SCU_in/out",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "SERVO_CAL": {
+      "chk_index": 93,
+      "chk_code": 172,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 10,
+      "category": "wrapper",
+      "class": "ServoFunctions",
+      "method": "SERVO_CAL",
+      "file": "ServoFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "channel",
+          "type": "string",
+          "examples": [
+            "D2A-2"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "0"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "10"
+          ]
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.ServoFunctions",
+        "function": "SERVO_CAL",
+        "inputs": [
+          "Param1->channel",
+          "Param2->param1",
+          "Param3->param2"
+        ],
+        "outputs": []
+      },
+      "signature_mismatch": {
+        "chk_params": 4,
+        "cs_input_params": 3,
+        "cs_total_params": 3,
+        "note": "CHK.TBL declares 4 params, C# has 3 input params. TXT files use CHK.TBL count."
+      }
+    },
+    "SERVO_GAIN": {
+      "chk_index": 92,
+      "chk_code": 176,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 51,
+      "category": "wrapper",
+      "class": "ServoFunctions",
+      "method": "SERVO_GAIN",
+      "file": "ServoFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "channel",
+          "type": "string",
+          "examples": [
+            "D2A0",
+            "D2A1",
+            "D2A2"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "gain",
+          "type": "string",
+          "examples": [
+            "-0.25",
+            "-1",
+            "0",
+            "0.15",
+            "1"
+          ]
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.ServoFunctions",
+        "function": "SERVO_GAIN",
+        "inputs": [
+          "Param1->channel",
+          "Param2->gain"
+        ],
+        "outputs": []
+      }
+    },
+    "SERVO_MUX": {
+      "chk_index": 94,
+      "chk_code": 171,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 60,
+      "category": "wrapper",
+      "class": "ServoFunctions",
+      "method": "SERVO_MUX",
+      "file": "ServoFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "channel",
+          "type": "string",
+          "examples": [
+            "MUXC-4 INP",
+            "MUXC-7 INP",
+            "MUXD-2 INP",
+            "MUXT-2 INP",
+            "MUXZ-2 INP"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "value",
+          "type": "string",
+          "examples": [
+            "MUXB-3 INP",
+            "MUXB-4 INP",
+            "MUXD-1 INP",
+            "MUXN-3 OUT",
+            "MUXT-1 INP"
+          ]
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.ServoFunctions",
+        "function": "SERVO_MUX",
+        "inputs": [
+          "Param1->channel",
+          "Param2->value"
+        ],
+        "outputs": []
+      },
+      "signature_mismatch": {
+        "chk_params": 4,
+        "cs_input_params": 2,
+        "cs_total_params": 2,
+        "note": "CHK.TBL declares 4 params, C# has 2 input params. TXT files use CHK.TBL count."
+      }
+    },
+    "SET_DG_PLS": {
+      "chk_index": 26,
+      "chk_code": 128,
+      "chk_params": 4,
+      "description": "Generate digital pulse on hardware line",
+      "usage_count": 61,
+      "category": "wrapper",
+      "class": "CounterFunctions",
+      "method": "SET_DG_PLS",
+      "file": "CounterFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "target",
+          "type": "string",
+          "examples": [
+            "LD-01-06",
+            "SET A",
+            "SET Q"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "bitCount",
+          "type": "string",
+          "examples": [
+            "1"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "level",
+          "type": "string",
+          "examples": [
+            "1"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "duration",
+          "type": "string",
+          "examples": [
+            "1",
+            "1000",
+            "170",
+            "171",
+            "2"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.CounterFunctions",
+        "function": "SET_DG_PLS",
+        "inputs": [
+          "Param1->target",
+          "Param2->bitCount",
+          "Param3->level",
+          "Param4->duration"
+        ],
+        "outputs": []
+      }
+    },
+    "SIM_SHAFT": {
+      "chk_index": 28,
+      "chk_code": 54,
+      "chk_params": 2,
+      "description": "אלביט",
+      "usage_count": 0,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string"
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "SIM_SHAFT",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "SPEC_INIT": {
+      "chk_index": 77,
+      "chk_code": 168,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 24,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "SPEC1.INI",
+            "SPEC11.INI",
+            "SPEC12.INI",
+            "SPEC2.INI",
+            "SPEC6.INI"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "30",
+            "50"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "SPEC_INIT",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "START-SCOP": {
+      "chk_index": 98,
+      "chk_code": 341,
+      "chk_params": 3,
+      "description": "",
+      "usage_count": 9,
+      "category": "wrapper",
+      "class": "ScopeFunctions",
+      "method": "START_SCOP",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "SCOP-CH1"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "-3",
+            "-4",
+            "1",
+            "2V",
+            "3"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string",
+          "examples": [
+            "0",
+            "NEGATIVE",
+            "POSITIVE"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "ScopeFunctions",
+        "function": "START_SCOP",
+        "note": ""
+      }
+    },
+    "START_FIFO": {
+      "chk_index": 105,
+      "chk_code": 201,
+      "chk_params": 0,
+      "description": "",
+      "usage_count": 1,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "START_FIFO",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "STD EQP ST": {
+      "chk_index": 19,
+      "chk_code": 55,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "STD EQP ST",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "STOP_FIFO": {
+      "chk_index": 106,
+      "chk_code": 202,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 1,
+      "category": "wrapper_pending",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "0"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": null,
+        "function": "STOP_FIFO",
+        "note": "Wrapper method not yet implemented"
+      }
+    },
+    "TC_READ": {
+      "chk_index": 31,
+      "chk_code": 137,
+      "chk_params": 0,
+      "description": "COUNTER מדידה באמצעות",
+      "usage_count": 1,
+      "category": "wrapper",
+      "class": "CounterFunctions",
+      "method": "TC_READ",
+      "parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "CounterFunctions",
+        "function": "TC_READ",
+        "note": ""
+      }
+    },
+    "TC_SETUP": {
+      "chk_index": 30,
+      "chk_code": 136,
+      "chk_params": 4,
+      "description": "COUNTER-איתחול ה",
+      "usage_count": 4,
+      "category": "wrapper",
+      "class": "CounterFunctions",
+      "method": "TC_SETUP",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "P WIDTH A",
+            "TIME A-B"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "-3",
+            "3"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string",
+          "examples": [
+            "-3",
+            "3"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "param4",
+          "type": "string",
+          "examples": [
+            "PROG-CODE1"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "CounterFunctions",
+        "function": "TC_SETUP",
+        "note": ""
+      }
+    },
+    "TST_YAHAB": {
+      "chk_index": 85,
+      "chk_code": 190,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 1404,
+      "category": "wrapper",
+      "class": "YahabFunctions",
+      "method": "TST_YAHAB",
+      "file": "YahabFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "command",
+          "type": "string",
+          "examples": [
+            "$00C4",
+            "$00C5",
+            "$00C7",
+            "$00D4",
+            "$00D5"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "address",
+          "type": "string",
+          "examples": [
+            "$0000",
+            "$0022",
+            "$0080",
+            "$1196",
+            "$1980"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "value",
+          "type": "string",
+          "examples": [
+            "$0000",
+            "$0047",
+            "$0100",
+            "0",
+            "MASK"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "direction",
+          "type": "string",
+          "examples": [
+            "-",
+            "0",
+            "MEASURE-1",
+            "MEASURED",
+            "OFFSET1"
+          ]
+        }
+      ],
+      "output_parameters": [
+        {
+          "name": "result",
+          "type": "string"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.YahabFunctions",
+        "function": "TST_YAHAB",
+        "inputs": [
+          "Param1->command",
+          "Param2->address",
+          "Param3->value",
+          "Param4->direction"
+        ],
+        "outputs": [
+          "result (string)"
+        ]
+      }
+    },
+    "VIDEO": {
+      "chk_index": 111,
+      "chk_code": 338,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "VIDEO",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "WR_DIGITAL": {
+      "chk_index": 15,
+      "chk_code": 310,
+      "chk_params": 3,
+      "description": "כתיבת ערכים בינאריים לפינים במחבר",
+      "usage_count": 163,
+      "category": "wrapper",
+      "class": "DigitalFunctions",
+      "method": "WR_DIGITAL",
+      "file": "DigitalFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "address",
+          "type": "string",
+          "examples": [
+            "A-J5/94",
+            "A-J5/95",
+            "A-J5/96",
+            "SET A",
+            "SET Q"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "value",
+          "type": "string",
+          "examples": [
+            "1"
+          ]
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.DigitalFunctions",
+        "function": "WR_DIGITAL",
+        "inputs": [
+          "Param1->address",
+          "Param2->value"
+        ],
+        "outputs": []
+      },
+      "signature_mismatch": {
+        "chk_params": 3,
+        "cs_input_params": 2,
+        "cs_total_params": 2,
+        "note": "CHK.TBL declares 3 params, C# has 2 input params. TXT files use CHK.TBL count."
+      }
+    },
+    "ai_start": {
+      "chk_index": 43,
+      "chk_code": 412,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 4,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "ai_start",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "beep": {
+      "chk_index": 8,
+      "chk_code": 415,
+      "chk_params": 0,
+      "description": "",
+      "usage_count": 6,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "beep",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "calculate": {
+      "chk_index": 70,
+      "chk_code": 125,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 371,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "parameters": [
+        {
+          "index": 1,
+          "name": "param1",
+          "type": "string",
+          "examples": [
+            "divide",
+            "minus",
+            "multiply",
+            "plus"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string",
+          "examples": [
+            "COUNT",
+            "MEASURED",
+            "RG",
+            "RG-2",
+            "RG-RESULT"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string",
+          "examples": [
+            "-0.465",
+            "-15",
+            "1",
+            "OFFSET1",
+            "RG"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "param4",
+          "type": "string",
+          "examples": [
+            "COUNT",
+            "MEASURED",
+            "RESULT-END",
+            "RG",
+            "RG-RESULT"
+          ]
+        }
+      ],
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "calculate",
+        "note": "OTM SystemSteps Math.Add/Sub/Mul/Div - handled by create_otm_test.py"
+      }
+    },
+    "call": {
+      "chk_index": 35,
+      "chk_code": 400,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 116,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "call",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "case": {
+      "chk_index": 1,
+      "chk_code": 407,
+      "chk_params": 4,
+      "description": "שינוי מסלול בהתאם לתוצאה הקודמת",
+      "usage_count": 134,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "case",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "chng_tps": {
+      "chk_index": 41,
+      "chk_code": 410,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 1,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "chng_tps",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "comp_param": {
+      "chk_index": 62,
+      "chk_code": 131,
+      "chk_params": 4,
+      "description": "השוואה בין פרמ. א )חלון סביב ערכו( וב",
+      "usage_count": 392,
+      "category": "wrapper",
+      "class": "MeasurementFunctions",
+      "method": "comp_param",
+      "file": "MeasurementFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "expected",
+          "type": "string",
+          "examples": [
+            "-2.48",
+            "-4.5",
+            "-5",
+            "4.5",
+            "5"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "toleranceType",
+          "type": "string",
+          "examples": [
+            "TOL ±"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "tolerance",
+          "type": "string",
+          "examples": [
+            "0.1",
+            "0.13",
+            "0.15",
+            "0.65",
+            "5"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "measured",
+          "type": "string",
+          "examples": [
+            "MEASURED",
+            "OFFSET(S6)",
+            "OFFSET2",
+            "RESULT-END",
+            "RG1-END"
+          ]
+        }
+      ],
+      "output_parameters": [
+        {
+          "name": "pass",
+          "type": "bool"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.MeasurementFunctions",
+        "function": "comp_param",
+        "inputs": [
+          "Param1->expected",
+          "Param2->toleranceType",
+          "Param3->tolerance",
+          "Param4->measured"
+        ],
+        "outputs": [
+          "pass (bool)"
+        ]
+      }
+    },
+    "dec_failur": {
+      "chk_index": 78,
+      "chk_code": 157,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 20,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "dec_failur",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "delay": {
+      "chk_index": 75,
+      "chk_code": 155,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 1193,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "delay",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "delay_sec": {
+      "chk_index": 29,
+      "chk_code": 20,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "delay_sec",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "dummy": {
+      "chk_index": 55,
+      "chk_code": 409,
+      "chk_params": 0,
+      "description": "",
+      "usage_count": 19,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "dummy",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "get": {
+      "chk_index": 37,
+      "chk_code": 402,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "get",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "get_passwd": {
+      "chk_index": 46,
+      "chk_code": 416,
+      "chk_params": 3,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "get_passwd",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "get_read": {
+      "chk_index": 38,
+      "chk_code": 403,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "get_read",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "idr": {
+      "chk_index": 82,
+      "chk_code": 153,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 122,
+      "category": "wrapper",
+      "class": "SystemFunctions",
+      "method": "idr",
+      "file": "SystemFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "label",
+          "type": "string",
+          "examples": [
+            "A :אתחול",
+            "CH A:אתחול",
+            "יציה ממתח"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "param2",
+          "type": "string"
+        },
+        {
+          "index": 3,
+          "name": "param3",
+          "type": "string"
+        },
+        {
+          "index": 4,
+          "name": "param4",
+          "type": "string"
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.SystemFunctions",
+        "function": "idr",
+        "inputs": [
+          "Param1->label",
+          "Param2->param2",
+          "Param3->param3",
+          "Param4->param4"
+        ],
+        "outputs": []
+      }
+    },
+    "label": {
+      "chk_index": 33,
+      "chk_code": 11,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 93,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "label",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "mask_param": {
+      "chk_index": 72,
+      "chk_code": 74,
+      "chk_params": 4,
+      "description": "מבצע DNA או RO לפרמטר, והתוצאה בפרמ",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "mask_param",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "new_report": {
+      "chk_index": 40,
+      "chk_code": 405,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "new_report",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "op_linear": {
+      "chk_index": 61,
+      "chk_code": 130,
+      "chk_params": 4,
+      "description": "פעולות חשבון על פרמ. א והתוצאה בפרמ",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "op_linear",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "open_test": {
+      "chk_index": 47,
+      "chk_code": 417,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "open_test",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "push_param": {
+      "chk_index": 100,
+      "chk_code": 132,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 7,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "push_param",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "quit&run": {
+      "chk_index": 48,
+      "chk_code": 418,
+      "chk_params": 3,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "quit&run",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "remark": {
+      "chk_index": 32,
+      "chk_code": 12,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 3189,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "remark",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "report_prm": {
+      "chk_index": 39,
+      "chk_code": 404,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "report_prm",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "reserved": {
+      "chk_index": 65,
+      "chk_code": 67,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "reserved",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "return": {
+      "chk_index": 36,
+      "chk_code": 401,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 12,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "return",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "run": {
+      "chk_index": 13,
+      "chk_code": 408,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 19,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "run",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "screen": {
+      "chk_index": 3,
+      "chk_code": 406,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 194,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "screen",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "select": {
+      "chk_index": 44,
+      "chk_code": 413,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 12,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "select",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "select_rd": {
+      "chk_index": 45,
+      "chk_code": 414,
+      "chk_params": 0,
+      "description": "",
+      "usage_count": 1,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "select_rd",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "set": {
+      "chk_index": 49,
+      "chk_code": 419,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 143,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "set",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "set_attr": {
+      "chk_index": 52,
+      "chk_code": 422,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 2,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "set_attr",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "set_dscrpt": {
+      "chk_index": 51,
+      "chk_code": 421,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "set_dscrpt",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "show_param": {
+      "chk_index": 60,
+      "chk_code": 135,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "show_param",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "spare-1": {
+      "chk_index": 96,
+      "chk_code": 999,
+      "chk_params": 0,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "spare-1",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "spare-2": {
+      "chk_index": 88,
+      "chk_code": 888,
+      "chk_params": 0,
+      "description": "",
+      "usage_count": 0,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "spare-2",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "store_mes": {
+      "chk_index": 59,
+      "chk_code": 129,
+      "chk_params": 4,
+      "description": "",
+      "usage_count": 188,
+      "category": "wrapper",
+      "class": "MeasurementFunctions",
+      "method": "store_mes",
+      "file": "MeasurementFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "device",
+          "type": "string",
+          "examples": [
+            "DMM-1",
+            "dmm-1"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "channel",
+          "type": "string",
+          "examples": [
+            "1"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "index",
+          "type": "string",
+          "examples": [
+            "0"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "variableName",
+          "type": "string",
+          "examples": [
+            "OFFSET1",
+            "RESULT-END",
+            "RG-RESULT",
+            "measured H",
+            "measured L"
+          ]
+        }
+      ],
+      "output_parameters": [],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.MeasurementFunctions",
+        "function": "store_mes",
+        "inputs": [
+          "Param1->device",
+          "Param2->channel",
+          "Param3->index",
+          "Param4->variableName"
+        ],
+        "outputs": []
+      }
+    },
+    "test": {
+      "chk_index": 34,
+      "chk_code": 10,
+      "chk_params": 2,
+      "description": "",
+      "usage_count": 93,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "test",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "test_end": {
+      "chk_index": 42,
+      "chk_code": 411,
+      "chk_params": 0,
+      "description": "",
+      "usage_count": 92,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "test_end",
+        "note": "OTM built-in flow control function"
+      }
+    },
+    "tst": {
+      "chk_index": 50,
+      "chk_code": 420,
+      "chk_params": 1,
+      "description": "",
+      "usage_count": 101,
+      "category": "wrapper",
+      "class": "MeasurementFunctions",
+      "method": "tst",
+      "file": "MeasurementFunctions.cs",
+      "parameters": [
+        {
+          "index": 1,
+          "name": "variable",
+          "type": "string",
+          "examples": [
+            "CICKLE-FL",
+            "COUNT",
+            "MEASURED",
+            "RESULT-END",
+            "again"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "expectedWithTolerance",
+          "type": "string"
+        }
+      ],
+      "output_parameters": [
+        {
+          "name": "pass",
+          "type": "bool"
+        }
+      ],
+      "otm_config": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.MeasurementFunctions",
+        "function": "tst",
+        "inputs": [
+          "Param1->variable",
+          "Param2->expectedWithTolerance"
+        ],
+        "outputs": [
+          "pass (bool)"
+        ]
+      },
+      "signature_mismatch": {
+        "chk_params": 1,
+        "cs_input_params": 2,
+        "cs_total_params": 3,
+        "note": "CHK.TBL declares 1 params, C# has 2 input params. TXT files use CHK.TBL count."
+      }
+    },
+    "tst_loop": {
+      "chk_index": 73,
+      "chk_code": 139,
+      "chk_params": 0,
+      "description": "פקודת מדידה שמחזירה ערך לפי מצב הלולאה",
+      "usage_count": 1,
+      "category": "otm_flow",
+      "class": null,
+      "method": null,
+      "otm_config": {
+        "dll": null,
+        "class": null,
+        "function": "tst_loop",
+        "note": "OTM built-in flow control function"
+      }
+    }
+  }
+}

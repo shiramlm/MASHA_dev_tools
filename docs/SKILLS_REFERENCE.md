@@ -63,7 +63,6 @@ Skill definitions are in `.claude/commands/`.
 
 **Safety rules:**
 - Never touches DEMO (#900) unless explicitly asked
-- Never touches test 20 with --force unless explicitly asked
 - DB: `Orion/OTM/DB/UUTs/YAHAB/YAHAB_TestsDefinitions.data`
 
 **Files:** `.claude/commands/otmush.md`
@@ -114,7 +113,7 @@ Skill definitions are in `.claude/commands/`.
 
 **Safety rules:**
 - Never guesses hardware relay mappings — always asks
-- Never modifies DEMO (#900) or test 20
+- Never modifies DEMO (#900) unless explicitly asked
 - Uses `--dry-run` before actual DB insertion
 
 **Files:** `.claude/commands/fix-report.md`

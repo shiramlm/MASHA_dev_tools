@@ -1,0 +1,550 @@
+==============================================================================================================
+DATABASE COMPARISON REPORT
+  LEFT  = Script-generated (YAHAB_TestsDefinitions_.data)
+  RIGHT = User-corrected   (YAHAB_TestsDefinitions.data)
+==============================================================================================================
+
+==============================================================================================================
+TEST #19: 19_Power Switch
+==============================================================================================================
+
+  STEP COUNT: script=22, corrected=15
+
+  STEP DIFFERENCES (22 positions differ):
+    Pos  0: script:    IdrClrFlg                     MASHA_Wrapper.SystemFunctions      IdrClrFlg
+            corrected: DMM_SETUP                     MASHA_Wrapper.DmmFunctions         DMM_SETUP
+    Pos  1: script:    idr                           MASHA_Wrapper.SystemFunctions      idr
+            corrected: SelectionMessage              TestExecutive.MessagesBoxes        InfoMessage
+    Pos  2: script:    Set Timer                     TestExecutive.TimeManager          SetTimer
+            corrected: CON_PS_HP                     MASHA_Wrapper.PowerSupplyFunctions CON_PS_HP           Power
+    Pos  3: script:    DMM_SETUP                     MASHA_Wrapper.DmmFunctions         DMM_SETUP
+            corrected: CON                           MASHA_Wrapper.MatrixFunctions      CON
+    Pos  4: script:    Operator: connect input volta                                                        conne
+            corrected: Set Timer                     TestExecutive.TimeManager          SetTimer
+    Pos  5: ACTIVE differs: script=0, corrected=1
+            script:    CON_PS_HP [PENDING]                                              CON_PS_HP           Power
+            corrected: CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT             24VPS
+    Pos  6: script:    CON                           MASHA_Wrapper.MatrixFunctions      CON
+            corrected: Set Timer                     TestExecutive.TimeManager          SetTimer
+    Pos  7: script:    Delay 2 SEC
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ
+    Pos  8: script:    CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT             24VPS
+            corrected: DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+    Pos  9: script:    Delay 200 MIL
+            corrected: SelectionMessage              TestExecutive.MessagesBoxes        InfoMessage
+    Pos 10: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            24VPS
+            corrected: Set Timer                     TestExecutive.TimeManager          SetTimer
+    Pos 11: script:    DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+            corrected: CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT             24VPS
+    Pos 12: script:    Operator: switch OFF (??)                                                            switc
+            corrected: Set Timer                     TestExecutive.TimeManager          SetTimer
+    Pos 13: script:    Delay 2 SEC
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            24VPS
+    Pos 14: script:    CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT             24VPS
+            corrected: DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+    Pos 15: ONLY IN SCRIPT:    Delay 200 MIL
+    Pos 16: ONLY IN SCRIPT:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            24VPS
+    Pos 17: ONLY IN SCRIPT:    DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+    Pos 18: ONLY IN SCRIPT:    IdrClrFlg                     MASHA_Wrapper.SystemFunctions      IdrClrFlg
+    Pos 19: ONLY IN SCRIPT:    idr                           MASHA_Wrapper.SystemFunctions      idr
+    Pos 20: ONLY IN SCRIPT:    IdrClrFlg                     MASHA_Wrapper.SystemFunctions      IdrClrFlg
+    Pos 21: ONLY IN SCRIPT:    IdrClrFlg                     MASHA_Wrapper.SystemFunctions      IdrClrFlg
+
+  INPUT VAR COUNT: script=27, corrected=76
+
+  INPUT VAR DIFFERENCES (76 rows differ):
+    Row 0: script:    0     label               ???? ????                     String         label
+           corrected: 0     mode                VDC                           String         mode
+    Row 1: script:    1     label               ???? ????                     String         label
+           corrected: 0     range               AUTO-DMM                      String         range
+    Row 2: script:    2     timerId             1                             Int32          timerId
+           corrected: 0     resolution          MID                           String         resolution
+    Row 3: script:    3     mode                VDC                           String         mode
+           corrected: 1     formCaption                                       String         formCaption
+    Row 4: script:    3     range               AUTO-DMM                      String         range
+           corrected: 1     messageCaption      operator                      String         messageCaption
+    Row 5: script:    3     resolution          MID                           String         resolution
+           corrected: 1     messageBody         connect input voltage 24V to  String         messageBody
+    Row 6: script:    5     param1              24V                           String         param1
+           corrected: 1     messageCaptionFontN Tahoma                        String         messageCaptionFontN
+    Row 7: script:    5     param2              V-4Hi/4Lo                     String         param2
+           corrected: 1     messageCaptionFontS 16                            Double         messageCaptionFontS
+    Row 8: script:    5     param3              V/GND                         String         param3
+           corrected: 1     messageCaptionForeC 0                             Int32          messageCaptionForeC
+    Row 9: script:    5     param4              4A                            String         param4
+           corrected: 1     messageBodyFontName Tahoma                        String         messageBodyFontName
+    Row 10: script:    6     device              +5V(PS-02)                    String         device
+           corrected: 1     messageBodyFontSize 16                            Double         messageBodyFontSize
+    Row 11: script:    8     device              DMM-1                         String         device
+           corrected: 1     messageBodyForeColo 0                             Int32          messageBodyForeColo
+    Row 12: script:    8     pin1                A-J2/53                       String         pin1
+           corrected: 1     buttonCaption       OK                            String         buttonCaption
+    Row 13: script:    8     pin2                A-J2/04GND                    String         pin2
+           corrected: 1     buttonFontName      Tahoma                        String         buttonFontName
+    Row 14: script:    11    device              DMM-1                         String         device
+           corrected: 1     buttonFontSize      9.75                          Double         buttonFontSize
+    Row 15: script:    11    pin1                A-J2/53                       String         pin1
+           corrected: 1     buttonBackColor     16777215                      Int32          buttonBackColor
+    Row 16: script:    11    pin2                A-J2/04GND                    String         pin2
+           corrected: 1     formPosX            -1                            Int32          formPosX
+    Row 17: script:    14    device              DMM-1                         String         device
+           corrected: 1     formPosY            -1                            Int32          formPosY
+    Row 18: script:    14    pin1                A-J2/53                       String         pin1
+           corrected: 1     formTopMost         0                             Byte           formTopMost
+    Row 19: script:    14    pin2                A-J2/04GND                    String         pin2
+           corrected: 1     formBackColor       15790320                      Int32          formBackColor
+    Row 20: script:    17    device              DMM-1                         String         device
+           corrected: 1     beepIntervalMsec    1000                          Int32          beepIntervalMsec
+    Row 21: script:    17    pin1                A-J2/53                       String         pin1
+           corrected: 1     beepNumberOfRepetit 0                             Int32          beepNumberOfRepetit
+    Row 22: script:    17    pin2                A-J2/04GND                    String         pin2
+           corrected: 1     image                                             String         image
+    Row 23: script:    18    label               ???? ????                     String         label
+           corrected: 1     imagePath                                         String         imagePath
+    Row 24: script:    19    label               ???? ????                     String         label
+           corrected: 1     imageSizeWidth      250                           Int32          imageSizeWidth
+    Row 25: script:    20    label               A :?????                      String         label
+           corrected: 1     imageSizeHeight     200                           Int32          imageSizeHeight
+    Row 26: script:    21    label               B :?????                      String         label
+           corrected: 1     formWidth           -1                            Int32          formWidth
+    Row 27: script:    <MISSING>
+           corrected: 1     formHeight          -1                            Int32          formHeight
+    Row 28: script:    <MISSING>
+           corrected: 1     autoCloseTime       0                             Double         autoCloseTime
+    Row 29: script:    <MISSING>
+           corrected: 2     voltage             24V                           String         voltage
+    Row 30: script:    <MISSING>
+           corrected: 2     connection          V-4Hi/4Lo                     String         connection
+    Row 31: script:    <MISSING>
+           corrected: 2     reference           V                             String         reference
+    Row 32: script:    <MISSING>
+           corrected: 2     currentLimit        4A                                           currentLimit
+    Row 33: script:    <MISSING>
+           corrected: 3     device              +5V(PS-02)                    String         device
+    Row 34: script:    <MISSING>
+           corrected: 4     timerId             1                             Int32          timerId
+    Row 35: script:    <MISSING>
+           corrected: 5     device              DMM-1                         String         device
+    Row 36: script:    <MISSING>
+           corrected: 5     pin1                A-J2/53                       String         pin1
+    Row 37: script:    <MISSING>
+           corrected: 5     pin2                A-J2/04GND                    String         pin2
+    Row 38: script:    <MISSING>
+           corrected: 6     timerId             1                             Int32          timerId
+    Row 39: script:    <MISSING>
+           corrected: 8     device              DMM-1                         String         device
+    Row 40: script:    <MISSING>
+           corrected: 8     pin1                A-J2/53                       String         pin1
+    Row 41: script:    <MISSING>
+           corrected: 8     pin2                A-J2/04GND                    String         pin2
+    Row 42: script:    <MISSING>
+           corrected: 9     formCaption                                       String         formCaption
+    Row 43: script:    <MISSING>
+           corrected: 9     messageCaption      operator                      String         messageCaption
+    Row 44: script:    <MISSING>
+           corrected: 9     messageBody         switch OFF                    String         messageBody
+    Row 45: script:    <MISSING>
+           corrected: 9     messageCaptionFontN Tahoma                        String         messageCaptionFontN
+    Row 46: script:    <MISSING>
+           corrected: 9     messageCaptionFontS 16                            Double         messageCaptionFontS
+    Row 47: script:    <MISSING>
+           corrected: 9     messageCaptionForeC 0                             Int32          messageCaptionForeC
+    Row 48: script:    <MISSING>
+           corrected: 9     messageBodyFontName Tahoma                        String         messageBodyFontName
+    Row 49: script:    <MISSING>
+           corrected: 9     messageBodyFontSize 16                            Double         messageBodyFontSize
+    Row 50: script:    <MISSING>
+           corrected: 9     messageBodyForeColo 0                             Int32          messageBodyForeColo
+    Row 51: script:    <MISSING>
+           corrected: 9     buttonCaption       OK                            String         buttonCaption
+    Row 52: script:    <MISSING>
+           corrected: 9     buttonFontName      Tahoma                        String         buttonFontName
+    Row 53: script:    <MISSING>
+           corrected: 9     buttonFontSize      9.75                          Double         buttonFontSize
+    Row 54: script:    <MISSING>
+           corrected: 9     buttonBackColor     16777215                      Int32          buttonBackColor
+    Row 55: script:    <MISSING>
+           corrected: 9     formPosX            -1                            Int32          formPosX
+    Row 56: script:    <MISSING>
+           corrected: 9     formPosY            -1                            Int32          formPosY
+    Row 57: script:    <MISSING>
+           corrected: 9     formTopMost         0                             Byte           formTopMost
+    Row 58: script:    <MISSING>
+           corrected: 9     formBackColor       15790320                      Int32          formBackColor
+    Row 59: script:    <MISSING>
+           corrected: 9     beepIntervalMsec    1000                          Int32          beepIntervalMsec
+    Row 60: script:    <MISSING>
+           corrected: 9     beepNumberOfRepetit 0                             Int32          beepNumberOfRepetit
+    Row 61: script:    <MISSING>
+           corrected: 9     image                                             String         image
+    Row 62: script:    <MISSING>
+           corrected: 9     imagePath                                         String         imagePath
+    Row 63: script:    <MISSING>
+           corrected: 9     imageSizeWidth      250                           Int32          imageSizeWidth
+    Row 64: script:    <MISSING>
+           corrected: 9     imageSizeHeight     200                           Int32          imageSizeHeight
+    Row 65: script:    <MISSING>
+           corrected: 9     formWidth           -1                            Int32          formWidth
+    Row 66: script:    <MISSING>
+           corrected: 9     formHeight          -1                            Int32          formHeight
+    Row 67: script:    <MISSING>
+           corrected: 9     autoCloseTime       0                             Double         autoCloseTime
+    Row 68: script:    <MISSING>
+           corrected: 10    timerId             2                             Int32          timerId
+    Row 69: script:    <MISSING>
+           corrected: 11    device              DMM-1                         String         device
+    Row 70: script:    <MISSING>
+           corrected: 11    pin1                A-J2/53                       String         pin1
+    Row 71: script:    <MISSING>
+           corrected: 11    pin2                A-J2/04GND                    String         pin2
+    Row 72: script:    <MISSING>
+           corrected: 12    timerId             2                             Int32          timerId
+    Row 73: script:    <MISSING>
+           corrected: 14    device              DMM-1                         String         device
+    Row 74: script:    <MISSING>
+           corrected: 14    pin1                A-J2/53                       String         pin1
+    Row 75: script:    <MISSING>
+           corrected: 14    pin2                A-J2/04GND                    String         pin2
+
+  OUTPUT VAR DIFFERENCES (2 rows differ):
+    Row 0: script:    10    <-- RetVal     24VPS                         Double    22          24          1     1     1    0    NA      NA   
+           corrected: 7     <-- RetVal     24VPS                         Double    22          24          1     1     1    0    NA      NA   
+    Row 1: script:    16    <-- RetVal     24VPS                         Double    -5          5           1     1     1    0    NA      NA   
+           corrected: 13    <-- RetVal     24VPS                         Double    -5          5           1     1     1    0    NA      NA   
+
+==============================================================================================================
+TEST #20: 20_Conductivity
+==============================================================================================================
+
+  STEP DIFFERENCES (10 positions differ):
+    Pos  3: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            GND [
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            GND
+    Pos  6: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            GND [
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            GND
+    Pos 15: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            GND 5
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            GND 5
+    Pos 18: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            MIRR.
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            MIRR.
+    Pos 21: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            XXXXX
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            XXXXX
+    Pos 24: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            RXDA_
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            RXDA_
+    Pos 27: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            GAL A
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            GAL A
+    Pos 57: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            GAL B
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            GAL B
+    Pos 60: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            GAL B
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            GAL B
+    Pos 63: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            SPU_O
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            SPU_O
+
+==============================================================================================================
+TEST #21: 21_+5V Power Supply
+==============================================================================================================
+
+  STEP COUNT: script=10, corrected=9
+
+  STEP DIFFERENCES (10 positions differ):
+    Pos  0: script:    idr                           MASHA_Wrapper.SystemFunctions      idr
+            corrected: Set Timer                     TestExecutive.TimeManager          SetTimer
+    Pos  1: script:    Set Timer                     TestExecutive.TimeManager          SetTimer
+            corrected: DMM_SETUP                     MASHA_Wrapper.DmmFunctions         DMM_SETUP
+    Pos  2: script:    DMM_SETUP                     MASHA_Wrapper.DmmFunctions         DMM_SETUP
+            corrected: Set Timer                     TestExecutive.TimeManager          SetTimer
+    Pos  3: script:    Delay 2 SEC
+            corrected: CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT
+    Pos  4: script:    CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ
+    Pos  5: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ             [CAP
+            corrected: DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+    Pos  6: script:    DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+            corrected: CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT
+    Pos  7: script:    CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ
+    Pos  8: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ             [CAP
+            corrected: DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+    Pos  9: ONLY IN SCRIPT:    DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+
+  INPUT VAR DIFFERENCES (17 rows differ):
+    Row 0: script:    0     label               A :?????                      String         label
+           corrected: 0     timerId             1                             Int32          timerId
+    Row 1: script:    1     timerId             1                             Int32          timerId
+           corrected: 1     mode                VDC                           String         mode
+    Row 2: script:    2     mode                VDC                           String         mode
+           corrected: 1     range               AUTO-DMM                      String         range
+    Row 3: script:    2     range               AUTO-DMM                      String         range
+           corrected: 1     resolution          MID                           String         resolution
+    Row 4: script:    2     resolution          MID                           String         resolution
+           corrected: 2     timerId             1                             Int32          timerId
+    Row 5: script:    4     device              DMM-1                         String         device
+           corrected: 3     device              DMM-1                         String         device
+    Row 6: script:    4     pin1                A-J3/01                       String         pin1
+           corrected: 3     pin1                A-J3/01                       String         pin1
+    Row 7: script:    4     pin2                A-J3/25GND                    String         pin2
+           corrected: 3     pin2                A-J3/25GND                    String         pin2
+    Row 8: script:    6     device              DMM-1                         String         device
+           corrected: 5     device              DMM-1                         String         device
+    Row 9: script:    6     pin1                A-J3/01                       String         pin1
+           corrected: 5     pin1                A-J3/01                       String         pin1
+    Row 10: script:    6     pin2                A-J3/25GND                    String         pin2
+           corrected: 5     pin2                A-J3/25GND                    String         pin2
+    Row 11: script:    7     device              DMM-1                         String         device
+           corrected: 6     device              DMM-1                         String         device
+    Row 12: script:    7     pin1                A-J6/40                       String         pin1
+           corrected: 6     pin1                A-J6/40                       String         pin1
+    Row 13: script:    7     pin2                A-J6/32GND                    String         pin2
+           corrected: 6     pin2                A-J6/32GND                    String         pin2
+    Row 14: script:    9     device              DMM-1                         String         device
+           corrected: 8     device              DMM-1                         String         device
+    Row 15: script:    9     pin1                A-J6/40                       String         pin1
+           corrected: 8     pin1                A-J6/40                       String         pin1
+    Row 16: script:    9     pin2                A-J6/32GND                    String         pin2
+           corrected: 8     pin2                A-J6/32GND                    String         pin2
+
+  OUTPUT VAR DIFFERENCES (2 rows differ):
+    Row 0: script:    5     <-- RetVal     dmm_read                      Double    4.75        5.25        1     1     1    0    NA      NA   
+           corrected: 4     <-- RetVal     dmm_read                      Double    4.75        5.25        1     1     1    0    NA      NA   
+    Row 1: script:    8     <-- RetVal     dmm_read                      Double    4.75        5.25        1     1     1    0    NA      NA   
+           corrected: 7     <-- RetVal     dmm_read                      Double    4.75        5.25        1     1     1    0    NA      NA   
+
+==============================================================================================================
+TEST #22: 22_+8.6V Power Supply
+==============================================================================================================
+
+  STEP COUNT: script=12, corrected=11
+
+  STEP DIFFERENCES (12 positions differ):
+    Pos  0: script:    idr                           MASHA_Wrapper.SystemFunctions      idr
+            corrected: DMM_SETUP                     MASHA_Wrapper.DmmFunctions         DMM_SETUP
+    Pos  1: script:    Set Timer                     TestExecutive.TimeManager          SetTimer
+            corrected: CON                           MASHA_Wrapper.MatrixFunctions      CON
+    Pos  2: script:    DMM_SETUP                     MASHA_Wrapper.DmmFunctions         DMM_SETUP
+            corrected: Set Timer                     TestExecutive.TimeManager          SetTimer
+    Pos  3: script:    CON                           MASHA_Wrapper.MatrixFunctions      CON
+            corrected: CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT
+    Pos  4: script:    Delay 2 SEC
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ
+    Pos  5: script:    CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT
+            corrected: DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+    Pos  6: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ             [CAP
+            corrected: CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT
+    Pos  7: script:    DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+            corrected: Set Timer                     TestExecutive.TimeManager          SetTimer
+    Pos  8: script:    CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ
+    Pos  9: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ             [CAP
+            corrected: DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+    Pos 10: script:    DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+            corrected: DISCON                        MASHA_Wrapper.MatrixFunctions      DISCON
+    Pos 11: ONLY IN SCRIPT:    DISCON                        MASHA_Wrapper.MatrixFunctions      DISCON
+
+  INPUT VAR DIFFERENCES (19 rows differ):
+    Row 0: script:    0     label               A :?????                      String         label
+           corrected: 0     mode                VDC                           String         mode
+    Row 1: script:    1     timerId             1                             Int32          timerId
+           corrected: 0     range               AUTO-DMM                      String         range
+    Row 2: script:    2     mode                VDC                           String         mode
+           corrected: 0     resolution          MID                           String         resolution
+    Row 3: script:    2     range               AUTO-DMM                      String         range
+           corrected: 1     device              A-J2/24-42                    String         device
+    Row 4: script:    2     resolution          MID                           String         resolution
+           corrected: 2     timerId             1                             Int32          timerId
+    Row 5: script:    3     device              A-J2/24-42                    String         device
+           corrected: 3     device              DMM-1                         String         device
+    Row 6: script:    5     device              DMM-1                         String         device
+           corrected: 3     pin1                A-J2/24                       String         pin1
+    Row 7: script:    5     pin1                A-J2/24                       String         pin1
+           corrected: 3     pin2                A-J2/42GND                    String         pin2
+    Row 8: script:    5     pin2                A-J2/42GND                    String         pin2
+           corrected: 5     device              DMM-1                         String         device
+    Row 9: script:    7     device              DMM-1                         String         device
+           corrected: 5     pin1                A-J2/24                       String         pin1
+    Row 10: script:    7     pin1                A-J2/24                       String         pin1
+           corrected: 5     pin2                A-J2/42GND                    String         pin2
+    Row 11: script:    7     pin2                A-J2/42GND                    String         pin2
+           corrected: 6     device              DMM-1                         String         device
+    Row 12: script:    8     device              DMM-1                         String         device
+           corrected: 6     pin1                A-J2/33                       String         pin1
+    Row 13: script:    8     pin1                A-J2/33                       String         pin1
+           corrected: 6     pin2                A-J2/50GND                    String         pin2
+    Row 14: script:    8     pin2                A-J2/50GND                    String         pin2
+           corrected: 7     timerId             1                             Int32          timerId
+    Row 15: script:    10    device              DMM-1                         String         device
+           corrected: 9     device              DMM-1                         String         device
+    Row 16: script:    10    pin1                A-J2/33                       String         pin1
+           corrected: 9     pin1                A-J2/33                       String         pin1
+    Row 17: script:    10    pin2                A-J2/50GND                    String         pin2
+           corrected: 9     pin2                A-J2/50GND                    String         pin2
+    Row 18: script:    11    device              A-J2/24-42                    String         device
+           corrected: 10    device              A-J2/24-42                    String         device
+
+  OUTPUT VAR DIFFERENCES (2 rows differ):
+    Row 0: script:    6     <-- RetVal     dmm_read                      Double    7.6         9.6         1     1     1    0    NA      NA   
+           corrected: 4     <-- RetVal     dmm_read                      Double    7.6         9.6         1     1     1    0    NA      NA   
+    Row 1: script:    9     <-- RetVal     dmm_read                      Double    7.6         9.6         1     1     1    0    NA      NA   
+           corrected: 8     <-- RetVal     dmm_read                      Double    7.6         9.6         1     1     1    0    NA      NA   
+
+==============================================================================================================
+TEST #23: 23_D/A Reference Voltages
+==============================================================================================================
+
+  STEP COUNT: script=23, corrected=16
+
+  STEP DIFFERENCES (22 positions differ):
+    Pos  0: script:    idr                           MASHA_Wrapper.SystemFunctions      idr
+            corrected: DMM_SETUP                     MASHA_Wrapper.DmmFunctions         DMM_SETUP
+    Pos  2: script:    DMM_SETUP                     MASHA_Wrapper.DmmFunctions         DMM_SETUP
+            corrected: CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT             +10V
+    Pos  3: script:    Delay 2 SEC
+            corrected: Set Timer                     TestExecutive.TimeManager          SetTimer
+    Pos  4: script:    CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT             +10V
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            METEO
+    Pos  5: script:    Delay 200 MIL
+            corrected: DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+    Pos  6: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            METEO
+            corrected: CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT
+    Pos  7: script:    store_mes                     MASHA_Wrapper.MeasurementFunctions store_mes
+            corrected: Set Timer                     TestExecutive.TimeManager          SetTimer
+    Pos  8: script:    DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            METEO
+    Pos  9: script:    CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT
+            corrected: DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+    Pos 10: script:    Delay 200 MIL
+            corrected: Add                           TestExecutive.Math                 Add
+    Pos 11: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            METEO
+            corrected: CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT             +10V
+    Pos 12: script:    store_mes                     MASHA_Wrapper.MeasurementFunctions store_mes
+            corrected: Set Timer                     TestExecutive.TimeManager          SetTimer
+    Pos 13: script:    DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            +10V 
+    Pos 14: ACTIVE differs: script=0, corrected=1
+            script:    calculate [PENDING]                                              calculate           ?10V
+            corrected: DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+    Pos 15: script:    tst                           MASHA_Wrapper.MeasurementFunctions tst
+            corrected: Add                           TestExecutive.Math                 Add
+    Pos 16: ONLY IN SCRIPT:    CON_MAT                       MASHA_Wrapper.MatrixFunctions      CON_MAT             +10V
+    Pos 17: ONLY IN SCRIPT:    Delay 200 MIL
+    Pos 18: ONLY IN SCRIPT:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            +10V 
+    Pos 19: ONLY IN SCRIPT:    store_mes                     MASHA_Wrapper.MeasurementFunctions store_mes
+    Pos 20: ONLY IN SCRIPT:    DISCON_MAT                    MASHA_Wrapper.MatrixFunctions      DISCON_MAT
+    Pos 21: ONLY IN SCRIPT:    calculate [PENDING]                                              calculate           ?10V
+    Pos 22: ONLY IN SCRIPT:    tst                           MASHA_Wrapper.MeasurementFunctions tst
+
+  INPUT VAR COUNT: script=45, corrected=29
+
+  INPUT VAR DIFFERENCES (42 rows differ):
+    Row 0: script:    0     label               A :?????                      String         label
+           corrected: 0     mode                VDC                           String         mode
+    Row 1: script:    1     timerId             1                             Int32          timerId
+           corrected: 0     range               AUTO-DMM                      String         range
+    Row 2: script:    2     mode                VDC                           String         mode
+           corrected: 0     resolution          MID                           String         resolution
+    Row 3: script:    2     range               AUTO-DMM                      String         range
+           corrected: 1     timerId             1                             Int32          timerId
+    Row 4: script:    2     resolution          MID                           String         resolution
+           corrected: 2     device              DMM-1                         String         device
+    Row 5: script:    4     device              DMM-1                         String         device
+           corrected: 2     pin1                A-J6/05                       String         pin1
+    Row 6: script:    4     pin1                A-J6/05                       String         pin1
+           corrected: 2     pin2                A-J6/17GND                    String         pin2
+    Row 7: script:    4     pin2                A-J6/17GND                    String         pin2
+           corrected: 3     timerId             1                             Int32          timerId
+    Row 8: script:    7     device              dmm-1                         String         device
+           corrected: 5     device              DMM-1                         String         device
+    Row 9: script:    7     channel             1                             String         channel
+           corrected: 5     pin1                A-J6/05                       String         pin1
+    Row 10: script:    7     index               0                             String         index
+           corrected: 5     pin2                A-J6/17GND                    String         pin2
+    Row 11: script:    7     variableName        measured H                    String         variableName
+           corrected: 6     device              DMM-1                         String         device
+    Row 12: script:    8     device              DMM-1                         String         device
+           corrected: 6     pin1                A-J4/27                       String         pin1
+    Row 13: script:    8     pin1                A-J6/05                       String         pin1
+           corrected: 6     pin2                A-J6/17GND                    String         pin2
+    Row 14: script:    8     pin2                A-J6/17GND                    String         pin2
+           corrected: 7     timerId             1                             Int32          timerId
+    Row 18: script:    12    device              dmm-1                         String         device
+           corrected: 10    value1                                            Double         value1
+    Row 19: script:    12    channel             1                             String         channel
+           corrected: 10    value2                                            Double         value2
+    Row 20: script:    12    index               0                             String         index
+           corrected: 11    device              DMM-1                         String         device
+    Row 21: script:    12    variableName        measured L                    String         variableName
+           corrected: 11    pin1                A-J4/26                       String         pin1
+    Row 22: script:    13    device              DMM-1                         String         device
+           corrected: 11    pin2                A-J6/17GND                    String         pin2
+    Row 23: script:    13    pin1                A-J4/27                       String         pin1
+           corrected: 12    timerId             1                             Int32          timerId
+    Row 24: script:    13    pin2                A-J6/17GND                    String         pin2
+           corrected: 14    device              DMM-1                         String         device
+    Row 25: script:    14    param1              plus                          String         param1
+           corrected: 14    pin1                A-J4/26                       String         pin1
+    Row 26: script:    14    param2              measured H                    String         param2
+           corrected: 14    pin2                A-J6/17GND                    String         pin2
+    Row 27: script:    14    param3              measured L                    String         param3
+           corrected: 15    value1                                            Double         value1
+    Row 28: script:    14    param4              MEASURED                      String         param4
+           corrected: 15    value2                                            Double         value2
+    Row 29: script:    15    variable            MEASURED                      String         variable
+           corrected: <MISSING>
+    Row 30: script:    16    device              DMM-1                         String         device
+           corrected: <MISSING>
+    Row 31: script:    16    pin1                A-J4/26                       String         pin1
+           corrected: <MISSING>
+    Row 32: script:    16    pin2                A-J6/17GND                    String         pin2
+           corrected: <MISSING>
+    Row 33: script:    19    device              dmm-1                         String         device
+           corrected: <MISSING>
+    Row 34: script:    19    channel             1                             String         channel
+           corrected: <MISSING>
+    Row 35: script:    19    index               0                             String         index
+           corrected: <MISSING>
+    Row 36: script:    19    variableName        measured H                    String         variableName
+           corrected: <MISSING>
+    Row 37: script:    20    device              DMM-1                         String         device
+           corrected: <MISSING>
+    Row 38: script:    20    pin1                A-J4/26                       String         pin1
+           corrected: <MISSING>
+    Row 39: script:    20    pin2                A-J6/17GND                    String         pin2
+           corrected: <MISSING>
+    Row 40: script:    21    param1              plus                          String         param1
+           corrected: <MISSING>
+    Row 41: script:    21    param2              measured H                    String         param2
+           corrected: <MISSING>
+    Row 42: script:    21    param3              measured L                    String         param3
+           corrected: <MISSING>
+    Row 43: script:    21    param4              MEASURED                      String         param4
+           corrected: <MISSING>
+    Row 44: script:    22    variable            MEASURED                      String         variable
+           corrected: <MISSING>
+
+  OUTPUT VAR COUNT: script=8, corrected=5
+
+  OUTPUT VAR DIFFERENCES (8 rows differ):
+    Row 0: script:    6     <-- RetVal     METEO                         Double    9.98        10.02       1     1     1    0    NA      NA   
+           corrected: 4     <-- RetVal     METEO                         Double    9.98        10.02       1     1     1    0    NA      NA   
+    Row 1: script:    7     expected_resul +10V (VOLT)                   Numeric   9.98        10.02       1     1     1    1                 
+           corrected: 8     <-- RetVal     METEO                         Double    -10.02      -9.98       1     1     1    0    NA      NA   
+    Row 2: script:    11    <-- RetVal     METEO                         Double    -10.02      -9.98       1     1     1    0    NA      NA   
+           corrected: 10    result         result                        Double&   20          20          1     12    1    0    NA      NA   
+    Row 3: script:    12    expected_resul +10V (VOLT)                   Numeric   9.98        10.02       1     1     1    1                 
+           corrected: 13    <-- RetVal     +10V                          Double    9.98        10.02       1     1     1    0    NA      NA   
+    Row 4: script:    15    pass           tst                           Boolean   -0.02       0.02        1     1     1    0    NA      NA   
+           corrected: 15    result         result                        Double&   20          20          1     12    1    0    NA      NA   
+    Row 5: script:    18    <-- RetVal     +10V                          Double    9.98        10.02       1     1     1    0    NA      NA   
+           corrected: <MISSING>
+    Row 6: script:    19    expected_resul +10V (VOLT)                   Numeric   9.98        10.02       1     1     1    1                 
+           corrected: <MISSING>
+    Row 7: script:    22    pass           tst                           Boolean   -0.02       0.02        1     1     1    0    NA      NA   
+           corrected: <MISSING>
+
+==============================================================================================================
+TEST #900: DEMO
+==============================================================================================================
+
+  STEP DIFFERENCES (2 positions differ):
+    Pos  5: script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            Measu
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            Measu
+    Pos  8: ACTIVE differs: script=0, corrected=1
+            script:    DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            Measu
+            corrected: DMM_READ                      MASHA_Wrapper.DmmFunctions         DMM_READ            Measu

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(1:*)",
+      "Bash(cat:*)",
+      "Read(//c/Users/User/Documents/GitHub/MASHA/**)"
+    ],
+    "additionalDirectories": [
+      "\\tmp",
+      "c:\\Users\\User\\Documents\\GitHub\\MASHA\\.git"
+    ]
+  }
+}

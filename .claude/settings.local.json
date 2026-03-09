@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(for f in *.txt)",
+      "Bash(do cat \"$f\")",
+      "Bash(done)",
+      "Bash(Where-Object { $_Name -like '*OTM*' -or $_Name -like '*otm*' })",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(find:*)",
+      "Bash(pip install:*)",
+      "Bash(chcp:*)",
+      "Bash(\"C:\\\\Windows\\\\SysWOW64\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"$connStr = ''Provider=Microsoft.Jet.OLEDB.4.0;Data Source=c:\\\\Users\\\\User\\\\Documents\\\\GitHub\\\\MASHA\\\\Orion\\\\OTM\\\\DB\\\\UUTs\\\\YAHAB\\\\YAHAB_TestsDefinitions.data;''; $conn = New-Object System.Data.OleDb.OleDbConnection\\($connStr\\); $conn.Open\\(\\); Write-Host ''Connected!''; $cmd = $conn.CreateCommand\\(\\); $cmd.CommandText = ''SELECT TestStepsId, StepActive, TestId, StepName, DllPath, ClassName, FunctionName, Pos, StepType FROM TestSteps ORDER BY TestId, Pos''; $reader = $cmd.ExecuteReader\\(\\); $count = 0; while \\($reader.Read\\(\\)\\) { $id = $reader[''TestStepsId'']; $testId = $reader[''TestId'']; $pos = $reader[''Pos'']; $name = $reader[''StepName'']; $dll = $reader[''DllPath'']; $cls = $reader[''ClassName'']; $func = $reader[''FunctionName'']; Write-Host \"\"Step $id : TestId=$testId Pos=$pos Name=$name DLL=$dll Class=$cls Func=$func\"\"; $count++ }; $reader.Close\\(\\); Write-Host \"\"Total steps: $count\"\"; $conn.Close\\(\\)\")",
+      "Bash(\"C:\\\\Windows\\\\SysWOW64\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -ExecutionPolicy Bypass -File \"c:\\\\Users\\\\User\\\\Documents\\\\GitHub\\\\MASHA\\\\automation\\\\read_otm_db.ps1\")",
+      "Bash(\"C:\\\\Windows\\\\SysWOW64\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -ExecutionPolicy Bypass -File \"c:\\\\Users\\\\User\\\\Documents\\\\GitHub\\\\MASHA\\\\automation\\\\read_step_details.ps1\")",
+      "Bash(head:*)",
+      "Bash(\"C:\\\\Windows\\\\SysWOW64\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -ExecutionPolicy Bypass -File \"c:\\\\Users\\\\User\\\\Documents\\\\GitHub\\\\MASHA\\\\automation\\\\verify_tests.ps1\")",
+      "Bash(dotnet build:*)",
+      "Bash(iconv:*)",
+      "Bash(python.exe:*)",
+      "Read(//c/Users/User/Documents/GitHub/MASHA/**)",
+      "Bash(git push -u origin master)",
+      "Bash(rm:*)",
+      "Bash(grep ^screen\\\\s*|:*)",
+      "Bash(cut:*)",
+      "Bash(python:*)",
+      "Bash(xxd:*)",
+      "Bash(file:*)",
+      "Bash(du:*)",
+      "Bash(do echo:*)",
+      "Bash(C:/Windows/SysWOW64/WindowsPowerShell/v1.0/powershell.exe:*)",
+      "Bash(python3:*)",
+      "Bash(/c/Windows/SysWOW64/WindowsPowerShell/v1.0/powershell.exe:*)",
+      "Bash(xargs grep:*)",
+      "Bash(grep:*)",
+      "Bash(git add:*)",
+      "Bash(git rm:*)",
+      "Bash(git commit:*)",
+      "Bash(git config:*)"
+    ]
+  }
+}

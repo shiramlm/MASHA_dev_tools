@@ -100,7 +100,6 @@ python automation/create_otm_test.py --all --force
 
 ### Important Rules
 - **NEVER modify DEMO (#900)** — reference test, ground truth for field values
-- **NEVER modify test 20** — user-verified working on target
 - Use `--force` only when recreating (deletes + reinserts)
 - Always verify against DEMO: `python automation/dump_otm_test.py 900 --db ..._.data --full`
 

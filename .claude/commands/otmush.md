@@ -37,7 +37,6 @@ python automation/create_otm_test.py --list               # Show existing tests
 
 ### Important Rules
 - **NEVER touch DEMO (#900)** unless the user explicitly says to recreate it
-- **NEVER touch test 20** with --force unless explicitly asked (user-verified on target)
 - Tests ITECH2700, DMM have no JSON recipe - they are manual OTM tests, cannot be created by this script
 - The DB file is: `Orion/OTM/DB/UUTs/YAHAB/YAHAB_TestsDefinitions.data`
 - Uses 32-bit PowerShell (Jet 4.0 driver) - must run on a machine with it available

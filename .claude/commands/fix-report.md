@@ -86,7 +86,6 @@ Output a summary showing:
 
 ## Important Rules
 - **NEVER modify DEMO (#900)** - reference test, ground truth
-- **NEVER modify test 20** - user-verified working on target
 - **NEVER guess hardware relay mappings** - always ask the user
 - **Always respond in English**
 - Apply fixes in the recommended order from the report

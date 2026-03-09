@@ -1,0 +1,1610 @@
+2026-03-09 00:01:46.037 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:01:46.037 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 00:01:49.166 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 00:01:49.166 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 00:01:49.166 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 00:01:49.166 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:01:51.188 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 00:01:51.189 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-53, pin2=J2-04
+2026-03-09 00:01:52.403 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000757848094
+2026-03-09 00:01:52.411 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 00:01:52.411 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-53, pin2=J2-04
+2026-03-09 00:01:56.179 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 00:01:56.179 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-53, pin2=J2-04
+2026-03-09 00:01:57.394 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9981073
+2026-03-09 00:01:57.406 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 00:01:57.406 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-53, pin2=J2-04
+2026-03-09 00:01:58.422 | DmmFunctions.DMM_SETUP | CALLED | mode=R-2-WIRES, range=AUTO-DMM, resolution=MID
+2026-03-09 00:01:58.423 | HardwareManager.SetDmmMode | CALLED | Mode set to 'R-2-WIRES', Range=
+2026-03-09 00:01:58.425 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-25, pin2=J8-C;D
+2026-03-09 00:01:59.435 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=23.9980308
+2026-03-09 00:01:59.444 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-25, pin2=J8-C;D
+2026-03-09 00:01:59.445 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-32, pin2=J8-C;D
+2026-03-09 00:02:00.447 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:00.456 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-32, pin2=J8-C;D
+2026-03-09 00:02:00.456 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J5-07, pin2=J8-C;D
+2026-03-09 00:02:01.474 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:01.483 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J5-07, pin2=J8-C;D
+2026-03-09 00:02:01.485 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J5-93, pin2=J8-C;D
+2026-03-09 00:02:02.487 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:02.496 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J5-93, pin2=J8-C;D
+2026-03-09 00:02:02.497 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J8-C;D, pin2=J2-57
+2026-03-09 00:02:03.511 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:03.521 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-57, pin2=J8-C;D
+2026-03-09 00:02:03.522 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-54, pin2=J8-C;D
+2026-03-09 00:02:04.524 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:04.533 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-54, pin2=J8-C;D
+2026-03-09 00:02:04.534 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-27, pin2=J7-04
+2026-03-09 00:02:05.542 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:05.554 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-27, pin2=J7-04
+2026-03-09 00:02:05.554 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 00:02:06.556 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:06.566 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 00:02:06.567 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J2-12
+2026-03-09 00:02:07.570 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:07.581 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J2-12
+2026-03-09 00:02:07.586 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J5-62
+2026-03-09 00:02:08.597 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:08.608 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J5-62
+2026-03-09 00:02:08.608 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J7-27
+2026-03-09 00:02:09.610 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:09.618 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J7-27
+2026-03-09 00:02:09.620 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J2-06
+2026-03-09 00:02:10.635 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:10.642 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J2-08
+2026-03-09 00:02:10.642 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J5-51
+2026-03-09 00:02:11.648 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:11.657 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J5-51
+2026-03-09 00:02:11.657 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J7-28
+2026-03-09 00:02:12.660 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:12.668 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J7-28
+2026-03-09 00:02:12.669 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J2-14
+2026-03-09 00:02:13.671 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:13.678 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J2-14
+2026-03-09 00:02:13.679 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J5-04
+2026-03-09 00:02:14.685 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:14.689 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J5-04
+2026-03-09 00:02:14.690 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J7-30
+2026-03-09 00:02:15.699 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:15.702 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J7-30
+2026-03-09 00:02:15.703 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 00:02:16.707 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:16.719 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 00:02:16.719 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 00:02:17.734 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:17.743 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 00:02:17.744 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 00:02:18.757 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:18.768 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 00:02:18.769 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-39, pin2=J2-64
+2026-03-09 00:02:19.782 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:19.792 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-39, pin2=J2-64
+2026-03-09 00:02:19.794 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-46, pin2=J2-65
+2026-03-09 00:02:20.803 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:20.810 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-46, pin2=J2-65
+2026-03-09 00:02:20.810 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-15, pin2=J5-81
+2026-03-09 00:02:21.823 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:21.833 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-15, pin2=J5-81
+2026-03-09 00:02:21.835 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-11, pin2=J5-35
+2026-03-09 00:02:22.852 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:22.860 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-11, pin2=J5-35
+2026-03-09 00:02:22.861 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-12, pin2=J5-36
+2026-03-09 00:02:23.865 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:23.872 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-12, pin2=J5-36
+2026-03-09 00:02:23.873 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-13, pin2=J5-25
+2026-03-09 00:02:24.878 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:24.884 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-13, pin2=J5-25
+2026-03-09 00:02:24.885 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-14, pin2=J5-26
+2026-03-09 00:02:25.890 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:25.901 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-14, pin2=J5-26
+2026-03-09 00:02:25.902 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-15, pin2=J5-16
+2026-03-09 00:02:26.915 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:26.925 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-15, pin2=J5-16
+2026-03-09 00:02:26.926 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-29, pin2=J5-08
+2026-03-09 00:02:27.942 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:27.951 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-29, pin2=J5-08
+2026-03-09 00:02:27.952 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-20, pin2=J4-16
+2026-03-09 00:02:28.965 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 00:02:28.974 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-20, pin2=J4-16
+2026-03-09 00:02:28.975 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 00:02:28.975 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:02:28.981 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:02:28.982 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 00:02:30.986 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-01, pin2=J3-25
+2026-03-09 00:02:30.987 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-01, pin2=J3-25
+2026-03-09 00:02:31.995 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=9.9E+37
+2026-03-09 00:02:32.005 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-01, pin2=J3-25
+2026-03-09 00:02:32.005 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-01, pin2=J3-25
+2026-03-09 00:02:32.006 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-40, pin2=J6-32
+2026-03-09 00:02:32.006 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J6-40, pin2=J6-32
+2026-03-09 00:02:33.009 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9980109
+2026-03-09 00:02:33.020 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-40, pin2=J6-32
+2026-03-09 00:02:33.020 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J6-40, pin2=J6-32
+2026-03-09 00:02:33.021 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:02:33.022 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 00:02:33.022 | MatrixFunctions.CON | CALLED | device=J2-24-42
+2026-03-09 00:02:33.022 | MatrixFunctions.CON | CALLED | ERROR: Device 'J2-24-42' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:02:35.038 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-24, pin2=J2-42
+2026-03-09 00:02:35.039 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-24, pin2=J2-42
+2026-03-09 00:02:36.044 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9981264
+2026-03-09 00:02:36.056 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-24, pin2=J2-42
+2026-03-09 00:02:36.056 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-24, pin2=J2-42
+2026-03-09 00:02:36.056 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-33, pin2=J2-50
+2026-03-09 00:02:36.057 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-33, pin2=J2-50
+2026-03-09 00:02:37.069 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9980555
+2026-03-09 00:02:37.079 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-33, pin2=J2-50
+2026-03-09 00:02:37.080 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-33, pin2=J2-50
+2026-03-09 00:02:37.080 | MatrixFunctions.DISCON | CALLED | device=J2-24-42
+2026-03-09 00:02:37.080 | MatrixFunctions.DISCON | CALLED | ERROR: Device 'J2-24-42' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:02:37.084 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 00:02:37.084 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 00:02:39.102 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:02:39.102 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 00:02:40.116 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9981909
+2026-03-09 00:02:40.124 | PowerSupplyFunctions.PS_V_SET | CALLED | voltage=5V
+2026-03-09 00:02:40.124 | PowerSupplyFunctions.PS_V_SET | CALLED | HP channel voltage set to 5V
+2026-03-09 00:02:42.142 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=4.99923879
+2026-03-09 00:02:42.150 | PowerSupplyFunctions.PS_I_SET | CALLED | current=2A
+2026-03-09 00:02:42.150 | PowerSupplyFunctions.PS_I_SET | CALLED | Channel 1 current limit set to 2A
+2026-03-09 00:02:42.151 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE
+2026-03-09 00:02:42.353 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE, result=4.99993896484
+2026-03-09 00:02:42.362 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 00:02:42.363 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 00:02:42.365 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=D2A0, voltage=5V -> 5V
+2026-03-09 00:02:42.367 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = 5V
+2026-03-09 00:02:43.384 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:02:43.384 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 00:02:44.386 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.042879724
+2026-03-09 00:02:44.398 | AnalogOutputFunctions.AO_SET | CALLED | pin=D2A0, voltage=0V -> 0V
+2026-03-09 00:02:44.400 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = 0V
+2026-03-09 00:02:44.400 | AnalogOutputFunctions.AO_SET | CALLED | pin=D2A0, voltage=-3V -> -3V
+2026-03-09 00:02:44.401 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = -3V
+2026-03-09 00:02:44.402 | AnalogOutputFunctions.AO_SET | CALLED | pin=D2A0, voltage=3V -> 3V
+2026-03-09 00:02:44.403 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = 3V
+2026-03-09 00:02:45.411 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.0791221817
+2026-03-09 00:02:45.421 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=J9-25, voltage=2.5V -> 2.5V
+2026-03-09 00:02:45.424 | HardwareManager.WriteAoVoltage | CALLED | 'J9-25' (Dev1/ao4) = 2.5V
+2026-03-09 00:02:45.425 | AnalogOutputFunctions.DCON_AO_DC | CALLED | channel=D2A0
+2026-03-09 00:02:45.426 | HardwareManager.StopAoChannel | CALLED | Stopped AO channel 'D2A0'
+2026-03-09 00:02:45.426 | AnalogOutputFunctions.DCON_AO_DC | CALLED | channel=J9-25
+2026-03-09 00:02:45.427 | HardwareManager.StopAoChannel | CALLED | Stopped AO channel 'J9-25'
+2026-03-09 00:02:45.427 | AnalogOutputFunctions.CON_AO_AC | CALLED | amplitude=1V -> 1V, frequency=0.1HZ -> 0.1Hz
+2026-03-09 00:02:45.442 | HardwareManager.WriteAoWaveform | CALLED | 'AC_OUT' (Dev1/ao0) AC: 1V @ 0.1Hz, rate=10000
+2026-03-09 00:02:45.443 | AnalogOutputFunctions.DCON_AO_AC | CALLED | channel=AC_OUT
+2026-03-09 00:02:45.444 | HardwareManager.StopAoChannel | CALLED | Stopped AO channel 'AC_OUT'
+2026-03-09 00:02:45.445 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:02:45.445 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 00:02:47.463 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-05, pin2=J6-17
+2026-03-09 00:02:47.464 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J6-05, pin2=J6-17
+2026-03-09 00:02:48.678 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.0641463588
+2026-03-09 00:02:48.687 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-05, pin2=J6-17
+2026-03-09 00:02:48.687 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J6-05, pin2=J6-17
+2026-03-09 00:02:48.689 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-27, pin2=J6-17
+2026-03-09 00:02:48.689 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J4-27, pin2=J6-17
+2026-03-09 00:02:49.897 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000687722471
+2026-03-09 00:02:49.906 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-27, pin2=J6-17
+2026-03-09 00:02:49.907 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J4-27, pin2=J6-17
+2026-03-09 00:02:49.913 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-26, pin2=J6-17
+2026-03-09 00:02:49.913 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J4-26, pin2=J6-17
+2026-03-09 00:02:51.127 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000697657293
+2026-03-09 00:02:51.139 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-26, pin2=J6-17
+2026-03-09 00:02:51.139 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J4-26, pin2=J6-17
+2026-03-09 00:02:51.144 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:02:51.144 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 00:02:53.152 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-15, pin2=J3-07
+2026-03-09 00:02:53.153 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-15, pin2=J3-07
+2026-03-09 00:02:54.166 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000702485838
+2026-03-09 00:02:54.173 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-15, pin2=J3-07
+2026-03-09 00:02:54.174 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-15, pin2=J3-07
+2026-03-09 00:02:54.174 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-02, pin2=J4-16
+2026-03-09 00:02:54.175 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J4-02, pin2=J4-16
+2026-03-09 00:02:55.176 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000684633714
+2026-03-09 00:02:55.185 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-02, pin2=J4-16
+2026-03-09 00:02:55.186 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J4-02, pin2=J4-16
+2026-03-09 00:02:55.187 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-10, pin2=J6-17
+2026-03-09 00:02:55.187 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J6-10, pin2=J6-17
+2026-03-09 00:02:56.190 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000710247052
+2026-03-09 00:02:56.198 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-10, pin2=J6-17
+2026-03-09 00:02:56.198 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J6-10, pin2=J6-17
+2026-03-09 00:02:56.200 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:02:56.200 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 00:02:58.203 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-06, pin2=J3-07
+2026-03-09 00:02:58.204 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-06, pin2=J3-07
+2026-03-09 00:02:59.215 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000691830478
+2026-03-09 00:02:59.226 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-06, pin2=J3-07
+2026-03-09 00:02:59.227 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-06, pin2=J3-07
+2026-03-09 00:02:59.228 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-03, pin2=J4-16
+2026-03-09 00:02:59.228 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J4-03, pin2=J4-16
+2026-03-09 00:03:00.238 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000701144134
+2026-03-09 00:03:00.250 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-03, pin2=J4-16
+2026-03-09 00:03:00.250 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J4-03, pin2=J4-16
+2026-03-09 00:03:00.251 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-04, pin2=J6-18
+2026-03-09 00:03:00.251 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J6-04, pin2=J6-18
+2026-03-09 00:03:01.265 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000674148877
+2026-03-09 00:03:01.275 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-04, pin2=J6-18
+2026-03-09 00:03:01.275 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J6-04, pin2=J6-18
+2026-03-09 00:03:01.277 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:03:01.277 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 00:03:03.281 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-27, pin2=J2-28
+2026-03-09 00:03:03.282 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-27, pin2=J2-28
+2026-03-09 00:03:04.296 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000711115465
+2026-03-09 00:03:04.304 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-27, pin2=J2-28
+2026-03-09 00:03:04.304 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-27, pin2=J2-28
+2026-03-09 00:03:04.305 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-01, pin2=J2-10
+2026-03-09 00:03:04.305 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-01, pin2=J2-10
+2026-03-09 00:03:05.321 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000689573476
+2026-03-09 00:03:05.331 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-01, pin2=J2-10
+2026-03-09 00:03:05.332 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-01, pin2=J2-10
+2026-03-09 00:03:05.332 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-17, pin2=J2-04
+2026-03-09 00:03:05.333 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-17, pin2=J2-04
+2026-03-09 00:03:06.336 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000686490965
+2026-03-09 00:03:06.346 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-17, pin2=J2-04
+2026-03-09 00:03:06.346 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-17, pin2=J2-04
+2026-03-09 00:03:06.347 | DmmFunctions.DMM_SETUP | CALLED | mode=VAC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:03:06.347 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VAC', Range=
+2026-03-09 00:03:08.353 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-46, pin2=J3-37RET
+2026-03-09 00:03:08.354 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-46, pin2=J3-37RET
+2026-03-09 00:03:09.362 | DmmFunctions.DMM_READ | CALLED | mode=VAC, result=0.000693291139
+2026-03-09 00:03:09.368 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-46, pin2=J3-37RET
+2026-03-09 00:03:09.368 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-46, pin2=J3-37RET
+2026-03-09 00:03:09.369 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-47, pin2=J3-35RET
+2026-03-09 00:03:09.369 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-47, pin2=J3-35RET
+2026-03-09 00:03:10.376 | DmmFunctions.DMM_READ | CALLED | mode=VAC, result=0.0116528308
+2026-03-09 00:03:10.384 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-47, pin2=J3-35RET
+2026-03-09 00:03:10.385 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-47, pin2=J3-35RET
+2026-03-09 00:03:10.385 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-48, pin2=J3-36RET
+2026-03-09 00:03:10.386 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-48, pin2=J3-36RET
+2026-03-09 00:03:11.387 | DmmFunctions.DMM_READ | CALLED | mode=VAC, result=0.045172496
+2026-03-09 00:03:11.393 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-48, pin2=J3-36RET
+2026-03-09 00:03:11.394 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-48, pin2=J3-36RET
+2026-03-09 00:03:11.396 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:03:11.396 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 00:03:11.396 | SystemFunctions.INIT_SLOOP | CALLED |
+2026-03-09 00:03:11.397 | ServoFunctions.SERVO_MUX | CALLED | mux1=MUXS-2 INP, mux2=, mux3=, mux4=
+2026-03-09 00:03:11.399 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.399 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.400 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-28
+2026-03-09 00:03:11.400 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-28
+2026-03-09 00:03:11.400 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.400 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.400 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.400 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.402 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.402 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.404 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.404 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.406 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.406 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.406 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.406 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.409 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.409 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.409 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.409 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 00:03:11.412 | SystemFunctions.INIT_SLOOP | CALLED |
+2026-03-09 00:03:11.413 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:03:11.413 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 00:03:11.414 | MatrixFunctions.CON_MAT | CALLED | device=SCP-CH1, pin1=J3-65, pin2=J4-28
+2026-03-09 00:03:11.414 | HardwareManager.ParseOutputDevice | CALLED | Unknown device 'SCP-CH1', defaulting to DMM
+2026-03-09 00:03:11.414 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-65, pin2=J4-28
+2026-03-09 00:03:11.815 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 00:05:21.341 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 00:05:21.341 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 00:05:23.359 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:05:23.361 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 00:05:24.368 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.00326247983
+2026-03-09 00:05:24.378 | PowerSupplyFunctions.PS_V_SET | CALLED | voltage=5V
+2026-03-09 00:05:24.378 | PowerSupplyFunctions.PS_V_SET | CALLED | HP channel voltage set to 5V
+2026-03-09 00:05:26.401 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=4.99920662
+2026-03-09 00:05:26.408 | PowerSupplyFunctions.PS_I_SET | CALLED | current=2A
+2026-03-09 00:05:26.408 | PowerSupplyFunctions.PS_I_SET | CALLED | Channel 1 current limit set to 2A
+2026-03-09 00:05:26.409 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE
+2026-03-09 00:05:26.612 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE, result=4.99994039536
+2026-03-09 00:05:26.620 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 00:05:26.621 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 00:12:14.667 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 00:12:14.674 | HardwareManager.EnsureInitialized | CALLED | Config loaded
+2026-03-09 00:12:14.684 | HardwareManager.GetPs | CALLED | PS connected at 192.168.0.51:30000, IDN=ITECH Electronics,IT2703,805758036807720010,000.005.001
+2026-03-09 00:12:14.684 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 00:12:16.703 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 00:12:16.710 | HardwareManager.GetDmm | CALLED | Connected to DMM at 192.168.0.61:45454, IDN=BK Precision,5493C,558H25219,V1.4.47
+2026-03-09 00:12:16.711 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 00:12:17.727 | DmmFunctions.DMM_READ | CALLED | ERROR: Cannot parse DMM response as double: "GPIB Not Found!;An unknown error occurr"
+2026-03-09 00:12:17.737 | PowerSupplyFunctions.PS_V_SET | CALLED | voltage=5V
+2026-03-09 00:12:17.737 | PowerSupplyFunctions.PS_V_SET | CALLED | HP channel voltage set to 5V
+2026-03-09 00:12:19.751 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=4.99919945
+2026-03-09 00:12:19.761 | PowerSupplyFunctions.PS_I_SET | CALLED | current=2A
+2026-03-09 00:12:19.761 | PowerSupplyFunctions.PS_I_SET | CALLED | Channel 1 current limit set to 2A
+2026-03-09 00:12:19.762 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE
+2026-03-09 00:12:19.964 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE, result=4.9999537468
+2026-03-09 00:12:19.973 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 00:12:19.973 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 00:12:19.976 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 00:12:19.977 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 00:12:19.978 | HardwareManager.GetMatrix | CALLED | Loaded from C:\Program Files (x86)\OTM\OTM Drivers\MASHA\Config.ini
+2026-03-09 00:12:19.978 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:27.054 | MatrixFunctions.CON | CALLED | device=J7-22(SR
+2026-03-09 00:12:27.054 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-22(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:27.057 | MatrixFunctions.CON | CALLED | device=J1-27(SR
+2026-03-09 00:12:27.058 | MatrixFunctions.CON | CALLED | ERROR: Device 'J1-27(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:27.060 | MatrixFunctions.CON | CALLED | device=J1-28(SR
+2026-03-09 00:12:27.060 | MatrixFunctions.CON | CALLED | ERROR: Device 'J1-28(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:28.814 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 00:12:28.815 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 00:12:28.815 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 00:12:28.816 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 00:12:28.816 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:28.818 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 00:12:28.819 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 00:12:28.819 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:31.988 | MatrixFunctions.CON | CALLED | device=J7-21(SR
+2026-03-09 00:12:31.988 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-21(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:31.990 | MatrixFunctions.CON | CALLED | device=J7-33(SR
+2026-03-09 00:12:31.990 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-33(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:31.991 | MatrixFunctions.CON | CALLED | device=J7-47(SR
+2026-03-09 00:12:31.991 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-47(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:33.063 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 00:12:33.063 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 00:12:33.064 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 00:12:33.064 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 00:12:33.065 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:33.067 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 00:12:33.067 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 00:12:33.068 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:35.792 | MatrixFunctions.CON | CALLED | device=J7-22(SR
+2026-03-09 00:12:35.793 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-22(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:35.795 | MatrixFunctions.CON | CALLED | device=J1-27(SR
+2026-03-09 00:12:35.795 | MatrixFunctions.CON | CALLED | ERROR: Device 'J1-27(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:35.796 | MatrixFunctions.CON | CALLED | device=J1-28(SR
+2026-03-09 00:12:35.797 | MatrixFunctions.CON | CALLED | ERROR: Device 'J1-28(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:36.758 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 00:12:36.758 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 00:12:36.758 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 00:12:36.759 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 00:12:36.759 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:36.762 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 00:12:36.763 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 00:12:36.763 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:39.147 | MatrixFunctions.CON | CALLED | device=J7-21(SR
+2026-03-09 00:12:39.147 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-21(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:39.149 | MatrixFunctions.CON | CALLED | device=J7-33(SR
+2026-03-09 00:12:39.149 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-33(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:39.151 | MatrixFunctions.CON | CALLED | device=J7-47(SR
+2026-03-09 00:12:39.151 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-47(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:40.233 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 00:12:40.234 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 00:12:40.234 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 00:12:40.234 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 00:12:40.234 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:40.236 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 00:12:40.236 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 00:12:40.237 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:42.238 | MatrixFunctions.CON | CALLED | device=J7-22(SR
+2026-03-09 00:12:42.238 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-22(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:42.240 | MatrixFunctions.CON | CALLED | device=J1-27(SR
+2026-03-09 00:12:42.240 | MatrixFunctions.CON | CALLED | ERROR: Device 'J1-27(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:42.242 | MatrixFunctions.CON | CALLED | device=J1-28(SR
+2026-03-09 00:12:42.242 | MatrixFunctions.CON | CALLED | ERROR: Device 'J1-28(SR' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:12:43.253 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 00:12:43.253 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 00:12:43.254 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 00:12:43.254 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 00:12:43.254 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 00:21:53.685 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 00:21:53.686 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 00:22:02.158 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE
+2026-03-09 00:22:02.360 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE, result=0.00052091829
+2026-03-09 18:37:32.693 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:37:32.764 | HardwareManager.EnsureInitialized | CALLED | Config loaded
+2026-03-09 18:37:32.822 | HardwareManager.GetDmm | CALLED | Connected to DMM at 192.168.0.61:45454, IDN=BK Precision,5493C,558H25219,V1.4.47
+2026-03-09 18:37:32.822 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:37:34.538 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:37:34.541 | HardwareManager.GetPs | CALLED | PS connected at 192.168.0.51:30000, IDN=ITECH Electronics,IT2703,805758036807720010,000.005.001
+2026-03-09 18:37:34.542 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:37:34.543 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 18:37:34.544 | HardwareManager.GetMatrix | CALLED | Loaded from C:\Program Files (x86)\OTM\OTM Drivers\MASHA\Config.ini
+2026-03-09 18:37:34.544 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:37:36.561 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 18:37:36.561 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-53, pin2=J2-04
+2026-03-09 18:37:37.778 | DmmFunctions.DMM_READ | CALLED | ERROR: Cannot parse DMM response as double: "GPIB Not Found!;An unknown error occurr"
+2026-03-09 18:37:37.786 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 18:37:37.787 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-53, pin2=J2-04
+2026-03-09 18:37:40.949 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 18:37:40.950 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-53, pin2=J2-04
+2026-03-09 18:37:42.156 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9984107
+2026-03-09 18:37:42.211 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 18:37:42.212 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-53, pin2=J2-04
+2026-03-09 18:37:43.233 | DmmFunctions.DMM_SETUP | CALLED | mode=R-2-WIRES, range=AUTO-DMM, resolution=MID
+2026-03-09 18:37:43.233 | HardwareManager.SetDmmMode | CALLED | Mode set to 'R-2-WIRES', Range=
+2026-03-09 18:37:43.237 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-25, pin2=J8-C;D
+2026-03-09 18:37:44.243 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=23.9983318
+2026-03-09 18:37:44.252 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-25, pin2=J8-C;D
+2026-03-09 18:37:44.252 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-32, pin2=J8-C;D
+2026-03-09 18:37:45.258 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:45.262 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-32, pin2=J8-C;D
+2026-03-09 18:37:45.263 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J5-07, pin2=J8-C;D
+2026-03-09 18:37:46.274 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:46.283 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J5-07, pin2=J8-C;D
+2026-03-09 18:37:46.284 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J5-93, pin2=J8-C;D
+2026-03-09 18:37:47.298 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:47.305 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J5-93, pin2=J8-C;D
+2026-03-09 18:37:47.305 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J8-C;D, pin2=J2-57
+2026-03-09 18:37:48.307 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:48.316 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-57, pin2=J8-C;D
+2026-03-09 18:37:48.316 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-54, pin2=J8-C;D
+2026-03-09 18:37:49.319 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:49.327 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-54, pin2=J8-C;D
+2026-03-09 18:37:49.328 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-27, pin2=J7-04
+2026-03-09 18:37:50.342 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:50.352 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-27, pin2=J7-04
+2026-03-09 18:37:50.353 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:37:51.367 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:51.376 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:37:51.380 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J2-12
+2026-03-09 18:37:52.390 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:52.399 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J2-12
+2026-03-09 18:37:52.400 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J5-62
+2026-03-09 18:37:53.404 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:53.412 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J5-62
+2026-03-09 18:37:53.413 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J7-27
+2026-03-09 18:37:54.428 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:54.437 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J7-27
+2026-03-09 18:37:54.438 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J2-06
+2026-03-09 18:37:55.449 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:55.457 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J2-08
+2026-03-09 18:37:55.457 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J5-51
+2026-03-09 18:37:56.465 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:56.477 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J5-51
+2026-03-09 18:37:56.478 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J7-28
+2026-03-09 18:37:57.483 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:57.491 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J7-28
+2026-03-09 18:37:57.492 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J2-14
+2026-03-09 18:37:58.498 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:58.507 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J2-14
+2026-03-09 18:37:58.507 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J5-04
+2026-03-09 18:37:59.510 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:37:59.520 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J5-04
+2026-03-09 18:37:59.521 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J7-30
+2026-03-09 18:38:00.532 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:00.541 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J7-30
+2026-03-09 18:38:00.543 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:38:01.559 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:01.563 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:38:01.563 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:38:02.573 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:02.576 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:38:02.576 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:38:03.584 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:03.592 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:38:03.593 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-39, pin2=J2-64
+2026-03-09 18:38:04.597 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:04.605 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-39, pin2=J2-64
+2026-03-09 18:38:04.607 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-46, pin2=J2-65
+2026-03-09 18:38:05.620 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:05.628 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-46, pin2=J2-65
+2026-03-09 18:38:05.629 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-15, pin2=J5-81
+2026-03-09 18:38:06.632 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:06.635 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-15, pin2=J5-81
+2026-03-09 18:38:06.636 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-11, pin2=J5-35
+2026-03-09 18:38:07.649 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:07.660 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-11, pin2=J5-35
+2026-03-09 18:38:07.660 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-12, pin2=J5-36
+2026-03-09 18:38:08.675 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:08.683 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-12, pin2=J5-36
+2026-03-09 18:38:08.684 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-13, pin2=J5-25
+2026-03-09 18:38:09.689 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:09.697 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-13, pin2=J5-25
+2026-03-09 18:38:09.697 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-14, pin2=J5-26
+2026-03-09 18:38:10.704 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:10.710 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-14, pin2=J5-26
+2026-03-09 18:38:10.711 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-15, pin2=J5-16
+2026-03-09 18:38:11.715 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:11.725 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-15, pin2=J5-16
+2026-03-09 18:38:11.725 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-29, pin2=J5-08
+2026-03-09 18:38:12.732 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:12.736 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-29, pin2=J5-08
+2026-03-09 18:38:12.737 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-20, pin2=J4-16
+2026-03-09 18:38:13.747 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:38:13.757 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-20, pin2=J4-16
+2026-03-09 18:38:13.761 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 18:38:13.761 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:38:13.764 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:38:13.764 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:38:15.774 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-01, pin2=J3-25
+2026-03-09 18:38:15.775 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-01, pin2=J3-25
+2026-03-09 18:38:16.781 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=9.9E+37
+2026-03-09 18:38:16.792 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-01, pin2=J3-25
+2026-03-09 18:38:16.792 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-01, pin2=J3-25
+2026-03-09 18:38:16.793 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-40, pin2=J6-32
+2026-03-09 18:38:16.793 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J6-40, pin2=J6-32
+2026-03-09 18:38:17.809 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9981447
+2026-03-09 18:38:17.821 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-40, pin2=J6-32
+2026-03-09 18:38:17.821 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J6-40, pin2=J6-32
+2026-03-09 18:38:17.823 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:38:17.823 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:38:17.823 | MatrixFunctions.CON | CALLED | device=J2-24-42
+2026-03-09 18:38:17.823 | MatrixFunctions.CON | CALLED | ERROR: Device 'J2-24-42' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:38:19.827 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-24, pin2=J2-42
+2026-03-09 18:38:19.828 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-24, pin2=J2-42
+2026-03-09 18:38:20.837 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9981304
+2026-03-09 18:38:20.847 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-24, pin2=J2-42
+2026-03-09 18:38:20.847 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-24, pin2=J2-42
+2026-03-09 18:38:20.847 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-33, pin2=J2-50
+2026-03-09 18:38:20.848 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-33, pin2=J2-50
+2026-03-09 18:38:21.849 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9980284
+2026-03-09 18:38:21.857 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-33, pin2=J2-50
+2026-03-09 18:38:21.857 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-33, pin2=J2-50
+2026-03-09 18:38:21.859 | MatrixFunctions.DISCON | CALLED | device=J2-24-42
+2026-03-09 18:38:21.859 | MatrixFunctions.DISCON | CALLED | ERROR: Device 'J2-24-42' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:38:21.862 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:38:21.862 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:38:23.872 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:38:23.873 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:38:24.884 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9980706
+2026-03-09 18:38:24.892 | PowerSupplyFunctions.PS_V_SET | CALLED | voltage=5V
+2026-03-09 18:38:24.893 | PowerSupplyFunctions.PS_V_SET | CALLED | HP channel voltage set to 5V
+2026-03-09 18:38:26.909 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=4.999281
+2026-03-09 18:38:26.918 | PowerSupplyFunctions.PS_I_SET | CALLED | current=2A
+2026-03-09 18:38:26.918 | PowerSupplyFunctions.PS_I_SET | CALLED | Channel 1 current limit set to 2A
+2026-03-09 18:38:26.920 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE
+2026-03-09 18:38:27.122 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE, result=4.99996042252
+2026-03-09 18:38:27.128 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 18:38:27.128 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 18:38:27.130 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=D2A0, voltage=5V -> 5V
+2026-03-09 18:38:28.496 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = 5V
+2026-03-09 18:38:29.505 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:38:29.505 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:38:30.508 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.0423513794
+2026-03-09 18:38:30.520 | AnalogOutputFunctions.AO_SET | CALLED | pin=D2A0, voltage=0V -> 0V
+2026-03-09 18:38:30.543 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = 0V
+2026-03-09 18:38:30.543 | AnalogOutputFunctions.AO_SET | CALLED | pin=D2A0, voltage=-3V -> -3V
+2026-03-09 18:38:30.546 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = -3V
+2026-03-09 18:38:30.546 | AnalogOutputFunctions.AO_SET | CALLED | pin=D2A0, voltage=3V -> 3V
+2026-03-09 18:38:30.548 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = 3V
+2026-03-09 18:38:31.549 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.0564013964
+2026-03-09 18:38:31.553 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=J9-25, voltage=2.5V -> 2.5V
+2026-03-09 18:38:31.555 | HardwareManager.WriteAoVoltage | CALLED | 'J9-25' (Dev1/ao4) = 2.5V
+2026-03-09 18:38:31.556 | AnalogOutputFunctions.DCON_AO_DC | CALLED | channel=D2A0
+2026-03-09 18:38:31.556 | HardwareManager.StopAoChannel | CALLED | Stopped AO channel 'D2A0'
+2026-03-09 18:38:31.557 | AnalogOutputFunctions.DCON_AO_DC | CALLED | channel=J9-25
+2026-03-09 18:38:31.557 | HardwareManager.StopAoChannel | CALLED | Stopped AO channel 'J9-25'
+2026-03-09 18:38:31.558 | AnalogOutputFunctions.CON_AO_AC | CALLED | amplitude=1V -> 1V, frequency=0.1HZ -> 0.1Hz
+2026-03-09 18:38:31.580 | HardwareManager.WriteAoWaveform | CALLED | 'AC_OUT' (Dev1/ao0) AC: 1V @ 0.1Hz, rate=10000
+2026-03-09 18:38:31.581 | AnalogOutputFunctions.DCON_AO_AC | CALLED | channel=AC_OUT
+2026-03-09 18:38:31.582 | HardwareManager.StopAoChannel | CALLED | Stopped AO channel 'AC_OUT'
+2026-03-09 18:38:31.587 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:38:31.588 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:38:33.592 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-05, pin2=J6-17
+2026-03-09 18:38:33.592 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J6-05, pin2=J6-17
+2026-03-09 18:38:34.800 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.0324130683
+2026-03-09 18:38:34.808 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-05, pin2=J6-17
+2026-03-09 18:38:34.808 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J6-05, pin2=J6-17
+2026-03-09 18:38:34.809 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-27, pin2=J6-17
+2026-03-09 18:38:34.809 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J4-27, pin2=J6-17
+2026-03-09 18:38:36.018 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000688859533
+2026-03-09 18:38:36.027 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-27, pin2=J6-17
+2026-03-09 18:38:36.027 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J4-27, pin2=J6-17
+2026-03-09 18:38:36.028 | MeasurementFunctions.tst | CALLED | variable=MEASURED, expectedWithTolerance=
+2026-03-09 18:38:36.031 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-26, pin2=J6-17
+2026-03-09 18:38:36.031 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J4-26, pin2=J6-17
+2026-03-09 18:38:37.247 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000697968249
+2026-03-09 18:38:37.257 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-26, pin2=J6-17
+2026-03-09 18:38:37.257 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J4-26, pin2=J6-17
+2026-03-09 18:38:37.259 | MeasurementFunctions.tst | CALLED | variable=MEASURED, expectedWithTolerance=
+2026-03-09 18:38:37.264 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:38:37.264 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:38:39.272 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-15, pin2=J3-07
+2026-03-09 18:38:39.273 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-15, pin2=J3-07
+2026-03-09 18:38:40.286 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000690500596
+2026-03-09 18:38:40.294 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-15, pin2=J3-07
+2026-03-09 18:38:40.294 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-15, pin2=J3-07
+2026-03-09 18:38:40.294 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-02, pin2=J4-16
+2026-03-09 18:38:40.294 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J4-02, pin2=J4-16
+2026-03-09 18:38:41.298 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000704025588
+2026-03-09 18:38:41.306 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-02, pin2=J4-16
+2026-03-09 18:38:41.307 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J4-02, pin2=J4-16
+2026-03-09 18:38:41.307 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-10, pin2=J6-17
+2026-03-09 18:38:41.307 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J6-10, pin2=J6-17
+2026-03-09 18:38:42.320 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.00068620161
+2026-03-09 18:38:42.329 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-10, pin2=J6-17
+2026-03-09 18:38:42.329 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J6-10, pin2=J6-17
+2026-03-09 18:38:42.331 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:38:42.331 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:38:44.336 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-06, pin2=J3-07
+2026-03-09 18:38:44.337 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-06, pin2=J3-07
+2026-03-09 18:38:45.346 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.00071575644
+2026-03-09 18:38:45.354 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-06, pin2=J3-07
+2026-03-09 18:38:45.354 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-06, pin2=J3-07
+2026-03-09 18:38:45.355 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-03, pin2=J4-16
+2026-03-09 18:38:45.355 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J4-03, pin2=J4-16
+2026-03-09 18:38:46.358 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000679734343
+2026-03-09 18:38:46.362 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-03, pin2=J4-16
+2026-03-09 18:38:46.362 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J4-03, pin2=J4-16
+2026-03-09 18:38:46.362 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-04, pin2=J6-18
+2026-03-09 18:38:46.362 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J6-04, pin2=J6-18
+2026-03-09 18:38:47.364 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000702452888
+2026-03-09 18:38:47.374 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-04, pin2=J6-18
+2026-03-09 18:38:47.374 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J6-04, pin2=J6-18
+2026-03-09 18:38:47.375 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:38:47.376 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:38:49.393 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-27, pin2=J2-28
+2026-03-09 18:38:49.393 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-27, pin2=J2-28
+2026-03-09 18:38:50.403 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000680025813
+2026-03-09 18:38:50.412 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-27, pin2=J2-28
+2026-03-09 18:38:50.412 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-27, pin2=J2-28
+2026-03-09 18:38:50.413 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-01, pin2=J2-10
+2026-03-09 18:38:50.413 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-01, pin2=J2-10
+2026-03-09 18:38:51.428 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000697760373
+2026-03-09 18:38:51.438 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-01, pin2=J2-10
+2026-03-09 18:38:51.438 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-01, pin2=J2-10
+2026-03-09 18:38:51.440 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-17, pin2=J2-04
+2026-03-09 18:38:51.440 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-17, pin2=J2-04
+2026-03-09 18:38:52.453 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000680134467
+2026-03-09 18:38:52.462 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-17, pin2=J2-04
+2026-03-09 18:38:52.462 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-17, pin2=J2-04
+2026-03-09 18:38:52.464 | DmmFunctions.DMM_SETUP | CALLED | mode=VAC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:38:52.464 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VAC', Range=
+2026-03-09 18:38:54.479 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-46, pin2=J3-37RET
+2026-03-09 18:38:54.479 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-46, pin2=J3-37RET
+2026-03-09 18:38:55.492 | DmmFunctions.DMM_READ | CALLED | mode=VAC, result=0.000698319248
+2026-03-09 18:38:55.501 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-46, pin2=J3-37RET
+2026-03-09 18:38:55.501 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-46, pin2=J3-37RET
+2026-03-09 18:38:55.502 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-47, pin2=J3-35RET
+2026-03-09 18:38:55.502 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-47, pin2=J3-35RET
+2026-03-09 18:38:56.504 | DmmFunctions.DMM_READ | CALLED | mode=VAC, result=1.42052258
+2026-03-09 18:38:56.513 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-47, pin2=J3-35RET
+2026-03-09 18:38:56.513 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-47, pin2=J3-35RET
+2026-03-09 18:38:56.514 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-48, pin2=J3-36RET
+2026-03-09 18:38:56.514 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-48, pin2=J3-36RET
+2026-03-09 18:38:57.516 | DmmFunctions.DMM_READ | CALLED | mode=VAC, result=1.97875457
+2026-03-09 18:38:57.525 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-48, pin2=J3-36RET
+2026-03-09 18:38:57.525 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-48, pin2=J3-36RET
+2026-03-09 18:38:57.526 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:38:57.526 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:38:57.527 | SystemFunctions.INIT_SLOOP | CALLED |
+2026-03-09 18:38:57.527 | ServoFunctions.SERVO_MUX | CALLED | mux1=MUXS-2 INP, mux2=, mux3=, mux4=
+2026-03-09 18:38:57.529 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=0 -> 0V
+2026-03-09 18:38:57.530 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 18:38:57.532 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.532 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.532 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-28
+2026-03-09 18:38:57.532 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-28
+2026-03-09 18:38:57.532 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=0.4 -> 0.4V
+2026-03-09 18:38:57.533 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 18:38:57.536 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.536 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.537 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.537 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.537 | MeasurementFunctions.tst | CALLED | variable=RESULT-END, expectedWithTolerance=
+2026-03-09 18:38:57.540 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=0.6 -> 0.6V
+2026-03-09 18:38:57.540 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 18:38:57.542 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.543 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.543 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.543 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.544 | MeasurementFunctions.tst | CALLED | variable=RESULT-END, expectedWithTolerance=
+2026-03-09 18:38:57.548 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=-0.4 -> -0.4V
+2026-03-09 18:38:57.548 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 18:38:57.551 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.551 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.551 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.551 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.551 | MeasurementFunctions.tst | CALLED | variable=RESULT-END, expectedWithTolerance=
+2026-03-09 18:38:57.555 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=-0.6 -> -0.6V
+2026-03-09 18:38:57.555 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 18:38:57.557 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.557 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.557 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.557 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:38:57.558 | MeasurementFunctions.tst | CALLED | variable=RESULT-END, expectedWithTolerance=
+2026-03-09 18:38:57.561 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=0 -> 0V
+2026-03-09 18:38:57.561 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 18:38:57.563 | AnalogOutputFunctions.DCON_AO_DC | CALLED | channel=for MUXS_2
+2026-03-09 18:38:57.564 | SystemFunctions.INIT_SLOOP | CALLED |
+2026-03-09 18:38:57.565 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:38:57.565 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:38:57.566 | ScopeFunctions.SCOP_SETUP | CALLED | channel=SCP-CH1, voltageRange=8V, timeBase=100usec, coupling=AC
+2026-03-09 18:38:57.566 | MatrixFunctions.CON_MAT | CALLED | device=SCP-CH1, pin1=J3-65, pin2=J4-28
+2026-03-09 18:38:57.566 | HardwareManager.ParseOutputDevice | CALLED | Unknown device 'SCP-CH1', defaulting to DMM
+2026-03-09 18:38:57.567 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-65, pin2=J4-28
+2026-03-09 18:38:57.967 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 18:38:57.968 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=FREQ, threshold=1V, edge=POSITIVE
+2026-03-09 18:38:57.969 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=VRMS, threshold=1V, edge=POSITIVE
+2026-03-09 18:38:57.970 | MatrixFunctions.DISCON_MAT | CALLED | device=SCP-CH1, pin1=J3-65, pin2=J4-28
+2026-03-09 18:38:57.970 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-65, pin2=J4-28
+2026-03-09 18:38:57.973 | ScopeFunctions.SCOP_SETUP | CALLED | channel=SCP-CH1, voltageRange=40, timeBase=5msec, coupling=1005
+2026-03-09 18:38:57.974 | MatrixFunctions.CON_MAT | CALLED | device=SCP-CH1, pin1=J3-66, pin2=J4-28
+2026-03-09 18:38:57.974 | HardwareManager.ParseOutputDevice | CALLED | Unknown device 'SCP-CH1', defaulting to DMM
+2026-03-09 18:38:57.974 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-66, pin2=J4-28
+2026-03-09 18:38:58.375 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 18:38:58.377 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=FREQ, threshold=1V, edge=POSITIVE
+2026-03-09 18:38:58.579 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 18:38:58.580 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=VTOP, threshold=1V, edge=POSITIVE
+2026-03-09 18:38:58.580 | MatrixFunctions.DISCON_MAT | CALLED | device=SCP-CH1, pin1=J3-66, pin2=J4-28
+2026-03-09 18:38:58.580 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-66, pin2=J4-28
+2026-03-09 18:38:58.581 | MatrixFunctions.CON_MAT | CALLED | device=SCP-CH1, pin1=J3-76, pin2=J4-28
+2026-03-09 18:38:58.581 | HardwareManager.ParseOutputDevice | CALLED | Unknown device 'SCP-CH1', defaulting to DMM
+2026-03-09 18:38:58.581 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-76, pin2=J4-28
+2026-03-09 18:38:58.982 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 18:38:58.983 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=VTOP, threshold=1V, edge=POSITIVE
+2026-03-09 18:38:58.985 | MatrixFunctions.DISCON_MAT | CALLED | device=SCP-CH1, pin1=J3-76, pin2=J4-28
+2026-03-09 18:38:58.985 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-76, pin2=J4-28
+2026-03-09 18:38:58.985 | MatrixFunctions.CON_MAT | CALLED | device=SCP-CH1, pin1=J3-85, pin2=J4-28
+2026-03-09 18:38:58.985 | HardwareManager.ParseOutputDevice | CALLED | Unknown device 'SCP-CH1', defaulting to DMM
+2026-03-09 18:38:58.985 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-85, pin2=J4-28
+2026-03-09 18:38:59.386 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 18:38:59.387 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=FREQ, threshold=1V, edge=POSITIVE
+2026-03-09 18:38:59.588 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 18:38:59.588 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=VTOP, threshold=1V, edge=POSITIVE
+2026-03-09 18:38:59.589 | MatrixFunctions.DISCON_MAT | CALLED | device=SCP-CH1, pin1=J3-85, pin2=J4-28
+2026-03-09 18:38:59.589 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-85, pin2=J4-28
+2026-03-09 18:38:59.590 | MeasurementFunctions.comp_param | CALLED | expected=5, toleranceType=TOL +-, tolerance=5, measured=MEASURED
+2026-03-09 18:38:59.591 | MeasurementFunctions.comp_param | CALLED | expected=0.85, toleranceType=TOL +-, tolerance=0.65, measured=MEASURED
+2026-03-09 18:38:59.592 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:38:59.592 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 18:38:59.592 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:36.334 | MatrixFunctions.CON | CALLED | device=J7-22
+2026-03-09 18:40:36.335 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-22' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:36.338 | MatrixFunctions.CON | CALLED | device=J1-27
+2026-03-09 18:40:36.338 | MatrixFunctions.CON | CALLED | 'J1-27' -> Card=1, Relay=27, action=ON OK
+2026-03-09 18:40:36.338 | MatrixFunctions.CON | CALLED | device=J1-28
+2026-03-09 18:40:36.339 | MatrixFunctions.CON | CALLED | 'J1-28' -> Card=1, Relay=28, action=ON OK
+2026-03-09 18:40:36.339 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:40:36.339 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:40:40.967 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 18:40:40.967 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 18:40:40.968 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:40:40.968 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 18:40:40.968 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:40.971 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:40:40.971 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 18:40:40.974 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:44.952 | MatrixFunctions.CON | CALLED | device=J7-21
+2026-03-09 18:40:44.953 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-21' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:44.954 | MatrixFunctions.CON | CALLED | device=J7-33
+2026-03-09 18:40:44.955 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-33' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:44.956 | MatrixFunctions.CON | CALLED | device=J7-47
+2026-03-09 18:40:44.956 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-47' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:44.958 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:40:44.958 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:40:46.561 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 18:40:46.562 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 18:40:46.562 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:40:46.563 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 18:40:46.563 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:46.565 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:40:46.566 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 18:40:46.566 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:48.544 | MatrixFunctions.CON | CALLED | device=J7-22
+2026-03-09 18:40:48.545 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-22' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:48.547 | MatrixFunctions.CON | CALLED | device=J1-27
+2026-03-09 18:40:48.547 | MatrixFunctions.CON | CALLED | 'J1-27' -> Card=1, Relay=27, action=ON OK
+2026-03-09 18:40:48.547 | MatrixFunctions.CON | CALLED | device=J1-28
+2026-03-09 18:40:48.547 | MatrixFunctions.CON | CALLED | 'J1-28' -> Card=1, Relay=28, action=ON OK
+2026-03-09 18:40:48.548 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:40:48.548 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:40:49.331 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 18:40:49.331 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 18:40:49.332 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:40:49.332 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 18:40:49.332 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:49.335 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:40:49.335 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 18:40:49.335 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:49.755 | MatrixFunctions.CON | CALLED | device=J7-21
+2026-03-09 18:40:49.755 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-21' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:49.757 | MatrixFunctions.CON | CALLED | device=J7-33
+2026-03-09 18:40:49.758 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-33' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:49.759 | MatrixFunctions.CON | CALLED | device=J7-47
+2026-03-09 18:40:49.759 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-47' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:49.761 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:40:49.761 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:40:50.335 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 18:40:50.336 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 18:40:50.336 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:40:50.336 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 18:40:50.336 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:50.338 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:40:50.338 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 18:40:50.339 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:50.757 | MatrixFunctions.CON | CALLED | device=J7-22
+2026-03-09 18:40:50.757 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-22' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:40:50.759 | MatrixFunctions.CON | CALLED | device=J1-27
+2026-03-09 18:40:50.759 | MatrixFunctions.CON | CALLED | 'J1-27' -> Card=1, Relay=27, action=ON OK
+2026-03-09 18:40:50.760 | MatrixFunctions.CON | CALLED | device=J1-28
+2026-03-09 18:40:50.760 | MatrixFunctions.CON | CALLED | 'J1-28' -> Card=1, Relay=28, action=ON OK
+2026-03-09 18:40:50.760 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:40:50.760 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:40:50.963 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 18:40:50.963 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 18:40:50.964 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:40:50.964 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 18:40:50.964 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:48:23.722 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:48:23.722 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:48:25.586 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:48:25.586 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:48:25.586 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 18:48:25.586 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:48:27.603 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 18:48:27.603 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-53, pin2=J2-04
+2026-03-09 18:48:28.811 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.0259113231
+2026-03-09 18:48:28.820 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 18:48:28.820 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-53, pin2=J2-04
+2026-03-09 18:49:22.145 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 18:49:22.146 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-53, pin2=J2-04
+2026-03-09 18:49:23.361 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.998034
+2026-03-09 18:49:23.369 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 18:49:23.369 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-53, pin2=J2-04
+2026-03-09 18:49:24.374 | DmmFunctions.DMM_SETUP | CALLED | mode=R-2-WIRES, range=AUTO-DMM, resolution=MID
+2026-03-09 18:49:24.375 | HardwareManager.SetDmmMode | CALLED | Mode set to 'R-2-WIRES', Range=
+2026-03-09 18:49:24.377 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-25, pin2=J8-C;D
+2026-03-09 18:49:25.384 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=23.9980889
+2026-03-09 18:49:25.390 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-25, pin2=J8-C;D
+2026-03-09 18:49:25.391 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-32, pin2=J8-C;D
+2026-03-09 18:49:26.406 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:26.414 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-32, pin2=J8-C;D
+2026-03-09 18:49:26.415 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J5-07, pin2=J8-C;D
+2026-03-09 18:49:27.429 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:27.438 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J5-07, pin2=J8-C;D
+2026-03-09 18:49:27.439 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J5-93, pin2=J8-C;D
+2026-03-09 18:49:28.442 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:28.452 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J5-93, pin2=J8-C;D
+2026-03-09 18:49:28.454 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J8-C;D, pin2=J2-57
+2026-03-09 18:49:29.467 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:29.474 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-57, pin2=J8-C;D
+2026-03-09 18:49:29.475 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-54, pin2=J8-C;D
+2026-03-09 18:49:30.480 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:30.489 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-54, pin2=J8-C;D
+2026-03-09 18:49:30.491 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-27, pin2=J7-04
+2026-03-09 18:49:31.507 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:31.517 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-27, pin2=J7-04
+2026-03-09 18:49:31.518 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:49:32.522 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:32.533 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:49:32.534 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J2-12
+2026-03-09 18:49:33.536 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:33.544 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J2-12
+2026-03-09 18:49:33.545 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J5-62
+2026-03-09 18:49:34.561 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:34.570 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J5-62
+2026-03-09 18:49:34.570 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J7-27
+2026-03-09 18:49:35.586 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:35.595 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J7-27
+2026-03-09 18:49:35.596 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J2-06
+2026-03-09 18:49:36.612 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:36.621 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J2-08
+2026-03-09 18:49:36.621 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J5-51
+2026-03-09 18:49:37.623 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:37.634 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J5-51
+2026-03-09 18:49:37.635 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J7-28
+2026-03-09 18:49:38.649 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:38.658 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J7-28
+2026-03-09 18:49:38.659 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J2-14
+2026-03-09 18:49:39.665 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:39.675 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J2-14
+2026-03-09 18:49:39.675 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J5-04
+2026-03-09 18:49:40.684 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:40.694 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J5-04
+2026-03-09 18:49:40.694 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J7-30
+2026-03-09 18:49:41.702 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:41.709 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J7-30
+2026-03-09 18:49:41.710 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:49:42.723 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:42.736 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:49:42.737 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:49:43.739 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:43.748 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:49:43.750 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:49:44.763 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:44.768 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 18:49:44.768 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-39, pin2=J2-64
+2026-03-09 18:49:45.772 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:45.776 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-39, pin2=J2-64
+2026-03-09 18:49:45.777 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-46, pin2=J2-65
+2026-03-09 18:49:46.783 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:46.786 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-46, pin2=J2-65
+2026-03-09 18:49:46.787 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-15, pin2=J5-81
+2026-03-09 18:49:47.795 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:47.800 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-15, pin2=J5-81
+2026-03-09 18:49:47.801 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-11, pin2=J5-35
+2026-03-09 18:49:48.810 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:48.818 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-11, pin2=J5-35
+2026-03-09 18:49:48.819 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-12, pin2=J5-36
+2026-03-09 18:49:49.835 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:49.839 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-12, pin2=J5-36
+2026-03-09 18:49:49.840 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-13, pin2=J5-25
+2026-03-09 18:49:50.845 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:50.857 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-13, pin2=J5-25
+2026-03-09 18:49:50.858 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-14, pin2=J5-26
+2026-03-09 18:49:51.871 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:51.879 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-14, pin2=J5-26
+2026-03-09 18:49:51.880 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-15, pin2=J5-16
+2026-03-09 18:49:52.896 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:52.906 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-15, pin2=J5-16
+2026-03-09 18:49:52.907 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-29, pin2=J5-08
+2026-03-09 18:49:53.910 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:53.921 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-29, pin2=J5-08
+2026-03-09 18:49:53.922 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-20, pin2=J4-16
+2026-03-09 18:49:54.935 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 18:49:54.942 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-20, pin2=J4-16
+2026-03-09 18:49:54.943 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 18:49:54.943 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:49:54.946 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:49:54.946 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:49:56.961 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-01, pin2=J3-25
+2026-03-09 18:49:56.962 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-01, pin2=J3-25
+2026-03-09 18:49:57.969 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=9.9E+37
+2026-03-09 18:49:57.977 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-01, pin2=J3-25
+2026-03-09 18:49:57.977 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-01, pin2=J3-25
+2026-03-09 18:49:57.978 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-40, pin2=J6-32
+2026-03-09 18:49:57.978 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J6-40, pin2=J6-32
+2026-03-09 18:49:58.979 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9981742
+2026-03-09 18:49:58.991 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-40, pin2=J6-32
+2026-03-09 18:49:58.991 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J6-40, pin2=J6-32
+2026-03-09 18:49:58.994 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:49:58.994 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:49:58.994 | MatrixFunctions.CON | CALLED | device=J2-24-42
+2026-03-09 18:49:58.995 | MatrixFunctions.CON | CALLED | ERROR: Device 'J2-24-42' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:50:01.000 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-24, pin2=J2-42
+2026-03-09 18:50:01.000 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-24, pin2=J2-42
+2026-03-09 18:50:02.017 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9980826
+2026-03-09 18:50:02.025 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-24, pin2=J2-42
+2026-03-09 18:50:02.025 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-24, pin2=J2-42
+2026-03-09 18:50:02.027 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-33, pin2=J2-50
+2026-03-09 18:50:02.027 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-33, pin2=J2-50
+2026-03-09 18:50:03.032 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9980412
+2026-03-09 18:50:03.042 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-33, pin2=J2-50
+2026-03-09 18:50:03.042 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-33, pin2=J2-50
+2026-03-09 18:50:03.043 | MatrixFunctions.DISCON | CALLED | device=J2-24-42
+2026-03-09 18:50:03.043 | MatrixFunctions.DISCON | CALLED | ERROR: Device 'J2-24-42' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:50:03.046 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:50:03.046 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:50:05.054 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:50:05.055 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:50:06.064 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9979353
+2026-03-09 18:50:06.072 | PowerSupplyFunctions.PS_V_SET | CALLED | voltage=5V
+2026-03-09 18:50:06.072 | PowerSupplyFunctions.PS_V_SET | CALLED | HP channel voltage set to 5V
+2026-03-09 18:50:08.092 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=4.99944873
+2026-03-09 18:50:08.100 | PowerSupplyFunctions.PS_I_SET | CALLED | current=2A
+2026-03-09 18:50:08.100 | PowerSupplyFunctions.PS_I_SET | CALLED | Channel 1 current limit set to 2A
+2026-03-09 18:50:08.101 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE
+2026-03-09 18:50:08.303 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE, result=4.99994850159
+2026-03-09 18:50:08.311 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 18:50:08.311 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 18:50:08.314 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=D2A0, voltage=5V -> 5V
+2026-03-09 18:50:08.316 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = 5V
+2026-03-09 18:50:09.324 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:50:09.325 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:50:10.335 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.044128762
+2026-03-09 18:50:10.344 | AnalogOutputFunctions.AO_SET | CALLED | pin=D2A0, voltage=0V -> 0V
+2026-03-09 18:50:10.345 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = 0V
+2026-03-09 18:50:10.346 | AnalogOutputFunctions.AO_SET | CALLED | pin=D2A0, voltage=-3V -> -3V
+2026-03-09 18:50:10.348 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = -3V
+2026-03-09 18:50:10.348 | AnalogOutputFunctions.AO_SET | CALLED | pin=D2A0, voltage=3V -> 3V
+2026-03-09 18:50:10.350 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = 3V
+2026-03-09 18:50:11.361 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.0849013544
+2026-03-09 18:50:11.370 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=J9-25, voltage=2.5V -> 2.5V
+2026-03-09 18:50:11.373 | HardwareManager.WriteAoVoltage | CALLED | 'J9-25' (Dev1/ao4) = 2.5V
+2026-03-09 18:50:11.373 | AnalogOutputFunctions.DCON_AO_DC | CALLED | channel=D2A0
+2026-03-09 18:50:11.374 | HardwareManager.StopAoChannel | CALLED | Stopped AO channel 'D2A0'
+2026-03-09 18:50:11.374 | AnalogOutputFunctions.DCON_AO_DC | CALLED | channel=J9-25
+2026-03-09 18:50:11.375 | HardwareManager.StopAoChannel | CALLED | Stopped AO channel 'J9-25'
+2026-03-09 18:50:11.378 | AnalogOutputFunctions.CON_AO_AC | CALLED | amplitude=1V -> 1V, frequency=0.1HZ -> 0.1Hz
+2026-03-09 18:50:11.392 | HardwareManager.WriteAoWaveform | CALLED | 'AC_OUT' (Dev1/ao0) AC: 1V @ 0.1Hz, rate=10000
+2026-03-09 18:50:11.394 | AnalogOutputFunctions.DCON_AO_AC | CALLED | channel=AC_OUT
+2026-03-09 18:50:11.395 | HardwareManager.StopAoChannel | CALLED | Stopped AO channel 'AC_OUT'
+2026-03-09 18:50:11.397 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:50:11.397 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:50:13.403 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-05, pin2=J6-17
+2026-03-09 18:50:13.403 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J6-05, pin2=J6-17
+2026-03-09 18:50:14.615 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.0714005455
+2026-03-09 18:50:14.625 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-05, pin2=J6-17
+2026-03-09 18:50:14.625 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J6-05, pin2=J6-17
+2026-03-09 18:50:14.625 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-27, pin2=J6-17
+2026-03-09 18:50:14.625 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J4-27, pin2=J6-17
+2026-03-09 18:50:15.839 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000668394494
+2026-03-09 18:50:15.846 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-27, pin2=J6-17
+2026-03-09 18:50:15.847 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J4-27, pin2=J6-17
+2026-03-09 18:50:15.848 | MeasurementFunctions.tst | CALLED | variable=MEASURED, expectedWithTolerance=
+2026-03-09 18:50:15.851 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-26, pin2=J6-17
+2026-03-09 18:50:15.852 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J4-26, pin2=J6-17
+2026-03-09 18:50:17.069 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000679558744
+2026-03-09 18:50:17.077 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-26, pin2=J6-17
+2026-03-09 18:50:17.077 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J4-26, pin2=J6-17
+2026-03-09 18:50:17.078 | MeasurementFunctions.tst | CALLED | variable=MEASURED, expectedWithTolerance=
+2026-03-09 18:50:17.084 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:50:17.084 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:50:19.086 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-15, pin2=J3-07
+2026-03-09 18:50:19.087 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-15, pin2=J3-07
+2026-03-09 18:50:20.105 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000676719299
+2026-03-09 18:50:20.115 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-15, pin2=J3-07
+2026-03-09 18:50:20.115 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-15, pin2=J3-07
+2026-03-09 18:50:20.117 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-02, pin2=J4-16
+2026-03-09 18:50:20.117 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J4-02, pin2=J4-16
+2026-03-09 18:50:21.120 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000695084332
+2026-03-09 18:50:21.126 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-02, pin2=J4-16
+2026-03-09 18:50:21.126 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J4-02, pin2=J4-16
+2026-03-09 18:50:21.126 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-10, pin2=J6-17
+2026-03-09 18:50:21.126 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J6-10, pin2=J6-17
+2026-03-09 18:50:22.130 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000702633365
+2026-03-09 18:50:22.135 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-10, pin2=J6-17
+2026-03-09 18:50:22.136 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J6-10, pin2=J6-17
+2026-03-09 18:50:22.137 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:50:22.137 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:50:24.155 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-06, pin2=J3-07
+2026-03-09 18:50:24.156 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-06, pin2=J3-07
+2026-03-09 18:50:25.169 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000694126627
+2026-03-09 18:50:25.175 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-06, pin2=J3-07
+2026-03-09 18:50:25.175 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-06, pin2=J3-07
+2026-03-09 18:50:25.177 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-03, pin2=J4-16
+2026-03-09 18:50:25.177 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J4-03, pin2=J4-16
+2026-03-09 18:50:26.185 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000666050949
+2026-03-09 18:50:26.193 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-03, pin2=J4-16
+2026-03-09 18:50:26.193 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J4-03, pin2=J4-16
+2026-03-09 18:50:26.196 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-04, pin2=J6-18
+2026-03-09 18:50:26.196 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J6-04, pin2=J6-18
+2026-03-09 18:50:27.203 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000681954613
+2026-03-09 18:50:27.209 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-04, pin2=J6-18
+2026-03-09 18:50:27.209 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J6-04, pin2=J6-18
+2026-03-09 18:50:27.211 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:50:27.211 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:50:29.226 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-27, pin2=J2-28
+2026-03-09 18:50:29.227 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-27, pin2=J2-28
+2026-03-09 18:50:30.241 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000669628153
+2026-03-09 18:50:30.252 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-27, pin2=J2-28
+2026-03-09 18:50:30.252 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-27, pin2=J2-28
+2026-03-09 18:50:30.253 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-01, pin2=J2-10
+2026-03-09 18:50:30.253 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-01, pin2=J2-10
+2026-03-09 18:50:31.255 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000694987002
+2026-03-09 18:50:31.261 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-01, pin2=J2-10
+2026-03-09 18:50:31.261 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-01, pin2=J2-10
+2026-03-09 18:50:31.262 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-17, pin2=J2-04
+2026-03-09 18:50:31.262 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J2-17, pin2=J2-04
+2026-03-09 18:50:32.267 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000660888951
+2026-03-09 18:50:32.276 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-17, pin2=J2-04
+2026-03-09 18:50:32.276 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J2-17, pin2=J2-04
+2026-03-09 18:50:32.278 | DmmFunctions.DMM_SETUP | CALLED | mode=VAC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:50:32.278 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VAC', Range=
+2026-03-09 18:50:34.291 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-46, pin2=J3-37RET
+2026-03-09 18:50:34.292 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-46, pin2=J3-37RET
+2026-03-09 18:50:35.307 | DmmFunctions.DMM_READ | CALLED | mode=VAC, result=0.000690335698
+2026-03-09 18:50:35.312 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-46, pin2=J3-37RET
+2026-03-09 18:50:35.312 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-46, pin2=J3-37RET
+2026-03-09 18:50:35.313 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-47, pin2=J3-35RET
+2026-03-09 18:50:35.313 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-47, pin2=J3-35RET
+2026-03-09 18:50:36.318 | DmmFunctions.DMM_READ | CALLED | mode=VAC, result=0.33625241
+2026-03-09 18:50:36.326 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-47, pin2=J3-35RET
+2026-03-09 18:50:36.326 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-47, pin2=J3-35RET
+2026-03-09 18:50:36.327 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-48, pin2=J3-36RET
+2026-03-09 18:50:36.328 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-48, pin2=J3-36RET
+2026-03-09 18:50:37.335 | DmmFunctions.DMM_READ | CALLED | mode=VAC, result=2.52251601
+2026-03-09 18:50:37.343 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-48, pin2=J3-36RET
+2026-03-09 18:50:37.344 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-48, pin2=J3-36RET
+2026-03-09 18:50:37.346 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:50:37.346 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:50:37.347 | SystemFunctions.INIT_SLOOP | CALLED |
+2026-03-09 18:50:37.348 | ServoFunctions.SERVO_MUX | CALLED | mux1=MUXS-2 INP, mux2=, mux3=, mux4=
+2026-03-09 18:50:37.350 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=0 -> 0V
+2026-03-09 18:50:37.350 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 18:50:37.352 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.352 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.353 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-28
+2026-03-09 18:50:37.353 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-28
+2026-03-09 18:50:37.354 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=0.4 -> 0.4V
+2026-03-09 18:50:37.354 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 18:50:37.356 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.356 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.356 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.356 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.356 | MeasurementFunctions.tst | CALLED | variable=RESULT-END, expectedWithTolerance=
+2026-03-09 18:50:37.360 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=0.6 -> 0.6V
+2026-03-09 18:50:37.360 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 18:50:37.362 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.362 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.362 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.362 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.363 | MeasurementFunctions.tst | CALLED | variable=RESULT-END, expectedWithTolerance=
+2026-03-09 18:50:37.366 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=-0.4 -> -0.4V
+2026-03-09 18:50:37.367 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 18:50:37.369 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.369 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.370 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.370 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.371 | MeasurementFunctions.tst | CALLED | variable=RESULT-END, expectedWithTolerance=
+2026-03-09 18:50:37.374 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=-0.6 -> -0.6V
+2026-03-09 18:50:37.374 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 18:50:37.376 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.376 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.376 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.377 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J9-15, pin2=J4-16
+2026-03-09 18:50:37.377 | MeasurementFunctions.tst | CALLED | variable=RESULT-END, expectedWithTolerance=
+2026-03-09 18:50:37.380 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=0 -> 0V
+2026-03-09 18:50:37.380 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 18:50:37.383 | AnalogOutputFunctions.DCON_AO_DC | CALLED | channel=for MUXS_2
+2026-03-09 18:50:37.383 | SystemFunctions.INIT_SLOOP | CALLED |
+2026-03-09 18:50:37.385 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 18:50:37.385 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 18:50:37.385 | ScopeFunctions.SCOP_SETUP | CALLED | channel=SCP-CH1, voltageRange=8V, timeBase=100usec, coupling=AC
+2026-03-09 18:50:37.385 | MatrixFunctions.CON_MAT | CALLED | device=SCP-CH1, pin1=J3-65, pin2=J4-28
+2026-03-09 18:50:37.385 | HardwareManager.ParseOutputDevice | CALLED | Unknown device 'SCP-CH1', defaulting to DMM
+2026-03-09 18:50:37.386 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-65, pin2=J4-28
+2026-03-09 18:50:37.787 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 18:50:37.788 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=FREQ, threshold=1V, edge=POSITIVE
+2026-03-09 18:50:37.791 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=VRMS, threshold=1V, edge=POSITIVE
+2026-03-09 18:50:37.791 | MatrixFunctions.DISCON_MAT | CALLED | device=SCP-CH1, pin1=J3-65, pin2=J4-28
+2026-03-09 18:50:37.792 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-65, pin2=J4-28
+2026-03-09 18:50:37.792 | ScopeFunctions.SCOP_SETUP | CALLED | channel=SCP-CH1, voltageRange=40, timeBase=5msec, coupling=1005
+2026-03-09 18:50:37.793 | MatrixFunctions.CON_MAT | CALLED | device=SCP-CH1, pin1=J3-66, pin2=J4-28
+2026-03-09 18:50:37.793 | HardwareManager.ParseOutputDevice | CALLED | Unknown device 'SCP-CH1', defaulting to DMM
+2026-03-09 18:50:37.793 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-66, pin2=J4-28
+2026-03-09 18:50:38.194 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 18:50:38.196 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=FREQ, threshold=1V, edge=POSITIVE
+2026-03-09 18:50:38.397 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 18:50:38.399 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=VTOP, threshold=1V, edge=POSITIVE
+2026-03-09 18:50:38.400 | MatrixFunctions.DISCON_MAT | CALLED | device=SCP-CH1, pin1=J3-66, pin2=J4-28
+2026-03-09 18:50:38.400 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-66, pin2=J4-28
+2026-03-09 18:50:38.400 | MatrixFunctions.CON_MAT | CALLED | device=SCP-CH1, pin1=J3-76, pin2=J4-28
+2026-03-09 18:50:38.401 | HardwareManager.ParseOutputDevice | CALLED | Unknown device 'SCP-CH1', defaulting to DMM
+2026-03-09 18:50:38.401 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-76, pin2=J4-28
+2026-03-09 18:50:38.802 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 18:50:38.802 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=VTOP, threshold=1V, edge=POSITIVE
+2026-03-09 18:50:38.803 | MatrixFunctions.DISCON_MAT | CALLED | device=SCP-CH1, pin1=J3-76, pin2=J4-28
+2026-03-09 18:50:38.803 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-76, pin2=J4-28
+2026-03-09 18:50:38.804 | MatrixFunctions.CON_MAT | CALLED | device=SCP-CH1, pin1=J3-85, pin2=J4-28
+2026-03-09 18:50:38.804 | HardwareManager.ParseOutputDevice | CALLED | Unknown device 'SCP-CH1', defaulting to DMM
+2026-03-09 18:50:38.804 | MatrixFunctions.CON_MAT | CALLED | WARNING: ConnectMatrix failed for pin1=J3-85, pin2=J4-28
+2026-03-09 18:50:39.205 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 18:50:39.205 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=FREQ, threshold=1V, edge=POSITIVE
+2026-03-09 18:50:39.407 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 18:50:39.408 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=VTOP, threshold=1V, edge=POSITIVE
+2026-03-09 18:50:39.409 | MatrixFunctions.DISCON_MAT | CALLED | device=SCP-CH1, pin1=J3-85, pin2=J4-28
+2026-03-09 18:50:39.409 | MatrixFunctions.DISCON_MAT | CALLED | WARNING: DisconnectMatrix failed for pin1=J3-85, pin2=J4-28
+2026-03-09 18:50:39.410 | MeasurementFunctions.comp_param | CALLED | expected=5, toleranceType=TOL +-, tolerance=5, measured=MEASURED
+2026-03-09 18:50:39.410 | MeasurementFunctions.comp_param | CALLED | expected=0.85, toleranceType=TOL +-, tolerance=0.65, measured=MEASURED
+2026-03-09 18:50:39.412 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:50:39.413 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 18:50:39.413 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:22.004 | MatrixFunctions.CON | CALLED | device=J7-22
+2026-03-09 18:58:22.004 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-22' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:22.008 | MatrixFunctions.CON | CALLED | device=J1-27
+2026-03-09 18:58:22.008 | MatrixFunctions.CON | CALLED | 'J1-27' -> Card=1, Relay=27, action=ON OK
+2026-03-09 18:58:22.009 | MatrixFunctions.CON | CALLED | device=J1-28
+2026-03-09 18:58:22.009 | MatrixFunctions.CON | CALLED | 'J1-28' -> Card=1, Relay=28, action=ON OK
+2026-03-09 18:58:22.010 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:58:22.011 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:58:23.438 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 18:58:23.439 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 18:58:23.439 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:58:23.439 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 18:58:23.439 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:23.442 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:58:23.442 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 18:58:23.442 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:26.656 | MatrixFunctions.CON | CALLED | device=J7-21
+2026-03-09 18:58:26.657 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-21' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:26.659 | MatrixFunctions.CON | CALLED | device=J7-33
+2026-03-09 18:58:26.659 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-33' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:26.660 | MatrixFunctions.CON | CALLED | device=J7-47
+2026-03-09 18:58:26.663 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-47' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:26.665 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:58:26.665 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:58:27.966 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 18:58:27.966 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 18:58:27.966 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:58:27.967 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 18:58:27.967 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:27.969 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:58:27.969 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 18:58:27.969 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:30.218 | MatrixFunctions.CON | CALLED | device=J7-22
+2026-03-09 18:58:30.218 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-22' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:30.220 | MatrixFunctions.CON | CALLED | device=J1-27
+2026-03-09 18:58:30.220 | MatrixFunctions.CON | CALLED | 'J1-27' -> Card=1, Relay=27, action=ON OK
+2026-03-09 18:58:30.220 | MatrixFunctions.CON | CALLED | device=J1-28
+2026-03-09 18:58:30.220 | MatrixFunctions.CON | CALLED | 'J1-28' -> Card=1, Relay=28, action=ON OK
+2026-03-09 18:58:30.221 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:58:30.221 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:58:31.349 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 18:58:31.349 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 18:58:31.352 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:58:31.353 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 18:58:31.354 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:31.357 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:58:31.357 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 18:58:31.357 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:32.485 | MatrixFunctions.CON | CALLED | device=J7-21
+2026-03-09 18:58:32.485 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-21' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:32.487 | MatrixFunctions.CON | CALLED | device=J7-33
+2026-03-09 18:58:32.487 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-33' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:32.488 | MatrixFunctions.CON | CALLED | device=J7-47
+2026-03-09 18:58:32.489 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-47' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:32.491 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:58:32.491 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:58:33.141 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 18:58:33.141 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 18:58:33.144 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:58:33.144 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 18:58:33.144 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:33.147 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:58:33.148 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 18:58:33.148 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:34.101 | MatrixFunctions.CON | CALLED | device=J7-22
+2026-03-09 18:58:34.101 | MatrixFunctions.CON | CALLED | ERROR: Device 'J7-22' not found in Config.ini [MATRIX_PINS]
+2026-03-09 18:58:34.103 | MatrixFunctions.CON | CALLED | device=J1-27
+2026-03-09 18:58:34.103 | MatrixFunctions.CON | CALLED | 'J1-27' -> Card=1, Relay=27, action=ON OK
+2026-03-09 18:58:34.103 | MatrixFunctions.CON | CALLED | device=J1-28
+2026-03-09 18:58:34.103 | MatrixFunctions.CON | CALLED | 'J1-28' -> Card=1, Relay=28, action=ON OK
+2026-03-09 18:58:34.104 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 18:58:34.104 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 18:58:34.331 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 18:58:34.331 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 18:58:34.331 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 18:58:34.333 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 18:58:34.333 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 19:00:26.782 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 19:00:26.795 | HardwareManager.EnsureInitialized | CALLED | Config loaded
+2026-03-09 19:00:26.803 | HardwareManager.GetDmm | CALLED | Connected to DMM at 192.168.0.61:45454, IDN=BK Precision,5493C,558H25219,V1.4.47
+2026-03-09 19:00:26.803 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 19:00:28.356 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 19:00:28.360 | HardwareManager.GetPs | CALLED | PS connected at 192.168.0.51:30000, IDN=ITECH Electronics,IT2703,805758036807720010,000.005.001
+2026-03-09 19:00:28.360 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 19:00:28.360 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 19:00:28.362 | HardwareManager.GetMatrix | CALLED | Loaded from C:\Program Files (x86)\OTM\OTM Drivers\MASHA\Config.ini
+2026-03-09 19:00:28.362 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 19:00:30.374 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 19:00:31.585 | DmmFunctions.DMM_READ | CALLED | ERROR: Cannot parse DMM response as double: "GPIB Not Found!;An unknown error occurr"
+2026-03-09 19:00:31.595 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 19:00:35.142 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 19:00:36.353 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9982657
+2026-03-09 19:00:36.367 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-53, pin2=J2-04
+2026-03-09 19:00:37.380 | DmmFunctions.DMM_SETUP | CALLED | mode=R-2-WIRES, range=AUTO-DMM, resolution=MID
+2026-03-09 19:00:37.381 | HardwareManager.SetDmmMode | CALLED | Mode set to 'R-2-WIRES', Range=
+2026-03-09 19:00:37.385 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-25, pin2=J8-C;D
+2026-03-09 19:00:38.391 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=23.9982936
+2026-03-09 19:00:38.401 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-25, pin2=J8-C;D
+2026-03-09 19:00:38.403 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-32, pin2=J8-C;D
+2026-03-09 19:00:39.409 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:39.419 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-32, pin2=J8-C;D
+2026-03-09 19:00:39.419 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J5-07, pin2=J8-C;D
+2026-03-09 19:00:40.431 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:40.439 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J5-07, pin2=J8-C;D
+2026-03-09 19:00:40.440 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J5-93, pin2=J8-C;D
+2026-03-09 19:00:41.453 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:41.464 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J5-93, pin2=J8-C;D
+2026-03-09 19:00:41.465 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J8-C;D, pin2=J2-57
+2026-03-09 19:00:42.474 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:42.482 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-57, pin2=J8-C;D
+2026-03-09 19:00:42.483 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-54, pin2=J8-C;D
+2026-03-09 19:00:43.497 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:43.508 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-54, pin2=J8-C;D
+2026-03-09 19:00:43.509 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-27, pin2=J7-04
+2026-03-09 19:00:44.526 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:44.538 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-27, pin2=J7-04
+2026-03-09 19:00:44.539 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 19:00:45.554 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:45.562 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 19:00:45.563 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J2-12
+2026-03-09 19:00:46.568 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:46.575 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J2-12
+2026-03-09 19:00:46.577 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J5-62
+2026-03-09 19:00:47.578 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:47.589 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J5-62
+2026-03-09 19:00:47.590 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J7-27
+2026-03-09 19:00:48.603 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:48.610 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-15, pin2=J7-27
+2026-03-09 19:00:48.611 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J2-06
+2026-03-09 19:00:49.616 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:49.624 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J2-08
+2026-03-09 19:00:49.626 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J5-51
+2026-03-09 19:00:50.643 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:50.649 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J5-51
+2026-03-09 19:00:50.650 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J7-28
+2026-03-09 19:00:51.656 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:51.666 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-14, pin2=J7-28
+2026-03-09 19:00:51.667 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J2-14
+2026-03-09 19:00:52.671 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:52.678 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J2-14
+2026-03-09 19:00:52.679 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J5-04
+2026-03-09 19:00:53.691 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:53.698 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J5-04
+2026-03-09 19:00:53.700 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J7-30
+2026-03-09 19:00:54.702 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:54.711 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-12, pin2=J7-30
+2026-03-09 19:00:54.711 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 19:00:55.718 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:55.728 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 19:00:55.728 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 19:00:56.735 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:56.742 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 19:00:56.743 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 19:00:57.757 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:57.767 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-28, pin2=J7-18
+2026-03-09 19:00:57.767 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-39, pin2=J2-64
+2026-03-09 19:00:58.769 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:58.776 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-39, pin2=J2-64
+2026-03-09 19:00:58.777 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J1-46, pin2=J2-65
+2026-03-09 19:00:59.785 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:00:59.794 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J1-46, pin2=J2-65
+2026-03-09 19:00:59.795 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-15, pin2=J5-81
+2026-03-09 19:01:00.799 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:01:00.810 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-15, pin2=J5-81
+2026-03-09 19:01:00.811 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-11, pin2=J5-35
+2026-03-09 19:01:01.827 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:01:01.830 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-11, pin2=J5-35
+2026-03-09 19:01:01.830 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-12, pin2=J5-36
+2026-03-09 19:01:02.839 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:01:02.845 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-12, pin2=J5-36
+2026-03-09 19:01:02.846 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-13, pin2=J5-25
+2026-03-09 19:01:03.852 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:01:03.860 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-13, pin2=J5-25
+2026-03-09 19:01:03.861 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-14, pin2=J5-26
+2026-03-09 19:01:04.867 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:01:04.873 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-14, pin2=J5-26
+2026-03-09 19:01:04.874 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-15, pin2=J5-16
+2026-03-09 19:01:05.882 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:01:05.890 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-15, pin2=J5-16
+2026-03-09 19:01:05.893 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-29, pin2=J5-08
+2026-03-09 19:01:06.909 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:01:06.916 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-29, pin2=J5-08
+2026-03-09 19:01:06.920 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-20, pin2=J4-16
+2026-03-09 19:01:07.924 | DmmFunctions.DMM_READ | CALLED | mode=R-2-WIRES, result=9.9E+37
+2026-03-09 19:01:07.933 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-20, pin2=J4-16
+2026-03-09 19:01:07.934 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 19:01:07.935 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 19:01:07.937 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 19:01:07.937 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 19:01:09.942 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-01, pin2=J3-25
+2026-03-09 19:01:10.953 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=9.9E+37
+2026-03-09 19:01:10.963 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-01, pin2=J3-25
+2026-03-09 19:01:10.963 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-40, pin2=J6-32
+2026-03-09 19:01:11.965 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.99812
+2026-03-09 19:01:11.975 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-40, pin2=J6-32
+2026-03-09 19:01:11.977 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 19:01:11.977 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 19:01:11.977 | MatrixFunctions.CON | CALLED | device=J2-24-42
+2026-03-09 19:01:11.977 | MatrixFunctions.CON | CALLED | 'J2-24-42' -> Card=2, Relay=24, action=ON OK
+2026-03-09 19:01:13.987 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-24, pin2=J2-42
+2026-03-09 19:01:14.993 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9982904
+2026-03-09 19:01:15.001 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-24, pin2=J2-42
+2026-03-09 19:01:15.002 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-33, pin2=J2-50
+2026-03-09 19:01:16.004 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9981654
+2026-03-09 19:01:16.015 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-33, pin2=J2-50
+2026-03-09 19:01:16.015 | MatrixFunctions.DISCON | CALLED | device=J2-24-42
+2026-03-09 19:01:16.016 | MatrixFunctions.DISCON | CALLED | 'J2-24-42' -> Card=2, Relay=24, action=OFF OK
+2026-03-09 19:01:16.017 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 19:01:16.018 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 19:01:18.030 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 19:01:18.031 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 19:01:19.046 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=23.9982793
+2026-03-09 19:01:19.053 | PowerSupplyFunctions.PS_V_SET | CALLED | voltage=5V
+2026-03-09 19:01:19.053 | PowerSupplyFunctions.PS_V_SET | CALLED | HP channel voltage set to 5V
+2026-03-09 19:01:21.069 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=4.99926412
+2026-03-09 19:01:21.075 | PowerSupplyFunctions.PS_I_SET | CALLED | current=2A
+2026-03-09 19:01:21.075 | PowerSupplyFunctions.PS_I_SET | CALLED | Channel 1 current limit set to 2A
+2026-03-09 19:01:21.077 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE
+2026-03-09 19:01:21.280 | PowerSupplyFunctions.PS_READ | CALLED | param=VOLTAGE, result=4.9999370575
+2026-03-09 19:01:21.288 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 19:01:21.288 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 19:01:21.290 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=D2A0, voltage=5V -> 5V
+2026-03-09 19:01:21.445 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = 5V
+2026-03-09 19:01:22.457 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 19:01:22.457 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 19:01:23.469 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.0430941218
+2026-03-09 19:01:23.480 | AnalogOutputFunctions.AO_SET | CALLED | pin=D2A0, voltage=0V -> 0V
+2026-03-09 19:01:23.503 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = 0V
+2026-03-09 19:01:23.504 | AnalogOutputFunctions.AO_SET | CALLED | pin=D2A0, voltage=-3V -> -3V
+2026-03-09 19:01:23.506 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = -3V
+2026-03-09 19:01:23.507 | AnalogOutputFunctions.AO_SET | CALLED | pin=D2A0, voltage=3V -> 3V
+2026-03-09 19:01:23.509 | HardwareManager.WriteAoVoltage | CALLED | 'D2A0' (Dev1/ao0) = 3V
+2026-03-09 19:01:24.511 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.0767833766
+2026-03-09 19:01:24.515 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=J9-25, voltage=2.5V -> 2.5V
+2026-03-09 19:01:24.517 | HardwareManager.WriteAoVoltage | CALLED | 'J9-25' (Dev1/ao4) = 2.5V
+2026-03-09 19:01:24.518 | AnalogOutputFunctions.DCON_AO_DC | CALLED | channel=D2A0
+2026-03-09 19:01:24.519 | HardwareManager.StopAoChannel | CALLED | Stopped AO channel 'D2A0'
+2026-03-09 19:01:24.520 | AnalogOutputFunctions.DCON_AO_DC | CALLED | channel=J9-25
+2026-03-09 19:01:24.520 | HardwareManager.StopAoChannel | CALLED | Stopped AO channel 'J9-25'
+2026-03-09 19:01:24.521 | AnalogOutputFunctions.CON_AO_AC | CALLED | amplitude=1V -> 1V, frequency=0.1HZ -> 0.1Hz
+2026-03-09 19:01:24.542 | HardwareManager.WriteAoWaveform | CALLED | 'AC_OUT' (Dev1/ao0) AC: 1V @ 0.1Hz, rate=10000
+2026-03-09 19:01:24.543 | AnalogOutputFunctions.DCON_AO_AC | CALLED | channel=AC_OUT
+2026-03-09 19:01:24.544 | HardwareManager.StopAoChannel | CALLED | Stopped AO channel 'AC_OUT'
+2026-03-09 19:01:24.551 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 19:01:24.551 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 19:01:26.555 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-05, pin2=J6-17
+2026-03-09 19:01:27.763 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.0599424289
+2026-03-09 19:01:27.774 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-05, pin2=J6-17
+2026-03-09 19:01:27.775 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-27, pin2=J6-17
+2026-03-09 19:01:28.981 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000702149248
+2026-03-09 19:01:28.989 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-27, pin2=J6-17
+2026-03-09 19:01:28.990 | MeasurementFunctions.tst | CALLED | variable=MEASURED, expectedWithTolerance=
+2026-03-09 19:01:28.994 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-26, pin2=J6-17
+2026-03-09 19:01:30.201 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000684154724
+2026-03-09 19:01:30.209 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-26, pin2=J6-17
+2026-03-09 19:01:30.209 | MeasurementFunctions.tst | CALLED | variable=MEASURED, expectedWithTolerance=
+2026-03-09 19:01:30.213 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 19:01:30.213 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 19:01:32.226 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-15, pin2=J3-07
+2026-03-09 19:01:33.238 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000691376027
+2026-03-09 19:01:33.248 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-15, pin2=J3-07
+2026-03-09 19:01:33.249 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-02, pin2=J4-16
+2026-03-09 19:01:34.253 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000667572158
+2026-03-09 19:01:34.262 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-02, pin2=J4-16
+2026-03-09 19:01:34.263 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-10, pin2=J6-17
+2026-03-09 19:01:35.267 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000695573177
+2026-03-09 19:01:35.277 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-10, pin2=J6-17
+2026-03-09 19:01:35.279 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 19:01:35.279 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 19:01:37.282 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-06, pin2=J3-07
+2026-03-09 19:01:38.291 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000694591755
+2026-03-09 19:01:38.297 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-06, pin2=J3-07
+2026-03-09 19:01:38.298 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J4-03, pin2=J4-16
+2026-03-09 19:01:39.301 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000702612385
+2026-03-09 19:01:39.309 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J4-03, pin2=J4-16
+2026-03-09 19:01:39.310 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J6-04, pin2=J6-18
+2026-03-09 19:01:40.327 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000695903395
+2026-03-09 19:01:40.335 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J6-04, pin2=J6-18
+2026-03-09 19:01:40.336 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 19:01:40.336 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 19:01:42.349 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-27, pin2=J2-28
+2026-03-09 19:01:43.358 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000698173538
+2026-03-09 19:01:43.368 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-27, pin2=J2-28
+2026-03-09 19:01:43.369 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-01, pin2=J2-10
+2026-03-09 19:01:44.373 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.00070290505
+2026-03-09 19:01:44.382 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-01, pin2=J2-10
+2026-03-09 19:01:44.383 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J2-17, pin2=J2-04
+2026-03-09 19:01:45.402 | DmmFunctions.DMM_READ | CALLED | mode=VDC, result=0.000696544446
+2026-03-09 19:01:45.412 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J2-17, pin2=J2-04
+2026-03-09 19:01:45.414 | DmmFunctions.DMM_SETUP | CALLED | mode=VAC, range=AUTO-DMM, resolution=MID
+2026-03-09 19:01:45.414 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VAC', Range=
+2026-03-09 19:01:47.430 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-46, pin2=J3-37RET
+2026-03-09 19:01:48.441 | DmmFunctions.DMM_READ | CALLED | mode=VAC, result=0.00067469613
+2026-03-09 19:01:48.445 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-46, pin2=J3-37RET
+2026-03-09 19:01:48.446 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-47, pin2=J3-35RET
+2026-03-09 19:01:49.455 | DmmFunctions.DMM_READ | CALLED | mode=VAC, result=0.00197674537
+2026-03-09 19:01:49.461 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-47, pin2=J3-35RET
+2026-03-09 19:01:49.462 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J3-48, pin2=J3-36RET
+2026-03-09 19:01:50.469 | DmmFunctions.DMM_READ | CALLED | mode=VAC, result=0.0029556825
+2026-03-09 19:01:50.475 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J3-48, pin2=J3-36RET
+2026-03-09 19:01:50.478 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 19:01:50.478 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 19:01:50.478 | SystemFunctions.INIT_SLOOP | CALLED |
+2026-03-09 19:01:50.479 | ServoFunctions.SERVO_MUX | CALLED | mux1=MUXS-2 INP, mux2=, mux3=, mux4=
+2026-03-09 19:01:50.480 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=0 -> 0V
+2026-03-09 19:01:50.481 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 19:01:50.483 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 19:01:50.483 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-28
+2026-03-09 19:01:50.484 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=0.4 -> 0.4V
+2026-03-09 19:01:50.484 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 19:01:50.487 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 19:01:50.487 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 19:01:50.488 | MeasurementFunctions.tst | CALLED | variable=RESULT-END, expectedWithTolerance=
+2026-03-09 19:01:50.491 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=0.6 -> 0.6V
+2026-03-09 19:01:50.491 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 19:01:50.493 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 19:01:50.493 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 19:01:50.493 | MeasurementFunctions.tst | CALLED | variable=RESULT-END, expectedWithTolerance=
+2026-03-09 19:01:50.497 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=-0.4 -> -0.4V
+2026-03-09 19:01:50.497 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 19:01:50.500 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 19:01:50.501 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 19:01:50.502 | MeasurementFunctions.tst | CALLED | variable=RESULT-END, expectedWithTolerance=
+2026-03-09 19:01:50.506 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=-0.6 -> -0.6V
+2026-03-09 19:01:50.506 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 19:01:50.508 | MatrixFunctions.CON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 19:01:50.509 | MatrixFunctions.DISCON_MAT | CALLED | device=DMM-1, pin1=J9-15, pin2=J4-16
+2026-03-09 19:01:50.509 | MeasurementFunctions.tst | CALLED | variable=RESULT-END, expectedWithTolerance=
+2026-03-09 19:01:50.513 | AnalogOutputFunctions.CON_AO_DC | CALLED | channel=for MUXS_2, voltage=0 -> 0V
+2026-03-09 19:01:50.514 | AnalogOutputFunctions.CON_AO_DC | CALLED | ERROR: Unknown AO channel 'for MUXS_2'. Add it to [AO_CHANNELS] in Config.ini
+2026-03-09 19:01:50.516 | AnalogOutputFunctions.DCON_AO_DC | CALLED | channel=for MUXS_2
+2026-03-09 19:01:50.517 | SystemFunctions.INIT_SLOOP | CALLED |
+2026-03-09 19:01:50.518 | DmmFunctions.DMM_SETUP | CALLED | mode=VDC, range=AUTO-DMM, resolution=MID
+2026-03-09 19:01:50.518 | HardwareManager.SetDmmMode | CALLED | Mode set to 'VDC', Range=
+2026-03-09 19:01:50.519 | ScopeFunctions.SCOP_SETUP | CALLED | channel=SCP-CH1, voltageRange=8V, timeBase=100usec, coupling=AC
+2026-03-09 19:01:50.519 | MatrixFunctions.CON_MAT | CALLED | device=SCP-CH1, pin1=J3-65, pin2=J4-28
+2026-03-09 19:01:50.519 | HardwareManager.ParseOutputDevice | CALLED | Unknown device 'SCP-CH1', defaulting to DMM
+2026-03-09 19:01:50.920 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 19:01:50.923 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=FREQ, threshold=1V, edge=POSITIVE
+2026-03-09 19:01:50.923 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=VRMS, threshold=1V, edge=POSITIVE
+2026-03-09 19:01:50.923 | MatrixFunctions.DISCON_MAT | CALLED | device=SCP-CH1, pin1=J3-65, pin2=J4-28
+2026-03-09 19:01:50.924 | ScopeFunctions.SCOP_SETUP | CALLED | channel=SCP-CH1, voltageRange=40, timeBase=5msec, coupling=1005
+2026-03-09 19:01:50.924 | MatrixFunctions.CON_MAT | CALLED | device=SCP-CH1, pin1=J3-66, pin2=J4-28
+2026-03-09 19:01:50.924 | HardwareManager.ParseOutputDevice | CALLED | Unknown device 'SCP-CH1', defaulting to DMM
+2026-03-09 19:01:51.325 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 19:01:51.326 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=FREQ, threshold=1V, edge=POSITIVE
+2026-03-09 19:01:51.528 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 19:01:51.528 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=VTOP, threshold=1V, edge=POSITIVE
+2026-03-09 19:01:51.533 | MatrixFunctions.DISCON_MAT | CALLED | device=SCP-CH1, pin1=J3-66, pin2=J4-28
+2026-03-09 19:01:51.534 | MatrixFunctions.CON_MAT | CALLED | device=SCP-CH1, pin1=J3-76, pin2=J4-28
+2026-03-09 19:01:51.534 | HardwareManager.ParseOutputDevice | CALLED | Unknown device 'SCP-CH1', defaulting to DMM
+2026-03-09 19:01:51.935 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 19:01:51.937 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=VTOP, threshold=1V, edge=POSITIVE
+2026-03-09 19:01:51.937 | MatrixFunctions.DISCON_MAT | CALLED | device=SCP-CH1, pin1=J3-76, pin2=J4-28
+2026-03-09 19:01:51.939 | MatrixFunctions.CON_MAT | CALLED | device=SCP-CH1, pin1=J3-85, pin2=J4-28
+2026-03-09 19:01:51.939 | HardwareManager.ParseOutputDevice | CALLED | Unknown device 'SCP-CH1', defaulting to DMM
+2026-03-09 19:01:52.340 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 19:01:52.340 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=FREQ, threshold=1V, edge=POSITIVE
+2026-03-09 19:01:52.542 | MeasurementFunctions.tst | CALLED | variable=rg-TIME, expectedWithTolerance=
+2026-03-09 19:01:52.543 | ScopeFunctions.SCOP_READ | CALLED | channel=SCP-CH1, measureType=VTOP, threshold=1V, edge=POSITIVE
+2026-03-09 19:01:52.543 | MatrixFunctions.DISCON_MAT | CALLED | device=SCP-CH1, pin1=J3-85, pin2=J4-28
+2026-03-09 19:01:52.545 | MeasurementFunctions.comp_param | CALLED | expected=5, toleranceType=TOL +-, tolerance=5, measured=MEASURED
+2026-03-09 19:01:52.545 | MeasurementFunctions.comp_param | CALLED | expected=0.85, toleranceType=TOL +-, tolerance=0.65, measured=MEASURED
+2026-03-09 19:01:52.547 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 19:01:52.547 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 19:01:52.547 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 19:04:05.283 | MatrixFunctions.CON | CALLED | device=J7-22
+2026-03-09 19:04:05.283 | MatrixFunctions.CON | CALLED | 'J7-22' -> Card=7, Relay=22, action=ON OK
+2026-03-09 19:04:05.284 | MatrixFunctions.CON | CALLED | device=J1-27
+2026-03-09 19:04:05.284 | MatrixFunctions.CON | CALLED | 'J1-27' -> Card=1, Relay=27, action=ON OK
+2026-03-09 19:04:05.284 | MatrixFunctions.CON | CALLED | device=J1-28
+2026-03-09 19:04:05.284 | MatrixFunctions.CON | CALLED | 'J1-28' -> Card=1, Relay=28, action=ON OK
+2026-03-09 19:04:05.285 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 19:04:05.285 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 19:04:06.468 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 19:04:06.469 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 19:04:06.469 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 19:04:06.471 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 19:04:06.471 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 19:04:06.475 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 19:04:06.475 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 19:04:06.475 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 19:04:08.118 | MatrixFunctions.CON | CALLED | device=J7-21
+2026-03-09 19:04:08.118 | MatrixFunctions.CON | CALLED | 'J7-21' -> Card=7, Relay=21, action=ON OK
+2026-03-09 19:04:08.118 | MatrixFunctions.CON | CALLED | device=J7-33
+2026-03-09 19:04:08.118 | MatrixFunctions.CON | CALLED | 'J7-33' -> Card=7, Relay=33, action=ON OK
+2026-03-09 19:04:08.119 | MatrixFunctions.CON | CALLED | device=J7-47
+2026-03-09 19:04:08.119 | MatrixFunctions.CON | CALLED | 'J7-47' -> Card=7, Relay=47, action=ON OK
+2026-03-09 19:04:08.120 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 19:04:08.120 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 19:04:08.936 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 19:04:08.936 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 19:04:08.938 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 19:04:08.939 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 19:04:08.939 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 19:04:08.941 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 19:04:08.942 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 19:04:08.942 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 19:04:10.747 | MatrixFunctions.CON | CALLED | device=J7-22
+2026-03-09 19:04:10.748 | MatrixFunctions.CON | CALLED | 'J7-22' -> Card=7, Relay=22, action=ON OK
+2026-03-09 19:04:10.748 | MatrixFunctions.CON | CALLED | device=J1-27
+2026-03-09 19:04:10.748 | MatrixFunctions.CON | CALLED | 'J1-27' -> Card=1, Relay=27, action=ON OK
+2026-03-09 19:04:10.749 | MatrixFunctions.CON | CALLED | device=J1-28
+2026-03-09 19:04:10.749 | MatrixFunctions.CON | CALLED | 'J1-28' -> Card=1, Relay=28, action=ON OK
+2026-03-09 19:04:10.749 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 19:04:10.749 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 19:04:11.752 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 19:04:11.753 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 19:04:11.753 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 19:04:11.755 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 19:04:11.755 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 19:04:11.758 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 19:04:11.759 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 19:04:11.759 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 19:04:13.667 | MatrixFunctions.CON | CALLED | device=J7-21
+2026-03-09 19:04:13.667 | MatrixFunctions.CON | CALLED | 'J7-21' -> Card=7, Relay=21, action=ON OK
+2026-03-09 19:04:13.668 | MatrixFunctions.CON | CALLED | device=J7-33
+2026-03-09 19:04:13.668 | MatrixFunctions.CON | CALLED | 'J7-33' -> Card=7, Relay=33, action=ON OK
+2026-03-09 19:04:13.668 | MatrixFunctions.CON | CALLED | device=J7-47
+2026-03-09 19:04:13.668 | MatrixFunctions.CON | CALLED | 'J7-47' -> Card=7, Relay=47, action=ON OK
+2026-03-09 19:04:13.669 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 19:04:13.669 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 19:04:14.631 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 19:04:14.631 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 19:04:14.632 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 19:04:14.633 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 19:04:14.633 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 19:04:14.635 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 19:04:14.636 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-09 19:04:14.636 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-09 19:04:16.418 | MatrixFunctions.CON | CALLED | device=J7-22
+2026-03-09 19:04:16.418 | MatrixFunctions.CON | CALLED | 'J7-22' -> Card=7, Relay=22, action=ON OK
+2026-03-09 19:04:16.418 | MatrixFunctions.CON | CALLED | device=J1-27
+2026-03-09 19:04:16.419 | MatrixFunctions.CON | CALLED | 'J1-27' -> Card=1, Relay=27, action=ON OK
+2026-03-09 19:04:16.419 | MatrixFunctions.CON | CALLED | device=J1-28
+2026-03-09 19:04:16.419 | MatrixFunctions.CON | CALLED | 'J1-28' -> Card=1, Relay=28, action=ON OK
+2026-03-09 19:04:16.420 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-09 19:04:16.420 | PowerSupplyFunctions.CON_PS_HP | CALLED | HP channel 1 ON at 24V, 4A limit
+2026-03-09 19:04:17.197 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-09 19:04:17.197 | PowerSupplyFunctions.DCON_PS_HP | CALLED | Channel 1 output OFF
+2026-03-09 19:04:17.198 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-09 19:04:17.198 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-09 19:04:17.198 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]

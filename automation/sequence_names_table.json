@@ -1,0 +1,467 @@
+[
+  {
+    "seq": 10,
+    "name_visual": "POWER OFF",
+    "name_reversed": "FFO REWOP"
+  },
+  {
+    "seq": 19,
+    "name_visual": "הלעפה קספמ\u0013",
+    "name_reversed": "\u0013מפסק הפעלה"
+  },
+  {
+    "seq": 20,
+    "name_visual": "תוחילומ\u0014",
+    "name_reversed": "\u0014מוליחות"
+  },
+  {
+    "seq": 21,
+    "name_visual": "+5V קפס\u0015",
+    "name_reversed": "\u0015ספק V5+"
+  },
+  {
+    "seq": 22,
+    "name_visual": "+8.6V קפס\u0016",
+    "name_reversed": "\u0016ספק V6.8+"
+  },
+  {
+    "seq": 23,
+    "name_visual": "D/Aהמ סוחי יחתמ\u0017",
+    "name_reversed": "\u0017מתחי יחוס מהA/D"
+  },
+  {
+    "seq": 24,
+    "name_visual": "CPU2 תוקיספ\u0018",
+    "name_reversed": "\u0018פסיקות 2UPC"
+  },
+  {
+    "seq": 25,
+    "name_visual": "+15V קפס\u0019",
+    "name_reversed": "\u0019ספק V51+"
+  },
+  {
+    "seq": 26,
+    "name_visual": "-15V קפס\u001a",
+    "name_reversed": "\u001aספק V51-"
+  },
+  {
+    "seq": 27,
+    "name_visual": "CENTRAL קפס\u001b",
+    "name_reversed": "\u001bספק LARTNEC"
+  },
+  {
+    "seq": 30,
+    "name_visual": "CPU2 הרקב",
+    "name_reversed": "בקרה 2UPC"
+  },
+  {
+    "seq": 31,
+    "name_visual": "SCU תרושקת ץורע",
+    "name_reversed": "ערוץ תקשורת UCS"
+  },
+  {
+    "seq": 32,
+    "name_visual": "CPU1 הרקב",
+    "name_reversed": "בקרה 1UPC"
+  },
+  {
+    "seq": 34,
+    "name_visual": "I/O-2 'נכ 'קסיד\"",
+    "name_reversed": "\"דיסק' כנ' 2-O/I"
+  },
+  {
+    "seq": 35,
+    "name_visual": "I/O-1 'נכ 'קסיד#",
+    "name_reversed": "#דיסק' כנ' 1-O/I"
+  },
+  {
+    "seq": 36,
+    "name_visual": "תירונ תקידב$",
+    "name_reversed": "$בדיקת נורית"
+  },
+  {
+    "seq": 37,
+    "name_visual": "דקפמ תנווכ 'שקת%",
+    "name_reversed": "%תקש' כוונת מפקד"
+  },
+  {
+    "seq": 38,
+    "name_visual": "א''על FIFO 'שקת&",
+    "name_reversed": "&תקש' OFIF לע''א"
+  },
+  {
+    "seq": 39,
+    "name_visual": "I/O-INT תואיצי'",
+    "name_reversed": "'יציאות TNI-O/I"
+  },
+  {
+    "seq": 40,
+    "name_visual": "D/A'טרכמ תואיצי(",
+    "name_reversed": "(יציאות מכרט'A/D"
+  },
+  {
+    "seq": 42,
+    "name_visual": "D/A סיטרכ BIT*",
+    "name_reversed": "*TIB כרטיס A/D"
+  },
+  {
+    "seq": 44,
+    "name_visual": "CPU1 - תוקיספ,",
+    "name_reversed": ",פסיקות - 1UPC"
+  },
+  {
+    "seq": 46,
+    "name_visual": "A/D-ל DC תוסינכ.",
+    "name_reversed": ".כניסות CD ל-D/A"
+  },
+  {
+    "seq": 48,
+    "name_visual": "םירבלוזר תקידב0",
+    "name_reversed": "0בדיקת רזולברים"
+  },
+  {
+    "seq": 50,
+    "name_visual": "ורי'ג 'בגה 'סמת2",
+    "name_reversed": "2תמס' הגב' ג'ירו"
+  },
+  {
+    "seq": 51,
+    "name_visual": "'ג בוצי 'רמ 'המ3",
+    "name_reversed": "3מה' מר' יצוב ג'"
+  },
+  {
+    "seq": 53,
+    "name_visual": "הבגה חכ בצמ 'גש4",
+    "name_reversed": "4שג' מצב כח הגבה"
+  },
+  {
+    "seq": 55,
+    "name_visual": "דיצ בוצי'רמ 'המ7",
+    "name_reversed": "7מה' מר'יצוב ציד"
+  },
+  {
+    "seq": 57,
+    "name_visual": "דודיצ ור'ג 'סמת9",
+    "name_reversed": "9תמס' ג'רו צידוד"
+  },
+  {
+    "seq": 57,
+    "name_visual": "",
+    "name_reversed": ""
+  },
+  {
+    "seq": 58,
+    "name_visual": "רז רבגמב ההבגה:",
+    "name_reversed": ":הגבהה במגבר זר"
+  },
+  {
+    "seq": 60,
+    "name_visual": "םרז רבגמב דודיצ<",
+    "name_reversed": "<צידוד במגבר זרם"
+  },
+  {
+    "seq": 64,
+    "name_visual": "I/O-1 תואיצי@",
+    "name_reversed": "@יציאות 1-O/I"
+  },
+  {
+    "seq": 65,
+    "name_visual": "I/O-2  תואיציA",
+    "name_reversed": "Aיציאות  2-O/I"
+  },
+  {
+    "seq": 66,
+    "name_visual": "הארמ וכט ץורעB",
+    "name_reversed": "Bערוץ טכו מראה"
+  },
+  {
+    "seq": 67,
+    "name_visual": "D/Aהמ 10V תקידבC",
+    "name_reversed": "Cבדיקת V01 מהA/D"
+  },
+  {
+    "seq": 68,
+    "name_visual": "A/Dמ סוחיי יחתמD",
+    "name_reversed": "Dמתחי ייחוס מD/A"
+  },
+  {
+    "seq": 69,
+    "name_visual": "ורי'ג 'פסא יחתמE",
+    "name_reversed": "Eמתחי אספ' ג'ירו"
+  },
+  {
+    "seq": 70,
+    "name_visual": "ר'ג 'סא חתמ 'תהF",
+    "name_reversed": "Fהת' מתח אס' ג'ר"
+  },
+  {
+    "seq": 71,
+    "name_visual": "GAL-B תרושקתG",
+    "name_reversed": "Gתקשורת B-LAG"
+  },
+  {
+    "seq": 72,
+    "name_visual": "CPU2 - ךיראתH",
+    "name_reversed": "Hתאריך - 2UPC"
+  },
+  {
+    "seq": 74,
+    "name_visual": "ורי'ג סוחי 'פמטJ",
+    "name_reversed": "Jטמפ' יחוס ג'ירו"
+  },
+  {
+    "seq": 75,
+    "name_visual": "ורי'ג יטרקסידK",
+    "name_reversed": "Kדיסקרטי ג'ירו"
+  },
+  {
+    "seq": 76,
+    "name_visual": "ורי'ג ההבגה 'מדL",
+    "name_reversed": "Lדמ' הגבהה ג'ירו"
+  },
+  {
+    "seq": 77,
+    "name_visual": "ורי'ג דודיצ 'מדM",
+    "name_reversed": "Mדמ' צידוד ג'ירו"
+  },
+  {
+    "seq": 78,
+    "name_visual": "ורי'ג ההבגה BITN",
+    "name_reversed": "NTIB הגבהה ג'ירו"
+  },
+  {
+    "seq": 79,
+    "name_visual": "ורי'ג דודיצ BITO",
+    "name_reversed": "OTIB צידוד ג'ירו"
+  },
+  {
+    "seq": 80,
+    "name_visual": "ורי'ג 'דיצ 'סמתP",
+    "name_reversed": "Pתמס' ציד' ג'ירו"
+  },
+  {
+    "seq": 81,
+    "name_visual": "ורי'ג 'פמט ןשיחQ",
+    "name_reversed": "Qחישן טמפ' ג'ירו"
+  },
+  {
+    "seq": 82,
+    "name_visual": "ההבגה 'רמ ורי'גR",
+    "name_reversed": "Rג'ירו מר' הגבהה"
+  },
+  {
+    "seq": 83,
+    "name_visual": "דודיצ ורי'ג 'נכS",
+    "name_reversed": "Sכנ' ג'ירו צידוד"
+  },
+  {
+    "seq": 84,
+    "name_visual": "ההבגהב תויציT",
+    "name_reversed": "Tיציות בהגבהה"
+  },
+  {
+    "seq": 85,
+    "name_visual": "ההבגה 'חס סופיאU",
+    "name_reversed": "Uאיפוס סח' הגבהה"
+  },
+  {
+    "seq": 86,
+    "name_visual": "ההבגהב ידגנ טסהV",
+    "name_reversed": "Vהסט נגדי בהגבהה"
+  },
+  {
+    "seq": 87,
+    "name_visual": "הבגה חכ 'פמ 'המW",
+    "name_reversed": "Wמה' מפ' כח הגבה"
+  },
+  {
+    "seq": 88,
+    "name_visual": "בגה בוצי'פמ 'המX",
+    "name_reversed": "Xמה' מפ'יצוב הגב"
+  },
+  {
+    "seq": 91,
+    "name_visual": "ההבגה 'רכ 'קסיד[",
+    "name_reversed": "[דיסק' כר' הגבהה"
+  },
+  {
+    "seq": 92,
+    "name_visual": "דודיצ 'חס סופיא\\",
+    "name_reversed": "\\איפוס סח' צידוד"
+  },
+  {
+    "seq": 93,
+    "name_visual": "דודיצב תויצי]",
+    "name_reversed": "]יציות בצידוד"
+  },
+  {
+    "seq": 94,
+    "name_visual": "דיצ 'צי 'פמ 'המ^",
+    "name_reversed": "^מה' מפ' יצ' ציד"
+  },
+  {
+    "seq": 95,
+    "name_visual": "'דיצ חכ 'פמ 'המ_",
+    "name_reversed": "_מה' מפ' כח ציד'"
+  },
+  {
+    "seq": 96,
+    "name_visual": "דודיצ ידגנ טסיה`",
+    "name_reversed": "`היסט נגדי צידוד"
+  },
+  {
+    "seq": 98,
+    "name_visual": "דודיצב רבלוזרb",
+    "name_reversed": "bרזולבר בצידוד"
+  },
+  {
+    "seq": 99,
+    "name_visual": "דודיצ 'רכ 'קסידc",
+    "name_reversed": "cדיסק' כר' צידוד"
+  },
+  {
+    "seq": 100,
+    "name_visual": "םרז רבגמ טרקסידd",
+    "name_reversed": "dדיסקרט מגבר זרם"
+  },
+  {
+    "seq": 101,
+    "name_visual": "CPU2 'טרכ 'קסידe",
+    "name_reversed": "eדיסק' כרט' 2UPC"
+  },
+  {
+    "seq": 102,
+    "name_visual": "הללוס תקידבf",
+    "name_reversed": "fבדיקת סוללה"
+  },
+  {
+    "seq": 103,
+    "name_visual": "DAC7 וק תקידבg",
+    "name_reversed": "gבדיקת קו 7CAD"
+  },
+  {
+    "seq": 108,
+    "name_visual": "A/D 'רכל AC 'נכl",
+    "name_reversed": "lכנ' CA לכר' D/A"
+  },
+  {
+    "seq": 110,
+    "name_visual": "I/O-1 תוסינכn",
+    "name_reversed": "nכניסות 1-O/I"
+  },
+  {
+    "seq": 111,
+    "name_visual": "CPU2: RAM ןורכזo",
+    "name_reversed": "oזכרון MAR :2UPC"
+  },
+  {
+    "seq": 112,
+    "name_visual": "CPU2: PROMןורכזp",
+    "name_reversed": "pזכרוןMORP :2UPC"
+  },
+  {
+    "seq": 113,
+    "name_visual": "CPU2:EEPROM'רכזq",
+    "name_reversed": "qזכר'MORPEE:2UPC"
+  },
+  {
+    "seq": 114,
+    "name_visual": "CPU2: WATCHDOGr",
+    "name_reversed": "rGODHCTAW :2UPC"
+  },
+  {
+    "seq": 115,
+    "name_visual": "CPU2 תוקיספ רקבs",
+    "name_reversed": "sבקר פסיקות 2UPC"
+  },
+  {
+    "seq": 116,
+    "name_visual": "CPU2 - דנתמt",
+    "name_reversed": "tמתנד - 2UPC"
+  },
+  {
+    "seq": 117,
+    "name_visual": "CPU2: RTCu",
+    "name_reversed": "uCTR :2UPC"
+  },
+  {
+    "seq": 118,
+    "name_visual": "CPU1: RAM ןורכזv",
+    "name_reversed": "vזכרון MAR :1UPC"
+  },
+  {
+    "seq": 119,
+    "name_visual": "CPU1: PROMןורכזw",
+    "name_reversed": "wזכרוןMORP :1UPC"
+  },
+  {
+    "seq": 120,
+    "name_visual": "PU1: EEPROM'רכזx",
+    "name_reversed": "xזכר'MORPEE :1UP"
+  },
+  {
+    "seq": 121,
+    "name_visual": "CPU1: WATCHDOGy",
+    "name_reversed": "yGODHCTAW :1UPC"
+  },
+  {
+    "seq": 122,
+    "name_visual": "CPU1 תוקיספ רקבz",
+    "name_reversed": "zבקר פסיקות 1UPC"
+  },
+  {
+    "seq": 123,
+    "name_visual": "CPU1 - דנתמ{",
+    "name_reversed": "{מתנד - 1UPC"
+  },
+  {
+    "seq": 124,
+    "name_visual": "CPU1: RTC|",
+    "name_reversed": "|CTR :1UPC"
+  },
+  {
+    "seq": 125,
+    "name_visual": "SDLCתרושקת ץורע}",
+    "name_reversed": "}ערוץ תקשורתCLDS"
+  },
+  {
+    "seq": 126,
+    "name_visual": "CPU1:DSPל לוחתא~",
+    "name_reversed": "~אתחול לPSD:1UPC"
+  },
+  {
+    "seq": 541,
+    "name_visual": "הארמ ורי'ג גוח6",
+    "name_reversed": "6חוג ג'ירו מראה"
+  },
+  {
+    "seq": 561,
+    "name_visual": "דיצ חכ בצמ 'גש8",
+    "name_reversed": "8שג' מצב כח ציד"
+  },
+  {
+    "seq": 892,
+    "name_visual": "הארמ ורי'ג גוחY",
+    "name_reversed": "Yחוג ג'ירו מראה"
+  },
+  {
+    "seq": 903,
+    "name_visual": "הארמ ורי'ג גוחZ",
+    "name_reversed": "Zחוג ג'ירו מראה"
+  },
+  {
+    "seq": 972,
+    "name_visual": "דיצ חכ בצמ 'גשa",
+    "name_reversed": "aשג' מצב כח ציד"
+  },
+  {
+    "seq": 1043,
+    "name_visual": "דיצ חכ בצמ 'גשh",
+    "name_reversed": "hשג' מצב כח ציד"
+  },
+  {
+    "seq": 2926,
+    "name_visual": "VAC 400ZH קפס",
+    "name_reversed": "ספק HZ004 CAV"
+  }
+]

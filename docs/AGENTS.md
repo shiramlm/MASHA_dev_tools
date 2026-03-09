@@ -49,16 +49,19 @@ Insert tests into the OTM Access database from parsed JSON recipes.
 ---
 
 ### `/analyze-report`
-Analyze OTM test report PDFs and identify issues in test sequences.
+Analyze OTM test report PDFs and MASHA log files to identify issues in test sequences.
 
 ```
-/analyze-report OTM_REPORTS/9_3_26/report.pdf
+/analyze-report OTM_REPORTS/8_3_26/                    # Folder with PDFs + logs
+/analyze-report OTM_REPORTS/8_3_26/report.pdf          # Single PDF
+/analyze-report OTM_REPORTS/8_3_26/MASHA_2026-03-08.log  # Single log
 ```
 
-- Runs `automation/analyze_otm_report.py` on the PDF
-- Detects: Config.ini errors, overflow values, value anomalies, pin format issues, tolerance problems
+- Runs `automation/analyze_otm_report.py` on PDFs and/or logs
+- **PDF analysis**: Config.ini errors, overflow values, value anomalies, pin format issues, tolerances
+- **Log analysis**: Function call counts, unique errors, matrix failures, timing gaps, DMM reading stats, AO resource conflicts
 - Cross-references with JSON recipes and tolerance_mapping.json
-- Classifies issues: hardware / config / recipe / wrapper code
+- Classifies issues: hardware / config / recipe / wrapper code / timing / resource conflicts
 
 ---
 
@@ -67,14 +70,16 @@ Analyze OTM test report PDFs and identify issues in test sequences.
 Standalone scripts in `automation/` that can be run directly from terminal.
 
 ### `analyze_otm_report.py`
-OTM report PDF analyzer.
+OTM report PDF + MASHA log analyzer.
 
 ```bash
-python automation/analyze_otm_report.py <report.pdf>           # Basic analysis
-python automation/analyze_otm_report.py <report.pdf> -v         # Verbose (all measurements)
-python automation/analyze_otm_report.py <report.pdf> -c         # Compare with JSON recipes
-python automation/analyze_otm_report.py <report.pdf> -t 69      # Filter to specific test
-python automation/analyze_otm_report.py <report.pdf> --json     # JSON output
+python automation/analyze_otm_report.py <report.pdf>                      # PDF analysis
+python automation/analyze_otm_report.py <report.pdf> -v                   # Verbose (all measurements)
+python automation/analyze_otm_report.py <report.pdf> -c                   # Compare with JSON recipes
+python automation/analyze_otm_report.py <report.pdf> -t 69                # Filter to specific test
+python automation/analyze_otm_report.py <report.pdf> --json               # JSON output
+python automation/analyze_otm_report.py <report.pdf> --log <file.log>     # PDF + log combined
+python automation/analyze_otm_report.py --log <file.log>                  # Log-only analysis
 
 # Batch all PDFs in a folder:
 for f in OTM_REPORTS/folder/*.pdf; do python automation/analyze_otm_report.py "$f" -v; done
