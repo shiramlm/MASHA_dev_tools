@@ -53,17 +53,24 @@ python automation/create_otm_test.py 31 --force       # Delete + recreate
 python automation/create_otm_test.py 31 --dry-run     # Preview without inserting
 ```
 
-### Current DB State (8 tests inserted)
-| Test | # | Steps | Remark |
-|------|---|-------|--------|
-| 19_Power Switch | 19 | 22 | Power Switch |
-| 20_Conductivity | 20 | 93 | Conductivity |
-| 21_+5V Power Supply | 21 | 10 | +5V Power Supply |
-| 22_+8.6V Power Supply | 22 | 12 | +8.6V Power Supply |
-| 23_D/A Reference Voltages | 23 | 23 | D/A Reference Voltages |
-| ITECH2700 | - | - | PS driver test |
-| DMM | - | - | DMM driver test |
-| **DEMO** | **900** | **13** | **PS + DMM hardware validation (NEVER modify)** |
+### Current DB State (2026-03-14) — 11 automated + 4 manual
+| Test | # | Steps | Category |
+|------|---|-------|----------|
+| 17_Partial Test | 17 | 1 | No-op (set variable, disabled) |
+| 18_Reset | 18 | 1 | Single RESET |
+| 28_ELBIT Sequential Programming | 28 | 16 | Firmware burn (CON, screens, run, cleanup) |
+| 33_Program CPU ELOP | 33 | 16 | Firmware burn (ELOP) |
+| 36_LED Test | 36 | 15 | Power, delays, LED checks |
+| 45_Initialization | 45 | 49 | A/D stability loop + flow control |
+| 61_Program CPU ELBIT | 61 | 16 | Firmware burn (ELBIT) |
+| 62_Program CPU ELOP | 62 | 16 | Firmware burn (ELOP) |
+| 63_Exit from Voltage | 63 | 13 | ON/OFF switch, LED checks |
+| 69_Gyro Supply Voltages | 69 | 54 | Scope measurements (awaiting hardware) |
+| 109_Absolute | 109 | 8 | Math (verified working) |
+| ITECH2700 | - | - | PS driver test (manual) |
+| DMM | - | - | DMM driver test (manual) |
+| SCOPE | - | - | Scope driver test (manual) |
+| RELAY | - | - | Relay driver test (manual) |
 
 ### DEMO Test (#900) - Hardware Validation
 A hand-crafted test for validating Power Supply and DMM wrapper functions.
@@ -92,7 +99,7 @@ python automation/create_otm_test.py 900 --dry-run    # Preview DEMO
 Tests are named `{number}_{EnglishName}` from `all_sequence_names_en.json`.
 Falls back to `test_purpose` from JSON recipe, then `TEST_{number}`.
 
-### Remaining: 137 tests (out of 142)
+### Remaining: ~131 tests (out of 142) + DEMO (#900) needs recreation
 To insert all remaining:
 ```
 python automation/create_otm_test.py --all --force
@@ -102,6 +109,8 @@ python automation/create_otm_test.py --all --force
 - **NEVER modify DEMO (#900)** — reference test, ground truth for field values
 - Use `--force` only when recreating (deletes + reinserts)
 - Always verify against DEMO: `python automation/dump_otm_test.py 900 --db ..._.data --full`
+- **Driver DLLs are pre-built binaries** — NEVER rebuild or modify them
+- **Verify Config.ini pins** for each new test and notify user to update target machine
 
 ### StepVariablesOut Format (DMM_READ Output Variables)
 OTM output variables for DMM_READ require specific field values for criteria (≤X≤) to work correctly.
@@ -125,12 +134,51 @@ Learned from reference test (TestId=22, manually created in OTM):
 In TXT files, `remark` lines carry signal names (e.g., "GND 5V", "TXDA_2").
 The script propagates them to DMM_READ output DisplayName:
 
-1. `remark` text stored in `remark_buffer`
+1. `remark` text stored in `remark_buffer` (via `_clean_remark()`)
 2. Buffer drains at next CON_MAT → sets `DiagnosticRemark` on that step
 3. `last_signal_remark` persists the remark across steps
 4. DMM_READ inherits `last_signal_remark` as its `effective_remark`
 5. `effective_remark` → `DisplayName` in StepVariablesOut (output caption visible in OTM)
 6. If no remark exists (first few DMM_READs in some tests), falls back to "dmm_read"
+
+### DiagnosticRemark Cleaning (`_clean_remark()`)
+Raw TXT remarks are cleaned before use as DiagnosticRemark:
+- Strips `***`, `---`, `===` separator characters
+- Removes `"` double-quote characters
+- Translates known Hebrew phrases to English (Hebrew → `???` in PowerShell)
+- Strips any remaining Hebrew characters
+- Multiple remarks joined with `, ` separator
+
+### Step Type Handling (create_otm_test.py)
+| TXT function | OTM mapping | Notes |
+|---|---|---|
+| `screen N \|IN KEY` | `InfoMessage` (SystemSteps) | Operator prompt, decoded from legacy .S files |
+| `screen N \|Y/N` | `InfoMessage` | Yes/No operator question |
+| `screen N \|NO STOP` | (skipped) | Status display, no operator action |
+| `delay` | `SystemSteps.Wait()` | SEC→seconds, MIL→milliseconds |
+| `calculate` | `Math.Add/Sub/Mul/Div` | SystemSteps built-in |
+| `run` | `SerialFunctions.run()` | Firmware download via RS232 (wrapper DLL, NOT otm_flow) |
+| `call` | `InfoMessage` | Legacy subroutine call notation |
+| `set` | `InfoMessage` (disabled) | Legacy variable assignment |
+| `test` | (skipped) | OTM handles test boundaries |
+| `remark` | DiagnosticRemark | Accumulated in buffer, cleaned, attached to next step |
+| `test_end` | (skipped) | Not needed in OTM |
+| `dummy` | (skipped) | No-op |
+
+### Screen Messages (decoded from legacy .S files)
+| Screen | Caption | Body |
+|--------|---------|------|
+| 40 | Switch to OFF | Move front panel switch to OFF position |
+| 41 | Switch to ON | Move front panel switch to ON position |
+| 42 | LED check ON | Is the LED next to the switch lit? Y/N |
+| 43 | LED check OFF | Is the LED next to the switch off? Y/N |
+| 44 | UUT switch OFF | Move UUT power switch to OFF (upper position) |
+| 49 | UUT switch ON | Move UUT power switch to ON (lower position) |
+| 50 | status display | Test in progress... Please wait. |
+| 81 | Burn ~270s | After pressing key, firmware burn will take ~270 seconds |
+| 82 | Burn ~110s | After pressing key, firmware burn will take ~110 seconds |
+| 83 | Burn ~270s | After pressing key, firmware burn will take ~270 seconds |
+| 84 | Burn ~30s | After pressing key, firmware burn will take ~30 seconds |
 
 ## Data Pipeline & Criteria Flow
 

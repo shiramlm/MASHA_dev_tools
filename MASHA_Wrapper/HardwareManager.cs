@@ -283,6 +283,7 @@ namespace MASHA_Wrapper
                             int port = int.Parse(GetRequiredParam(_scopeConfig, "Port", "SCOPE"));
                             int timeout = int.Parse(GetRequiredParam(_scopeConfig, "Timeout", "SCOPE"));
                             _scope = new BK2565_SCOPE_Driver.BK2565B_Driver(ip, port, timeout);
+                            _scope.Open();
                             string idn = _scope.Identify();
                             MashaLogger.Log("HardwareManager", "GetScope", $"Connected to scope at {ip}:{port}, IDN={idn}");
                             _scope.Reset();

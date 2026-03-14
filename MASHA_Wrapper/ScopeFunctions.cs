@@ -77,27 +77,27 @@ namespace MASHA_Wrapper
                         result = scope.MeasureFrequency(ch);
                         break;
                     case "PWID":
-                        result = scope.MeasurePulseWidth(ch);
+                        result = scope.MeasurePulseWidthPOS(ch, 0);
                         break;
                     case "NWID":
-                        result = scope.MeasureNegWidth(ch);
+                        result = scope.MeasurePulseWidthNEG(ch, 0);
                         break;
                     case "TIME":
                     case "PER":
-                        result = scope.MeasurePeriod(ch);
+                        result = scope.MeasurePeriod(ch, "PER");
                         break;
                     case "DUTY":
-                        result = scope.MeasureDutyCycle(ch);
+                        result = scope.MeasureDUTYPOS(ch, 0);
                         break;
                     case "VTOP":
-                        result = scope.MeasureVtop(ch);
+                        result = scope.MeasureVTOP(ch, 0);
                         break;
                     case "VBASE":
-                        result = scope.MeasureVbase(ch);
+                        result = scope.MeasureVBASE(ch, 0);
                         break;
                     case "VRMS":
                     case "RMS":
-                        result = scope.MeasureVrms(ch);
+                        result = scope.MeasureVRMS(ch);
                         break;
                     default:
                         MashaLogger.Log("ScopeFunctions", "SCOP_READ", $"Unknown measureType '{measureType}', using frequency");
@@ -136,19 +136,20 @@ namespace MASHA_Wrapper
                 if (!string.IsNullOrWhiteSpace(channel))
                     ch = ParseChannel(channel);
 
-                // Set trigger source
-                scope.SetTriggerSource(ch);
+                // Set trigger source (raw SCPI - not in driver API)
+                scope.Write($"TRIGger:SLOPe:SOURce C{ch}");
 
                 // Set trigger level
                 if (!string.IsNullOrWhiteSpace(triggerLevel))
                 {
                     double level = ParseVoltage(triggerLevel);
-                    scope.SetTriggerLevel(level);
+                    string levelStr = level.ToString("E6", System.Globalization.CultureInfo.InvariantCulture);
+                    scope.Write($"TRIGger:SLOPe:LEVel {levelStr}");
                 }
 
-                // Set trigger slope
+                // Set trigger slope (raw SCPI - not in driver API)
                 string slope = ParseSlope(triggerSlope);
-                scope.SetTriggerSlope(slope);
+                scope.Write($"TRIGger:SLOPe:SLOPe {slope}");
 
                 // Set normal trigger mode and run
                 scope.SetTriggerMode("NORMAL");

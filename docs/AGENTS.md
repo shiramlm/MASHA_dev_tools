@@ -136,6 +136,22 @@ python automation/parse_tests.py 69                   # Parse single test
 
 ---
 
+### `export_test_excel.py`
+Export test TXT files to color-coded Excel for TPD / mirror review.
+
+```bash
+python automation/export_test_excel.py 108 109                    # Export specific tests
+python automation/export_test_excel.py 108 109 -o my_export.xlsx  # Custom output path
+python automation/export_test_excel.py 20 21 22 23                # Export a batch
+```
+
+- One sheet per test, color-coded by step type (remark/criteria/flow/wrapper)
+- Columns: Line, Function, P1-P4, Result, OTM Equivalent, Global Variables, Notes
+- Notes column includes computed ranges, variable assignments, branch targets
+- Global Variables column highlighted in green when referenced
+
+---
+
 ### `build_mapping.py`
 Regenerate function and tolerance mapping files from source data.
 
@@ -170,7 +186,8 @@ tolerance_mapping.json ◄──────────────────
 ## Analysis Reports
 
 Generated findings reports are saved in `docs/`:
-- `docs/REPORT_ANALYSIS_2026-03-09.md` - First analysis session
+- `docs/REPORT_ANALYSIS_2026-03-09.md` - First analysis session (OTM report + log)
+- `docs/FLOW_CONTROL_ANALYSIS.md` - Complete flow control pattern catalog (case/label/comp_param/calculate across all 142 tests)
 
 ## Key Files
 

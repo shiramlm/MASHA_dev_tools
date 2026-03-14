@@ -168,9 +168,9 @@
       "chk_params": 2,
       "description": "",
       "usage_count": 19,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "GalFunctions",
+      "method": "BODE_GAL",
       "parameters": [
         {
           "index": 1,
@@ -195,9 +195,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "GalFunctions",
         "function": "BODE_GAL",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "BUZ_MST_RD": {
@@ -206,9 +206,9 @@
       "chk_params": 4,
       "description": "",
       "usage_count": 0,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "BusFunctions",
+      "method": "BUZ_MST_RD",
       "parameters": [
         {
           "index": 1,
@@ -233,9 +233,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "BusFunctions",
         "function": "BUZ_MST_RD",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "BUZ_MST_WR": {
@@ -244,9 +244,9 @@
       "chk_params": 3,
       "description": "",
       "usage_count": 0,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "BusFunctions",
+      "method": "BUZ_MST_WR",
       "parameters": [
         {
           "index": 1,
@@ -266,9 +266,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "BusFunctions",
         "function": "BUZ_MST_WR",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "CMD_0": {
@@ -3126,9 +3126,9 @@
       "chk_params": 1,
       "description": "",
       "usage_count": 0,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "MeasurementFunctions",
+      "method": "COMPARE_RD",
       "parameters": [
         {
           "index": 1,
@@ -3138,9 +3138,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "MeasurementFunctions",
         "function": "COMPARE_RD",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "COMSLFTEST": {
@@ -3149,9 +3149,9 @@
       "chk_params": 2,
       "description": "",
       "usage_count": 0,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "SystemFunctions",
+      "method": "COMSLFTEST",
       "parameters": [
         {
           "index": 1,
@@ -3166,9 +3166,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "SystemFunctions",
         "function": "COMSLFTEST",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "CON": {
@@ -3456,9 +3456,9 @@
       "chk_params": 2,
       "description": "",
       "usage_count": 3,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "MeasurementFunctions",
+      "method": "CON_READ",
       "parameters": [
         {
           "index": 1,
@@ -3481,9 +3481,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "MeasurementFunctions",
         "function": "CON_READ",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "CON_RO": {
@@ -3492,9 +3492,9 @@
       "chk_params": 2,
       "description": "מחבר רזולבר סימולטור ל-4 פינים במחבר",
       "usage_count": 34,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "ResolverFunctions",
+      "method": "CON_RO",
       "parameters": [
         {
           "index": 1,
@@ -3523,9 +3523,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "ResolverFunctions",
         "function": "CON_RO",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "CON_RSL": {
@@ -3534,9 +3534,9 @@
       "chk_params": 1,
       "description": "API מחבר רזולבר למכשיר",
       "usage_count": 0,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "ResolverFunctions",
+      "method": "CON_RSL",
       "parameters": [
         {
           "index": 1,
@@ -3546,9 +3546,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "ResolverFunctions",
         "function": "CON_RSL",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "CON_VREF": {
@@ -3805,9 +3805,9 @@
       "chk_params": 2,
       "description": "מנתק רזולבר סימולטור מ-4 פינים במחבר",
       "usage_count": 13,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "ResolverFunctions",
+      "method": "DISCON_RO",
       "parameters": [
         {
           "index": 1,
@@ -3835,9 +3835,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "ResolverFunctions",
         "function": "DISCON_RO",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "DISCON_RSL": {
@@ -3846,9 +3846,9 @@
       "chk_params": 1,
       "description": "API ניתוק רזולבר ממכשיר",
       "usage_count": 0,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "ResolverFunctions",
+      "method": "DISCON_RSL",
       "parameters": [
         {
           "index": 1,
@@ -3858,9 +3858,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "ResolverFunctions",
         "function": "DISCON_RSL",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "DMM_READ": {
@@ -3948,15 +3948,15 @@
       "chk_params": 0,
       "description": "",
       "usage_count": 0,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "SystemFunctions",
+      "method": "DUMPTIME",
       "parameters": [],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "SystemFunctions",
         "function": "DUMPTIME",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "FLIR_TX_RX": {
@@ -3965,9 +3965,9 @@
       "chk_params": 3,
       "description": "",
       "usage_count": 2,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "SerialFunctions",
+      "method": "FLIR_TX_RX",
       "parameters": [
         {
           "index": 1,
@@ -3997,9 +3997,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "SerialFunctions",
         "function": "FLIR_TX_RX",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "GALMASTR": {
@@ -4008,9 +4008,9 @@
       "chk_params": 3,
       "description": "",
       "usage_count": 0,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "GalFunctions",
+      "method": "GALMASTR",
       "parameters": [
         {
           "index": 1,
@@ -4030,9 +4030,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "GalFunctions",
         "function": "GALMASTR",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "GALSLAVE": {
@@ -4041,9 +4041,9 @@
       "chk_params": 3,
       "description": "INIT_GAL עונה בתקשורת גל לפי",
       "usage_count": 4,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "GalFunctions",
+      "method": "GALSLAVE",
       "parameters": [
         {
           "index": 1,
@@ -4076,9 +4076,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "GalFunctions",
         "function": "GALSLAVE",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "GAL_MEAS": {
@@ -4087,9 +4087,9 @@
       "chk_params": 3,
       "description": "",
       "usage_count": 0,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "GalFunctions",
+      "method": "GAL_MEAS",
       "parameters": [
         {
           "index": 1,
@@ -4109,9 +4109,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "GalFunctions",
         "function": "GAL_MEAS",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "INIT_FIFO": {
@@ -4120,9 +4120,9 @@
       "chk_params": 1,
       "description": "",
       "usage_count": 1,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "FifoFunctions",
+      "method": "INIT_FIFO",
       "parameters": [
         {
           "index": 1,
@@ -4135,9 +4135,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "FifoFunctions",
         "function": "INIT_FIFO",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "INIT_GAL": {
@@ -4146,9 +4146,9 @@
       "chk_params": 3,
       "description": "",
       "usage_count": 22,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "GalFunctions",
+      "method": "INIT_GAL",
       "parameters": [
         {
           "index": 1,
@@ -4179,9 +4179,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "GalFunctions",
         "function": "INIT_GAL",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "INIT_SCU": {
@@ -4190,15 +4190,15 @@
       "chk_params": 0,
       "description": "",
       "usage_count": 7,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "ScuFunctions",
+      "method": "INIT_SCU",
       "parameters": [],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "ScuFunctions",
         "function": "INIT_SCU",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "INIT_SDLC": {
@@ -4207,9 +4207,9 @@
       "chk_params": 2,
       "description": "",
       "usage_count": 2,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "SerialFunctions",
+      "method": "INIT_SDLC",
       "parameters": [
         {
           "index": 1,
@@ -4230,9 +4230,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "SerialFunctions",
         "function": "INIT_SDLC",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "INIT_SLOOP": {
@@ -4382,9 +4382,9 @@
       "chk_params": 2,
       "description": "קריאת ערכים בינאריים מפינים במחבר",
       "usage_count": 81,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "DigitalFunctions",
+      "method": "RD_DIGITAL",
       "parameters": [
         {
           "index": 1,
@@ -4410,9 +4410,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "DigitalFunctions",
         "function": "RD_DIGITAL",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "READ_SHAFT": {
@@ -4421,9 +4421,9 @@
       "chk_params": 2,
       "description": "",
       "usage_count": 0,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "ResolverFunctions",
+      "method": "READ_SHAFT",
       "parameters": [
         {
           "index": 1,
@@ -4438,9 +4438,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "ResolverFunctions",
         "function": "READ_SHAFT",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "RESET": {
@@ -4501,15 +4501,15 @@
       "chk_params": 0,
       "description": "אלביט",
       "usage_count": 0,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "DigitalFunctions",
+      "method": "RI_01_RD",
       "parameters": [],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "DigitalFunctions",
         "function": "RI_01_RD",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "RO_SET": {
@@ -4566,9 +4566,9 @@
       "chk_params": 4,
       "description": "",
       "usage_count": 2,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "SerialFunctions",
+      "method": "RS232_INIT",
       "parameters": [
         {
           "index": 1,
@@ -4608,9 +4608,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "SerialFunctions",
         "function": "RS232_INIT",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "RS232_ST": {
@@ -4619,15 +4619,15 @@
       "chk_params": 0,
       "description": "",
       "usage_count": 1,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "SerialFunctions",
+      "method": "RS232_ST",
       "parameters": [],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "SerialFunctions",
         "function": "RS232_ST",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "RS422-DIS": {
@@ -4636,15 +4636,15 @@
       "chk_params": 0,
       "description": "",
       "usage_count": 4,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "SerialFunctions",
+      "method": "RS422_DIS",
       "parameters": [],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "SerialFunctions",
         "function": "RS422-DIS",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "RS422_TXD": {
@@ -4653,9 +4653,9 @@
       "chk_params": 2,
       "description": "",
       "usage_count": 0,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "SerialFunctions",
+      "method": "RS422_TXD",
       "parameters": [
         {
           "index": 1,
@@ -4670,9 +4670,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "SerialFunctions",
         "function": "RS422_TXD",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "SCOP-READ": {
@@ -4803,9 +4803,9 @@
       "chk_params": 4,
       "description": "",
       "usage_count": 6,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "ScuFunctions",
+      "method": "SCU_in",
       "parameters": [
         {
           "index": 1,
@@ -4838,9 +4838,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "ScuFunctions",
         "function": "SCU_in/out",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging. Use SCU_in or SCU_out based on direction."
       }
     },
     "SERVO_CAL": {
@@ -5067,9 +5067,9 @@
       "chk_params": 2,
       "description": "אלביט",
       "usage_count": 0,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "ResolverFunctions",
+      "method": "SIM_SHAFT",
       "parameters": [
         {
           "index": 1,
@@ -5084,9 +5084,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "ResolverFunctions",
         "function": "SIM_SHAFT",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "SPEC_INIT": {
@@ -5095,9 +5095,9 @@
       "chk_params": 2,
       "description": "",
       "usage_count": 24,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "GalFunctions",
+      "method": "SPEC_INIT",
       "parameters": [
         {
           "index": 1,
@@ -5123,9 +5123,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "GalFunctions",
         "function": "SPEC_INIT",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "START-SCOP": {
@@ -5182,15 +5182,15 @@
       "chk_params": 0,
       "description": "",
       "usage_count": 1,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "FifoFunctions",
+      "method": "START_FIFO",
       "parameters": [],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "FifoFunctions",
         "function": "START_FIFO",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "STD EQP ST": {
@@ -5215,9 +5215,9 @@
       "chk_params": 1,
       "description": "",
       "usage_count": 1,
-      "category": "wrapper_pending",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "FifoFunctions",
+      "method": "STOP_FIFO",
       "parameters": [
         {
           "index": 1,
@@ -5230,9 +5230,9 @@
       ],
       "otm_config": {
         "dll": "MASHA_Wrapper.dll",
-        "class": null,
+        "class": "FifoFunctions",
         "function": "STOP_FIFO",
-        "note": "Wrapper method not yet implemented"
+        "note": "Stub implementation with logging"
       }
     },
     "TC_READ": {
@@ -5356,6 +5356,7 @@
           "index": 4,
           "name": "direction",
           "type": "string",
+          "note": "OUTPUT variable name - not sent to DLL, used by OTM for StepVariablesOut wiring",
           "examples": [
             "-",
             "0",
@@ -5367,8 +5368,8 @@
       ],
       "output_parameters": [
         {
-          "name": "result",
-          "type": "string"
+          "name": "<-- RetVal",
+          "type": "double"
         }
       ],
       "otm_config": {
@@ -5382,7 +5383,7 @@
           "Param4->direction"
         ],
         "outputs": [
-          "result (string)"
+          "<-- RetVal (double)"
         ]
       }
     },
@@ -5937,16 +5938,16 @@
       "chk_index": 48,
       "chk_code": 418,
       "chk_params": 3,
-      "description": "",
+      "description": "Quit current TPS and run another (unused)",
       "usage_count": 0,
-      "category": "otm_flow",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "SerialFunctions",
+      "method": "quit_run",
       "otm_config": {
-        "dll": null,
-        "class": null,
-        "function": "quit&run",
-        "note": "OTM built-in flow control function"
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.SerialFunctions",
+        "function": "quit_run",
+        "note": "Quit and run another program (0 usages)"
       }
     },
     "remark": {
@@ -6017,16 +6018,16 @@
       "chk_index": 13,
       "chk_code": 408,
       "chk_params": 4,
-      "description": "",
+      "description": "Download and run firmware on UUT CPU via RS232 (צריבה)",
       "usage_count": 19,
-      "category": "otm_flow",
-      "class": null,
-      "method": null,
+      "category": "wrapper",
+      "class": "SerialFunctions",
+      "method": "run",
       "otm_config": {
-        "dll": null,
-        "class": null,
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.SerialFunctions",
         "function": "run",
-        "note": "OTM built-in flow control function"
+        "note": "Firmware download/burn via RS232 serial"
       }
     },
     "screen": {

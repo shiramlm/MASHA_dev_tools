@@ -61,5 +61,23 @@ namespace MASHA_Wrapper
             MashaLogger.Log("SystemFunctions", "INIT_SLOOP");
             // TODO: Initialize servo loop hardware
         }
+
+        /// <summary>
+        /// Execute communications self-test.
+        /// </summary>
+        public void COMSLFTEST()
+        {
+            MashaLogger.Log("SystemFunctions", "COMSLFTEST");
+            // TODO: Implement communications self-test
+        }
+
+        /// <summary>
+        /// Log/dump current timestamp for timing analysis.
+        /// </summary>
+        public void DUMPTIME()
+        {
+            MashaLogger.Log("SystemFunctions", "DUMPTIME");
+            // TODO: Implement timestamp dump
+        }
     }
 }

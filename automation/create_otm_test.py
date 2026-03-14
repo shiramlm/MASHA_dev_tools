@@ -59,7 +59,7 @@ STEP_TYPE_FLOW_CONTROL = 1
 # rather than using an out parameter (e.g. public void PS_READ(string, out double result)).
 # OTM represents return values as Name="<-- RetVal", Type="Double" (no & suffix).
 # Confirmed from working DEMO test (TestId=23) in reference DB.
-RETURN_VALUE_FUNCTIONS = {"DMM_READ", "SCOP_READ"}
+RETURN_VALUE_FUNCTIONS = {"DMM_READ", "SCOP_READ", "TST_YAHAB"}
 
 # C# method signatures extracted from MASHA_Wrapper source.
 # Maps function name -> list of (paramName, dotnetType) tuples.
@@ -90,7 +90,7 @@ CS_SIGNATURES = {
     "store_mes": [("device", "System.String"), ("channel", "System.String"),
                   ("index", "System.String"), ("variableName", "System.String")],
     "TST_YAHAB": [("command", "System.String"), ("address", "System.String"),
-                  ("value", "System.String"), ("direction", "System.String"), ("result", "System.String&")],
+                  ("value", "System.String"), ("direction", "System.String")],
     "WR_DIGITAL": [("pin", "System.String"), ("value", "System.String"), ("bitCount", "System.String")],
     "SCOP_SETUP": [("channel", "System.String"), ("voltageRange", "System.String"),
                    ("timeBase", "System.String"), ("coupling", "System.String")],
@@ -119,6 +119,10 @@ CS_SIGNATURES = {
     "RESET": [("mode", "System.String")],
     "RESET_COMM": [],
     "INIT_SLOOP": [],
+    "run": [("programName", "System.String"), ("param2", "System.String"),
+            ("param3", "System.String"), ("param4", "System.String")],
+    "quit_run": [("programName", "System.String"), ("param2", "System.String"),
+                 ("param3", "System.String")],
 }
 
 
@@ -172,20 +176,24 @@ def _map_param_names(func_name, generic_inputs):
 # remark = DiagnosticRemark text shown in OTM step (matches original message intent)
 SCREEN_MESSAGES = {
     "15": {"caption": "status display", "body": "status display", "remark": "status display"},
-    "40": {"caption": "Switch ON", "body": "connect input voltage 24V to J8", "remark": "connect input voltage 24V to J8, switch ON"},
-    "41": {"caption": "switch OFF", "body": "Disconnect input voltage 24V to J8", "remark": "switch OFF"},
-    "44": {"caption": "connect cables", "body": "connect cables", "remark": "connect cables"},
-    "49": {"caption": "disconnect cables", "body": "disconnect cables", "remark": "disconnect cables"},
-    "50": {"caption": "status display", "body": "status display", "remark": "status display"},
-    "82": {"caption": "gyro elevation control setup", "body": "gyro elevation control setup", "remark": "gyro elevation control setup"},
-    "83": {"caption": "gyro azimuth control setup", "body": "gyro azimuth control setup", "remark": "gyro azimuth control setup"},
+    "40": {"caption": "Switch to OFF", "body": "Move front panel switch to OFF position", "remark": "Move front panel switch to OFF"},
+    "41": {"caption": "Switch to ON", "body": "Move front panel switch to ON position", "remark": "Move front panel switch to ON"},
+    "42": {"caption": "LED check ON", "body": "Is the LED next to the switch lit? Y/N", "remark": "Check LED is ON"},
+    "43": {"caption": "LED check OFF", "body": "Is the LED next to the switch off? Y/N", "remark": "Check LED is OFF"},
+    "44": {"caption": "UUT switch OFF", "body": "Move UUT power switch to OFF (upper position)", "remark": "UUT power switch OFF"},
+    "49": {"caption": "UUT switch ON", "body": "Move UUT power switch to ON (lower position)", "remark": "UUT power switch ON"},
+    "50": {"caption": "status display", "body": "Test in progress... Please wait.", "remark": "status display"},
+    "81": {"caption": "Burn ~270s", "body": "After pressing key, firmware burn will take ~270 seconds", "remark": "Firmware burn ~270s"},
+    "82": {"caption": "Burn ~110s", "body": "After pressing key, firmware burn will take ~110 seconds", "remark": "Firmware burn ~110s"},
+    "83": {"caption": "Burn ~270s", "body": "After pressing key, firmware burn will take ~270 seconds", "remark": "Firmware burn ~270s"},
+    "84": {"caption": "Burn ~30s", "body": "After pressing key, firmware burn will take ~30 seconds", "remark": "Firmware burn ~30s"},
 }
 
 # OTM System Steps DLL path (from SystemSteps.dll)
 SYSTEM_DLL = r"\SystemSteps\SystemSteps.dll"
 
-# Functions/steps to SKIP entirely (legacy init/cleanup not needed in OTM)
-SKIP_FUNCTIONS = {"IdrClrFlg", "idr", "test_end"}
+# Functions/steps to SKIP entirely (legacy markers not needed in OTM)
+SKIP_FUNCTIONS = {"test_end", "dummy"}
 
 # InfoMessage default parameters (from reference DB DONE.data)
 # These are the 26 input params for TestExecutive.MessagesBoxes.InfoMessage
@@ -225,6 +233,85 @@ INFOMESSAGE_FULL_SIGNATURE = (
     "System.String, Int32, Int32, Int32, Int32, Double)"
 )
 
+# Progressbar.Display parameters (9 inputs) for status display screens (NO STOP)
+# TestExecutive.Progressbar.Display — shows progress form with message
+PROGRESSBAR_DEFAULTS = [
+    {"name": "formCaption", "value": "", "type": "String"},           # <-- filled per screen
+    {"name": "message", "value": "", "type": "String"},               # <-- filled per screen
+    {"name": "pbMax", "value": "100", "type": "Int32"},
+    {"name": "fontSize", "value": "16", "type": "Int32"},
+    {"name": "topMost", "value": "False", "type": "Boolean"},
+    {"name": "formPosX", "value": "-1", "type": "Int32"},
+    {"name": "formPosY", "value": "-1", "type": "Int32"},
+    {"name": "formWidth", "value": "-1", "type": "Int32"},
+    {"name": "formHeight", "value": "-1", "type": "Int32"},
+]
+
+PROGRESSBAR_FULL_SIGNATURE = (
+    "Display(System.String, System.String, Int32, Int32, "
+    "Boolean, Int32, Int32, Int32, Int32)"
+)
+
+# SelectionMessage parameters (44 inputs + 1 out) for Yes/No operator questions
+# TestExecutive.MessagesBoxes.SelectionMessage — returns buttonPressed (1=Yes, 2=No)
+SELECTIONMESSAGE_DEFAULTS = [
+    {"name": "formCaption", "value": "", "type": "String"},
+    {"name": "messageCaption", "value": "", "type": "String"},         # <-- filled per screen
+    {"name": "messageBody", "value": "", "type": "String"},            # <-- filled per screen
+    {"name": "messageCaptionFontName", "value": "Tahoma", "type": "String"},
+    {"name": "messageCaptionFontSize", "value": "16", "type": "Int32"},
+    {"name": "messageCaptionForeColor", "value": "0", "type": "Int32"},
+    {"name": "messageBodyFontName", "value": "Tahoma", "type": "String"},
+    {"name": "messageBodyFontSize", "value": "16", "type": "Int32"},
+    {"name": "messageBodyForeColor", "value": "0", "type": "Int32"},
+    {"name": "button1Caption", "value": "Yes", "type": "String"},
+    {"name": "button1FontName", "value": "Tahoma", "type": "String"},
+    {"name": "button1FontSize", "value": "9.75", "type": "Double"},
+    {"name": "button1BackColor", "value": "16777215", "type": "Int32"},
+    {"name": "button2Caption", "value": "No", "type": "String"},
+    {"name": "button2FontName", "value": "Tahoma", "type": "String"},
+    {"name": "button2FontSize", "value": "9.75", "type": "Double"},
+    {"name": "button2BackColor", "value": "16777215", "type": "Int32"},
+    {"name": "button3Caption", "value": "-1", "type": "String"},
+    {"name": "button3FontName", "value": "Tahoma", "type": "String"},
+    {"name": "button3FontSize", "value": "9.75", "type": "Double"},
+    {"name": "button3BackColor", "value": "16777215", "type": "Int32"},
+    {"name": "button4Caption", "value": "-1", "type": "String"},
+    {"name": "button4FontName", "value": "Tahoma", "type": "String"},
+    {"name": "button4FontSize", "value": "9.75", "type": "Double"},
+    {"name": "button4BackColor", "value": "16777215", "type": "Int32"},
+    {"name": "button5Caption", "value": "-1", "type": "String"},
+    {"name": "button5FontName", "value": "Tahoma", "type": "String"},
+    {"name": "button5FontSize", "value": "9.75", "type": "Double"},
+    {"name": "button5BackColor", "value": "16777215", "type": "Int32"},
+    {"name": "formPosX", "value": "-1", "type": "Int32"},
+    {"name": "formPosY", "value": "-1", "type": "Int32"},
+    {"name": "formTopMost", "value": "0", "type": "Byte"},
+    {"name": "formBackColor", "value": "15790320", "type": "Int32"},
+    {"name": "beepIntervalMsec", "value": "1000", "type": "Int32"},
+    {"name": "beepNumberOfRepetitions", "value": "0", "type": "Int32"},
+    {"name": "image", "value": "", "type": "String"},
+    {"name": "imagePath", "value": "", "type": "String"},
+    {"name": "imageSizeWidth", "value": "250", "type": "Int32"},
+    {"name": "imageSizeHeight", "value": "200", "type": "Int32"},
+    {"name": "formWidth", "value": "-1", "type": "Int32"},
+    {"name": "formHeight", "value": "-1", "type": "Int32"},
+    {"name": "autoCloseTime", "value": "0", "type": "Double"},
+    {"name": "autoCloseDefaultButton", "value": "1", "type": "Int32"},
+]
+
+SELECTIONMESSAGE_FULL_SIGNATURE = (
+    "SelectionMessage(Int32&, System.String, System.String, System.String, "
+    "System.String, Int32, Int32, System.String, Int32, Int32, "
+    "System.String, System.String, Double, Int32, "
+    "System.String, System.String, Double, Int32, "
+    "System.String, System.String, Double, Int32, "
+    "System.String, System.String, Double, Int32, "
+    "System.String, System.String, Double, Int32, "
+    "Int32, Int32, Byte, Int32, Int32, Int32, "
+    "System.String, System.String, Int32, Int32, Int32, Int32, Double, Int32)"
+)
+
 # Map tolerance units to OTM UnitList IDs
 UNIT_MAP = {
     "VOLT": 1,
@@ -244,6 +331,43 @@ def _is_separator(text):
     if not stripped:
         return True
     return all(c in "-=* " for c in stripped)
+
+
+def _clean_remark(text):
+    """Clean remark text for use as DiagnosticRemark.
+
+    Strips leading/trailing separator characters (*-=), quotes, and
+    Hebrew characters (which become ??? in PowerShell).
+    Translates known Hebrew phrases to English before stripping.
+    Returns empty string for pure separators or pure Hebrew.
+    """
+    if not text:
+        return ""
+    import re
+    # Strip leading/trailing separator chars and whitespace
+    cleaned = text.strip().strip("*-=").strip()
+    # Remove all double-quote characters
+    cleaned = cleaned.replace('"', '').strip()
+    # Translate known Hebrew phrases to English BEFORE stripping
+    _heb_translations = {
+        "ספק מתח ל": "connect PS to",
+        "נתק מתח מה": "disconnect PS from",
+        "הפעלה של תוכנת צריבה": "Running firmware burn",
+        "קטע סטנדרטי לחיווי תוצאות בדיקה": "Standard results display",
+        "קטע סטנדרט": "Standard results",
+        "התחלת הקטע": "start of segment",
+        "יציה ממתח": "Exit from voltage",
+        "אתחול": "Init",
+    }
+    for heb, eng in _heb_translations.items():
+        if heb in cleaned:
+            cleaned = cleaned.replace(heb, eng)
+    # Remove any remaining Hebrew characters (U+0590-U+05FF)
+    cleaned = re.sub(r'[\u0590-\u05FF]+', '', cleaned).strip()
+    # Clean up leftover punctuation/whitespace from Hebrew removal
+    cleaned = re.sub(r'\s+', ' ', cleaned).strip()
+    cleaned = cleaned.strip('-:').strip()
+    return cleaned
 
 
 def inp_map_get(inputs, key):
@@ -495,6 +619,14 @@ def _descriptive_name(func_name, inputs, named_params=None, expected_result="",
         op_sym = {"plus": "+", "minus": "-", "multiply": "*", "divide": "/"}.get(op.lower(), op)
         return f"{var1} {op_sym} {var2}"
 
+    # --- Serial / Firmware ---
+    if fu == "RUN":
+        prog = params.get("programName") or inp_map.get("programName", "") or params.get("param1", "")
+        return f"Firmware Burn: {prog}" if prog else "Firmware Burn"
+    if fu == "QUIT_RUN":
+        prog = params.get("programName") or inp_map.get("programName", "") or params.get("param1", "")
+        return f"Quit & Run: {prog}" if prog else "Quit & Run"
+
     # Fallback: use function name as-is
     return func_name
 
@@ -551,6 +683,8 @@ def _otm_output_type(dll_type, is_return_value=False):
 
     Return-value functions (DMM_READ): 'double' -> 'Double' (no & suffix)
     Out-parameter functions (PS_READ): 'double' -> 'Double&'
+    Unknown type on a return-value function defaults to Double (all our
+    return-value functions — DMM_READ, SCOP_READ, TST_YAHAB — return double).
     """
     t = dll_type.lower()
     suffix = "" if is_return_value else "&"
@@ -560,6 +694,8 @@ def _otm_output_type(dll_type, is_return_value=False):
         return f"Int32{suffix}"
     if "bool" in t:
         return "Boolean"
+    if is_return_value:
+        return "Double"  # unknown type on return-value function → Double
     return "String"
 
 
@@ -645,9 +781,26 @@ def build_test_sql(test_num, recipe, mapping, tolerances=None):
         if func_name in SKIP_FUNCTIONS:
             continue
 
-        # Skip 'call' steps (legacy subroutine calls)
-        if category == "otm_flow" and func_name == "call":
-            continue
+        # Handle 'run' as wrapper DLL step (categorized as otm_flow in JSON but is a DLL call)
+        if category == "otm_flow" and func_name == "run":
+            category = "wrapper"
+            # Reconstruct named_params from params for wrapper handling
+            params = step.get("params", {})
+            step["named_params"] = {
+                "programName": params.get("param1", ""),
+                "param2": params.get("param2", "0"),
+                "param3": params.get("param3", "0"),
+                "param4": params.get("param4", "0"),
+            }
+            step["otm_instruction"] = {
+                "dll": "MASHA_Wrapper.dll",
+                "class": f"{NAMESPACE}.SerialFunctions",
+                "function": "run",
+                "inputs": [{"name": k, "value": v} for k, v in step["named_params"].items()],
+                "outputs": [],
+            }
+            step["category"] = "wrapper"
+            # Fall through to wrapper handling below
 
         # Skip tst if it was absorbed into the preceding Add step
         if skip_next_tst and func_name == "tst":
@@ -694,7 +847,7 @@ def build_test_sql(test_num, recipe, mapping, tolerances=None):
             }
             math_func, math_sig = CALC_OP_MAP.get(operation, ("Add", "Add(Double, Double, Double ByRef)"))
 
-            diag_remark = " | ".join(remark_buffer) if remark_buffer else ""
+            diag_remark = ", ".join(remark_buffer) if remark_buffer else ""
             remark_buffer = []
 
             # Link inputs to local variables if they exist
@@ -717,7 +870,7 @@ def build_test_sql(test_num, recipe, mapping, tolerances=None):
             for next_step in all_steps[step_idx + 1:]:
                 nf = next_step.get("function", "")
                 nc = next_step.get("category", "")
-                if nf in SKIP_FUNCTIONS or (nc == "otm_flow" and nf == "call"):
+                if nf in SKIP_FUNCTIONS:
                     continue  # skip irrelevant steps
                 if nf == "tst":
                     # Absorb tst: use its result/tolerance and descriptive name
@@ -774,7 +927,7 @@ def build_test_sql(test_num, recipe, mapping, tolerances=None):
             inputs = _map_param_names(func, inputs)
 
             # Drain remark buffer
-            diag_remark = " | ".join(remark_buffer) if remark_buffer else ""
+            diag_remark = ", ".join(remark_buffer) if remark_buffer else ""
             remark_buffer = []
 
             expected = otm_inst.get("expected_result", result)
@@ -857,7 +1010,7 @@ def build_test_sql(test_num, recipe, mapping, tolerances=None):
             inputs = _map_param_names(func_name, inputs)
 
             # Drain remark buffer
-            diag_remark = " | ".join(remark_buffer) if remark_buffer else ""
+            diag_remark = ", ".join(remark_buffer) if remark_buffer else ""
             remark_buffer = []
 
             tolerance = _resolve_tolerance(result, tolerances or {})
@@ -918,8 +1071,10 @@ def build_test_sql(test_num, recipe, mapping, tolerances=None):
             elif func_name == "remark":
                 remark_text = step.get("params", {}).get("param1", "")
                 if remark_text and not _is_separator(remark_text):
-                    remark_buffer.append(remark_text.strip())
-                    last_signal_remark = remark_text.strip()
+                    cleaned = _clean_remark(remark_text)
+                    if cleaned:
+                        remark_buffer.append(cleaned)
+                        last_signal_remark = cleaned
             elif func_name == "screen":
                 screen_num = step.get("params", {}).get("param1", "")
                 screen_mode = step.get("params", {}).get("param2", "")
@@ -934,9 +1089,52 @@ def build_test_sql(test_num, recipe, mapping, tolerances=None):
                     msg_body = msg_caption
                     msg_remark = msg_caption
 
-                if screen_mode == "IN KEY":
+                if screen_mode == "Y/N":
+                    # Yes/No question - use SelectionMessage (returns buttonPressed)
+                    diag_remark = ", ".join(remark_buffer) if remark_buffer else ""
+                    remark_buffer = []
+
+                    sel_inputs = []
+                    for p in SELECTIONMESSAGE_DEFAULTS:
+                        inp = dict(p)
+                        if inp["name"] == "messageCaption":
+                            inp["value"] = msg_caption
+                        elif inp["name"] == "messageBody":
+                            inp["value"] = msg_body
+                        sel_inputs.append(inp)
+
+                    # Output: buttonPressed (1=Yes, 2=No), expect 1 (Yes) for pass
+                    sel_outputs = [{
+                        "name": "buttonPressed",
+                        "type": "Int32&",
+                    }]
+                    # Tolerance: 1 <= buttonPressed <= 1 (must press Yes)
+                    sel_tolerance = {
+                        "min": 1, "max": 1,
+                        "units": "", "unit_id": 0,
+                    }
+
+                    step_info = {
+                        "name": msg_caption,
+                        "dll": SYSTEM_DLL,
+                        "class": "TestExecutive.MessagesBoxes",
+                        "function": "SelectionMessage",
+                        "full_function": SELECTIONMESSAGE_FULL_SIGNATURE,
+                        "inputs": sel_inputs,
+                        "outputs": sel_outputs,
+                        "tolerance": sel_tolerance,
+                        "expected_result": "",
+                        "pos": pos,
+                        "category": "system",
+                        "diagnostic_remark": diag_remark if diag_remark else msg_remark,
+                        "signal_remark": msg_caption,
+                        "add_caption": True,
+                    }
+                    steps_data.append(step_info)
+                    pos += 1
+                elif screen_mode == "IN KEY":
                     # Operator must acknowledge - use OTM InfoMessage system step
-                    diag_remark = " | ".join(remark_buffer) if remark_buffer else ""
+                    diag_remark = ", ".join(remark_buffer) if remark_buffer else ""
                     remark_buffer = []
 
                     # Build InfoMessage inputs with message-specific caption/body
@@ -950,7 +1148,7 @@ def build_test_sql(test_num, recipe, mapping, tolerances=None):
                         info_inputs.append(inp)
 
                     step_info = {
-                        "name": "SelectionMessage",
+                        "name": msg_caption,
                         "dll": SYSTEM_DLL,
                         "class": "TestExecutive.MessagesBoxes",
                         "function": "InfoMessage",
@@ -965,14 +1163,39 @@ def build_test_sql(test_num, recipe, mapping, tolerances=None):
                     steps_data.append(step_info)
                     pos += 1
                 else:
-                    # NO STOP - just add to remark buffer as context
-                    if msg_remark and msg_remark != "status display":
-                        remark_buffer.append(msg_remark)
+                    # NO STOP - status display using Progressbar.Display
+                    diag_remark = ", ".join(remark_buffer) if remark_buffer else ""
+                    remark_buffer = []
+
+                    pb_inputs = []
+                    for p in PROGRESSBAR_DEFAULTS:
+                        inp = dict(p)
+                        if inp["name"] == "formCaption":
+                            inp["value"] = msg_caption
+                        elif inp["name"] == "message":
+                            inp["value"] = msg_body if msg_body else msg_caption
+                        pb_inputs.append(inp)
+
+                    step_info = {
+                        "name": msg_caption if msg_caption else "Status display",
+                        "dll": SYSTEM_DLL,
+                        "class": "TestExecutive.Progressbar",
+                        "function": "Display",
+                        "full_function": PROGRESSBAR_FULL_SIGNATURE,
+                        "inputs": pb_inputs,
+                        "outputs": [],
+                        "expected_result": "",
+                        "pos": pos,
+                        "category": "system",
+                        "diagnostic_remark": diag_remark if diag_remark else msg_remark,
+                    }
+                    steps_data.append(step_info)
+                    pos += 1
 
             elif func_name == "delay":
                 # Replace delay with OTM SystemSteps.Wait
                 # Convert delay params to seconds for Wait(intervalSec, caption, ...)
-                diag_remark = " | ".join(remark_buffer) if remark_buffer else ""
+                diag_remark = ", ".join(remark_buffer) if remark_buffer else ""
                 remark_buffer = []
 
                 delay_params = step.get("params", {})
@@ -1008,6 +1231,82 @@ def build_test_sql(test_num, recipe, mapping, tolerances=None):
                 }
                 steps_data.append(step_info)
                 pos += 1
+
+            elif func_name == "call":
+                # Legacy subroutine call - create InfoMessage noting the call
+                call_params = step.get("params", {})
+                seq_name = call_params.get("param2", call_params.get("param1", "subroutine"))
+                diag_remark = ", ".join(remark_buffer) if remark_buffer else ""
+                remark_buffer = []
+                # Clean Hebrew from remark (becomes ??? in PS)
+                diag_remark = _clean_remark(diag_remark) if diag_remark else ""
+
+                # Clean Hebrew from subroutine name for display
+                clean_seq_name = _clean_remark(seq_name) or "results display"
+                call_caption = f"Call: {clean_seq_name}"
+                info_inputs = []
+                for p in INFOMESSAGE_DEFAULTS:
+                    inp = dict(p)
+                    if inp["name"] == "messageCaption":
+                        inp["value"] = call_caption
+                    elif inp["name"] == "messageBody":
+                        inp["value"] = f"Legacy subroutine call: {clean_seq_name}"
+                    info_inputs.append(inp)
+
+                step_info = {
+                    "name": call_caption,
+                    "dll": SYSTEM_DLL,
+                    "class": "TestExecutive.MessagesBoxes",
+                    "function": "InfoMessage",
+                    "full_function": INFOMESSAGE_FULL_SIGNATURE,
+                    "inputs": info_inputs,
+                    "outputs": [],
+                    "expected_result": "",
+                    "pos": pos,
+                    "category": "system",
+                    "diagnostic_remark": diag_remark if diag_remark else call_caption,
+                }
+                steps_data.append(step_info)
+                pos += 1
+
+            elif func_name == "set":
+                # Legacy variable assignment - create SetValue step
+                set_params = step.get("params", {})
+                var_name = set_params.get("param1", "")
+                var_value = set_params.get("param2", "")
+                diag_remark = ", ".join(remark_buffer) if remark_buffer else ""
+                remark_buffer = []
+
+                set_caption = f"Set {_sanitize_for_ps(var_name)} = {_sanitize_for_ps(var_value)}"
+                info_inputs = []
+                for p in INFOMESSAGE_DEFAULTS:
+                    inp = dict(p)
+                    if inp["name"] == "messageCaption":
+                        inp["value"] = set_caption
+                    elif inp["name"] == "messageBody":
+                        inp["value"] = set_caption
+                    info_inputs.append(inp)
+
+                step_info = {
+                    "name": set_caption,
+                    "dll": SYSTEM_DLL,
+                    "class": "TestExecutive.MessagesBoxes",
+                    "function": "InfoMessage",
+                    "full_function": INFOMESSAGE_FULL_SIGNATURE,
+                    "inputs": info_inputs,
+                    "outputs": [],
+                    "expected_result": "",
+                    "pos": pos,
+                    "category": "system",
+                    "diagnostic_remark": diag_remark if diag_remark else set_caption,
+                    "step_active": False,  # Disabled - legacy variable, not functional in OTM
+                }
+                steps_data.append(step_info)
+                pos += 1
+
+            elif func_name == "test":
+                # Legacy test boundary marker - skip (OTM handles test boundaries)
+                pass
 
     # Renumber positions
     for i, sd in enumerate(steps_data):
@@ -1217,7 +1516,7 @@ def generate_powershell_script(test_num, recipe, mapping, dry_run=False, toleran
 
         # Insert steps
         for sd in steps_data:
-            step_active = 1 if sd["category"] != "pending" else 0
+            step_active = 0 if sd.get("step_active") is False or sd["category"] == "pending" else 1
             step_name = _sanitize_for_ps(sd["name"])
             dll = sd["dll"]
             cls = sd["class"]

@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MASHA Project Status — Test Pipeline Dashboard</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #0d1117; color: #e6edf3; padding: 20px; direction: ltr; }
+  h1 { text-align: center; color: #58a6ff; margin-bottom: 5px; font-size: 1.8em; }
+  .subtitle { text-align: center; color: #8b949e; margin-bottom: 25px; font-size: 0.95em; }
+
+  /* Summary cards */
+  .summary { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-bottom: 30px; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 15px 25px; text-align: center; min-width: 130px; }
+  .card .num { font-size: 2em; font-weight: bold; }
+  .card .label { font-size: 0.85em; color: #8b949e; margin-top: 4px; }
+  .card.green .num { color: #3fb950; }
+  .card.blue .num { color: #58a6ff; }
+  .card.yellow .num { color: #d29922; }
+  .card.red .num { color: #f85149; }
+  .card.purple .num { color: #bc8cff; }
+
+  /* Progress bar */
+  .progress-wrap { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 15px 20px; margin-bottom: 30px; }
+  .progress-bar { height: 28px; border-radius: 6px; background: #21262d; overflow: hidden; display: flex; }
+  .progress-bar .seg { height: 100%; transition: width 0.3s; display: flex; align-items: center; justify-content: center; font-size: 0.75em; font-weight: 600; color: #fff; }
+  .seg.done { background: #238636; }
+  .seg.ongoing { background: #1f6feb; }
+  .seg.pending { background: #9e6a03; }
+  .seg.blocked { background: #da3633; }
+  .seg.legacy { background: #6e40c9; }
+  .progress-legend { display: flex; gap: 18px; margin-top: 10px; justify-content: center; flex-wrap: wrap; font-size: 0.82em; }
+  .progress-legend span::before { content: ''; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-left: 5px; vertical-align: middle; }
+  .legend-done::before { background: #238636; }
+  .legend-ongoing::before { background: #1f6feb; }
+  .legend-pending::before { background: #9e6a03; }
+  .legend-blocked::before { background: #da3633; }
+  .legend-legacy::before { background: #6e40c9; }
+
+  /* Batch tables */
+  .batch { background: #161b22; border: 1px solid #30363d; border-radius: 8px; margin-bottom: 20px; overflow: hidden; }
+  .batch-header { padding: 12px 18px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
+  .batch-header h2 { font-size: 1.1em; }
+  .batch-header .badge { font-size: 0.8em; padding: 3px 10px; border-radius: 12px; font-weight: 600; }
+  .badge-done { background: #238636; color: #fff; }
+  .badge-ongoing { background: #1f6feb; color: #fff; }
+  .badge-pending { background: #9e6a03; color: #fff; }
+  .badge-blocked { background: #da3633; color: #fff; }
+  .badge-legacy { background: #6e40c9; color: #fff; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 0.88em; }
+  th { background: #0d1117; color: #8b949e; text-align: left; padding: 8px 12px; font-weight: 600; border-bottom: 1px solid #30363d; }
+  td { padding: 7px 12px; border-bottom: 1px solid #21262d; }
+  tr:hover td { background: #1c2128; }
+
+  .status { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 0.82em; font-weight: 600; }
+  .s-done { background: #23863633; color: #3fb950; border: 1px solid #23863655; }
+  .s-indb { background: #1f6feb33; color: #58a6ff; border: 1px solid #1f6feb55; }
+  .s-ongoing { background: #1f6feb33; color: #79c0ff; border: 1px solid #1f6feb55; }
+  .s-pending { background: #9e6a0333; color: #d29922; border: 1px solid #9e6a0355; }
+  .s-blocked { background: #da363333; color: #f85149; border: 1px solid #da363355; }
+  .s-legacy { background: #6e40c933; color: #bc8cff; border: 1px solid #6e40c955; }
+  .s-manual { background: #30363d; color: #8b949e; border: 1px solid #484f58; }
+
+  .func-tag { display: inline-block; padding: 1px 6px; margin: 1px; border-radius: 3px; font-size: 0.78em; background: #21262d; color: #c9d1d9; border: 1px solid #30363d; }
+  .func-tag.hw { border-color: #1f6feb55; color: #79c0ff; }
+  .func-tag.flow { border-color: #9e6a0355; color: #d29922; }
+  .func-tag.new { border-color: #23863655; color: #3fb950; }
+
+  .notes { font-size: 0.82em; color: #8b949e; }
+  .notes b { color: #d29922; }
+
+  /* Current focus section */
+  .focus { background: #161b22; border: 2px solid #1f6feb; border-radius: 8px; padding: 18px; margin-bottom: 25px; }
+  .focus h2 { color: #58a6ff; margin-bottom: 12px; font-size: 1.15em; }
+  .focus ul { padding-right: 20px; padding-left: 20px; }
+  .focus li { margin-bottom: 6px; line-height: 1.5; }
+  .focus .done { color: #3fb950; text-decoration: line-through; opacity: 0.7; }
+  .focus .active { color: #58a6ff; font-weight: 600; }
+  .focus .waiting { color: #d29922; }
+
+  /* Wrapper status */
+  .wrapper-section { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 18px; margin-bottom: 25px; }
+  .wrapper-section h2 { color: #bc8cff; margin-bottom: 12px; font-size: 1.1em; }
+  .wrapper-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
+  .wrapper-item { background: #0d1117; border: 1px solid #30363d; border-radius: 6px; padding: 8px 12px; display: flex; justify-content: space-between; align-items: center; }
+  .wrapper-item .name { font-weight: 600; font-size: 0.9em; }
+  .wrapper-item .count { color: #8b949e; font-size: 0.82em; }
+
+  .timestamp { text-align: center; color: #484f58; font-size: 0.8em; margin-top: 30px; }
+</style>
+</head>
+<body>
+
+<h1>MASHA OTM Pipeline — Project Dashboard</h1>
+<p class="subtitle">142 Legacy Tests → OTM Access Database | Updated: 2026-03-15</p>
+
+<!-- Summary Cards -->
+<div class="summary">
+  <div class="card green"><div class="num">13</div><div class="label">In DB ✓</div></div>
+  <div class="card blue"><div class="num">3</div><div class="label">Ongoing</div></div>
+  <div class="card yellow"><div class="num">109</div><div class="label">Pending</div></div>
+  <div class="card red"><div class="num">2</div><div class="label">Need sub-call</div></div>
+  <div class="card purple"><div class="num">15</div><div class="label">CMD_* Legacy</div></div>
+</div>
+
+<!-- Progress Bar -->
+<div class="progress-wrap">
+  <div class="progress-bar">
+    <div class="seg done" style="width: 9.2%">13</div>
+    <div class="seg ongoing" style="width: 2.1%">3</div>
+    <div class="seg pending" style="width: 76.8%">109</div>
+    <div class="seg blocked" style="width: 1.4%">2</div>
+    <div class="seg legacy" style="width: 10.6%">15</div>
+  </div>
+  <div class="progress-legend">
+    <span class="legend-done"> In DB (13)</span>
+    <span class="legend-ongoing"> Ongoing (3)</span>
+    <span class="legend-pending"> Pending (109)</span>
+    <span class="legend-blocked"> Need sub-call (2)</span>
+    <span class="legend-legacy"> CMD_* Legacy (15)</span>
+  </div>
+</div>
+
+<!-- DB Workflow -->
+<div class="focus" style="border-color: #9e6a03;">
+  <h2>📂 DB Workflow — Separate .data Files Per Batch</h2>
+  <table style="width:100%; font-size:0.88em; border-collapse:collapse;">
+    <tr><th style="text-align:left; padding:6px; border-bottom:1px solid #30363d;">Batch</th><th style="text-align:left; padding:6px; border-bottom:1px solid #30363d;">DB File</th><th style="text-align:left; padding:6px; border-bottom:1px solid #30363d;">Status</th></tr>
+    <tr><td style="padding:5px 6px;">Batch 1+2</td><td style="padding:5px 6px;">Separate .data — tested &amp; verified</td><td style="padding:5px 6px;"><span class="status s-done">Done</span></td></tr>
+    <tr><td style="padding:5px 6px;">Batch 2.5</td><td style="padding:5px 6px;">Separate .data — 45, 69, 109. <b>69 needs testing</b></td><td style="padding:5px 6px;"><span class="status s-ongoing">69 pending</span></td></tr>
+    <tr><td style="padding:5px 6px;">Batch 3.0</td><td style="padding:5px 6px;">Separate .data — 17, 18, 28, 33, 61-63</td><td style="padding:5px 6px;"><span class="status s-done">Done</span></td></tr>
+    <tr><td style="padding:5px 6px;"><b>Batch 3.5</b></td><td style="padding:5px 6px;"><b>New .data — tests 99-110</b></td><td style="padding:5px 6px;"><span class="status s-ongoing">Building</span></td></tr>
+    <tr><td style="padding:5px 6px; color:#8b949e;">Production</td><td style="padding:5px 6px; color:#8b949e;">Merge all batches into final YAHAB_TestsDefinitions.data</td><td style="padding:5px 6px;"><span class="status s-pending">Later</span></td></tr>
+  </table>
+</div>
+
+<!-- Current Focus -->
+<div class="focus">
+  <h2>🎯 Current Focus — Batch 3.5 (Tests 99-110)</h2>
+  <ul>
+    <li class="done">✅ Scope DLL verified — new DLL matches wrapper calls</li>
+    <li class="done">✅ <code>run</code> function reclassified → SerialFunctions.run() wrapper</li>
+    <li class="done">✅ case/label pattern SOLVED — translated manually for 45, 109, 69 (If/Else/While/Break). Not yet automated in create_otm_test.py but knowledge exists.</li>
+    <li class="active">🔵 Tests 99-104, 107 — ready to build via pipeline (no blockers)</li>
+    <li class="waiting">⏳ Test 108 — needs sub-test call to 109. User will demo pattern in OTM manually, then inspect DB.</li>
+    <li class="waiting">⏳ Test 105 — calls test 59 as subroutine (same sub-call pattern as 108)</li>
+    <li class="waiting">⏳ Tests 106, 110 — case/label flow control. Pattern known, needs manual OTM build or pipeline automation.</li>
+  </ul>
+</div>
+
+<!-- ===== BATCH 1+2: IN DB ===== -->
+<div class="batch">
+  <div class="batch-header">
+    <h2>Batch 1+2 — In DB (Inserted)</h2>
+    <span class="badge badge-done">13 tests ✓</span>
+  </div>
+  <table>
+    <tr><th>#</th><th>Test Name</th><th>Steps</th><th>Status</th><th>Notes</th></tr>
+    <tr><td>19</td><td>Power Switch</td><td>22</td><td><span class="status s-done">In DB</span></td><td class="notes">Power on/off, DMM check</td></tr>
+    <tr><td>20</td><td>Conductivity</td><td>93</td><td><span class="status s-done">In DB</span></td><td class="notes">93 conductivity checks</td></tr>
+    <tr><td>21</td><td>+5V Power Supply</td><td>10</td><td><span class="status s-done">In DB</span></td><td class="notes">PS voltage check</td></tr>
+    <tr><td>22</td><td>+8.6V Power Supply</td><td>12</td><td><span class="status s-done">In DB</span></td><td class="notes">PS voltage check</td></tr>
+    <tr><td>23</td><td>D/A Reference Voltages</td><td>23</td><td><span class="status s-done">In DB</span></td><td class="notes">DAC reference levels</td></tr>
+    <tr><td>25</td><td>+15V Power Supply</td><td>—</td><td><span class="status s-done">In DB</span></td><td class="notes">PS check</td></tr>
+    <tr><td>26</td><td>-15V Power Supply</td><td>—</td><td><span class="status s-done">In DB</span></td><td class="notes">PS check</td></tr>
+    <tr><td>27</td><td>Central Power Supply</td><td>—</td><td><span class="status s-done">In DB</span></td><td class="notes">PS check</td></tr>
+    <tr><td>29</td><td>26VAC 400HZ Power Supply</td><td>—</td><td><span class="status s-done">In DB</span></td><td class="notes">AC power check</td></tr>
+    <tr><td>66</td><td>Mirror Tacho Channel</td><td>—</td><td><span class="status s-done">In DB</span></td><td class="notes">Tacho measurement</td></tr>
+    <tr><td>69</td><td>Gyro Supply Voltages</td><td>54</td><td><span class="status s-done">In DB</span></td><td class="notes">Scope measurements, awaiting hardware</td></tr>
+    <tr><td>129</td><td>Program CPU ELBIT</td><td>—</td><td><span class="status s-done">In DB</span></td><td class="notes">Firmware burn (ELBIT)</td></tr>
+    <tr><td>131</td><td>Exit from Voltage</td><td>—</td><td><span class="status s-done">In DB</span></td><td class="notes">Exit + firmware</td></tr>
+    <tr><td>133</td><td>Exit from Voltage</td><td>—</td><td><span class="status s-done">In DB</span></td><td class="notes">Exit + firmware</td></tr>
+  </table>
+</div>
+
+<!-- ===== BATCH 2.5: FLOW CONTROL ===== -->
+<div class="batch">
+  <div class="batch-header">
+    <h2>Batch 2.5 — Flow Control (Manual OTM Build)</h2>
+    <span class="badge badge-done">3 tests ✓</span>
+  </div>
+  <table>
+    <tr><th>#</th><th>Test Name</th><th>Steps</th><th>Status</th><th>Flow Patterns</th></tr>
+    <tr><td>45</td><td>Initialization (A/D Stability Loop)</td><td>28</td><td><span class="status s-done">In DB</span></td><td class="notes">While + Break + GlobalVar wiring. Needs target verification.</td></tr>
+    <tr><td>109</td><td>Absolute (subroutine)</td><td>8</td><td><span class="status s-done">In DB ✓</span></td><td class="notes">Math.Sub + Math.ABS + If/Else. <b>Verified working 2026-03-12</b></td></tr>
+    <tr><td>69</td><td>Gyro Supply Voltages</td><td>54</td><td><span class="status s-indb">In DB</span></td><td class="notes">Scope + timeout loop. Awaiting scope hardware.</td></tr>
+  </table>
+</div>
+
+<!-- ===== BATCH 3: FLOW (init/reset/exit) ===== -->
+<div class="batch">
+  <div class="batch-header">
+    <h2>Batch 3 — Simple Flow (init/reset/exit/firmware)</h2>
+    <span class="badge badge-done">8 in DB</span>
+  </div>
+  <table>
+    <tr><th>#</th><th>Test Name</th><th>Lines</th><th>Status</th><th>Notes</th></tr>
+    <tr><td>17</td><td>Partial Test</td><td>—</td><td><span class="status s-done">In DB</span></td><td class="notes">No-op (set variable, disabled)</td></tr>
+    <tr><td>18</td><td>Reset</td><td>—</td><td><span class="status s-done">In DB</span></td><td class="notes">Single RESET</td></tr>
+    <tr><td>28</td><td>ELBIT Sequential Programming</td><td>16</td><td><span class="status s-done">In DB</span></td><td class="notes">Firmware burn: CON, screens, <span class="func-tag new">run</span>, cleanup</td></tr>
+    <tr><td>33</td><td>Program CPU ELOP</td><td>16</td><td><span class="status s-done">In DB</span></td><td class="notes">Firmware burn (ELOP)</td></tr>
+    <tr><td>36</td><td>LED Test</td><td>15</td><td><span class="status s-done">In DB</span></td><td class="notes">Power, delays, LED Y/N checks</td></tr>
+    <tr><td>61</td><td>Program CPU ELBIT</td><td>16</td><td><span class="status s-done">In DB</span></td><td class="notes">Firmware burn (ELBIT)</td></tr>
+    <tr><td>62</td><td>Program CPU ELOP</td><td>16</td><td><span class="status s-done">In DB</span></td><td class="notes">Firmware burn (ELOP)</td></tr>
+    <tr><td>63</td><td>Exit from Voltage</td><td>13</td><td><span class="status s-done">In DB</span></td><td class="notes">ON/OFF switch, LED checks</td></tr>
+  </table>
+</div>
+
+<!-- ===== BATCH 3.5: Tests 99-110 ===== -->
+<div class="batch" style="border-color: #1f6feb;">
+  <div class="batch-header" style="background: #1f6feb15;">
+    <h2>Batch 3.5 — Tests 99-110 (Current Work)</h2>
+    <span class="badge badge-ongoing">11 tests</span>
+  </div>
+  <table>
+    <tr><th>#</th><th>Test Name</th><th>Lines</th><th>Status</th><th>Functions &amp; Blockers</th></tr>
+    <tr><td>99</td><td>Azimuth Card Discrete</td><td>35</td><td><span class="status s-pending">Ready</span></td>
+      <td class="notes"><span class="func-tag hw">TST_YAHAB</span> R/W only. No flow control. <b>Can build now</b></td></tr>
+    <tr><td>100</td><td>Current Amplifier Discrete</td><td>44</td><td><span class="status s-pending">Ready</span></td>
+      <td class="notes"><span class="func-tag hw">TST_YAHAB</span> + <span class="func-tag flow">set MASK</span>. No flow control. <b>Can build now</b></td></tr>
+    <tr><td>101</td><td>CPU2 Card Discrete</td><td>20</td><td><span class="status s-pending">Ready</span></td>
+      <td class="notes"><span class="func-tag hw">WR_DIGITAL</span> + <span class="func-tag hw">TST_YAHAB</span>. No flow control. <b>Can build now</b></td></tr>
+    <tr><td>102</td><td>Battery Test</td><td>41*</td><td><span class="status s-pending">Ready</span></td>
+      <td class="notes"><span class="func-tag hw">TST_YAHAB</span> RTC write/read. *Lines 42+ = garbage after test_end. <b>Can build now</b></td></tr>
+    <tr><td>103</td><td>DAC7 Line Test</td><td>28</td><td><span class="status s-pending">Ready</span></td>
+      <td class="notes"><span class="func-tag hw">TST_YAHAB</span> DAC write → A/D read → <span class="func-tag flow">comp_param</span>. <b>Can build now</b></td></tr>
+    <tr><td>104</td><td>Azimuth Force Mode Error 3</td><td>71</td><td><span class="status s-pending">Ready</span></td>
+      <td class="notes"><span class="func-tag hw">TST_YAHAB</span> <span class="func-tag hw">CON_VREF</span> <span class="func-tag hw">CON_RO</span> <span class="func-tag hw">RO_SET</span> <span class="func-tag flow">calculate</span> <span class="func-tag flow">tst</span>. <b>Can build now</b></td></tr>
+    <tr><td>105</td><td>Initialization (AZ velocity)</td><td>93</td><td><span class="status s-blocked">Sub-call</span></td>
+      <td class="notes"><span class="func-tag hw">SCOP_READ</span> <span class="func-tag hw">TC_READ</span> <span class="func-tag hw">RO_SET</span>. <b>Calls test 59 as subroutine</b> — same sub-call problem as 108</td></tr>
+    <tr><td>106</td><td>Write to Elevation (subroutine)</td><td>68</td><td><span class="status s-pending">Manual</span></td>
+      <td class="notes"><span class="func-tag flow">case/label/dec_failur loop</span> + <span class="func-tag flow">return</span>. Pattern known (same as 45/109). Needs manual OTM build.</td></tr>
+    <tr><td>107</td><td>Reset Input Voltages (subroutine)</td><td>26</td><td><span class="status s-pending">Ready</span></td>
+      <td class="notes"><span class="func-tag hw">SERVO_MUX</span> <span class="func-tag hw">CON_AO_DC</span> <span class="func-tag hw">DMM_READ</span>. <code>return</code> at end = harmless skip. <b>Can build now</b></td></tr>
+    <tr><td>108</td><td>AC Input to A/D Card</td><td>158</td><td><span class="status s-blocked">Sub-call</span></td>
+      <td class="notes"><span class="func-tag hw">TST_YAHAB</span> ×18 reads. <b>Calls test 109 ×18</b> — need sub-test call pattern (user will demo). Also <span class="func-tag flow">set VAR=VAR</span> GlobalVar copy.</td></tr>
+    <tr><td>110</td><td>I/O-1 Inputs</td><td>428</td><td><span class="status s-pending">Manual</span></td>
+      <td class="notes"><span class="func-tag hw">TST_YAHAB</span> ×70+ <span class="func-tag hw">SET_DG_PLS</span> ×30+ <span class="func-tag hw">WR_DIGITAL</span> <span class="func-tag hw">RD_DIGITAL</span>. <span class="func-tag flow">case MEAS=PAR 4</span> + <span class="func-tag flow">labels</span>. Pattern known, large test.</td></tr>
+  </table>
+  <div style="padding: 10px 18px; background: #0d1117; font-size: 0.85em; color: #8b949e;">
+    <b style="color:#58a6ff;">Summary:</b> 7 ready to build now (99-104, 107) | 2 need sub-test call (105, 108) | 2 need flow control (106, 110)
+  </div>
+</div>
+
+<!-- ===== BATCH 4: Simple GAL ===== -->
+<div class="batch">
+  <div class="batch-header">
+    <h2>Batch 4 — Simple GAL / YAHAB (TST_YAHAB + DMM + basic)</h2>
+    <span class="badge badge-pending">29 tests</span>
+  </div>
+  <table>
+    <tr><th>#</th><th>Test Name</th><th>Status</th><th>Key Functions</th></tr>
+    <tr><td>24</td><td>CPU2 Interrupts</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>30</td><td>CPU2 Control</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>32</td><td>CPU1 Control</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>35</td><td>I/O-1 Discrete Inputs</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span> <span class="func-tag hw">WR_DIGITAL</span></td></tr>
+    <tr><td>40</td><td>D/A Card Outputs</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span> <span class="func-tag hw">DMM_READ</span></td></tr>
+    <tr><td>42</td><td>D/A Card BIT</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>43</td><td>Write for DAC</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>44</td><td>CPU1 Interrupts</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>52</td><td>Reset Input Voltages</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">CON_AO_DC</span> <span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>53</td><td>Elevation Force Mode Error</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span> <span class="func-tag flow">calculate</span></td></tr>
+    <tr><td>55</td><td>Azimuth Stabilization Speed</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>59</td><td>Reset Voltages</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">CON_AO_DC</span> <span class="func-tag hw">SERVO_MUX</span></td></tr>
+    <tr><td>67</td><td>D/A 10V Test</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span> <span class="func-tag hw">DMM_READ</span></td></tr>
+    <tr><td>68</td><td>A/D Reference Voltages</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span> <span class="func-tag flow">comp_param</span></td></tr>
+    <tr><td>72</td><td>CPU2 Date</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>74</td><td>Gyro Reference Temperature</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>75</td><td>Gyro Discrete</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span> <span class="func-tag hw">WR_DIGITAL</span></td></tr>
+    <tr><td>76</td><td>Gyro Elevation Simulation</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>77</td><td>Gyro Azimuth Simulation</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>79</td><td>Gyro Azimuth BIT</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span> <span class="func-tag flow">comp_param</span></td></tr>
+    <tr><td>91</td><td>Elevation Card Discrete</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>99</td><td>Azimuth Card Discrete</td><td><span class="status s-ongoing">→ Batch 3.5</span></td><td class="notes">Moved to current work</td></tr>
+    <tr><td>100</td><td>Current Amplifier Discrete</td><td><span class="status s-ongoing">→ Batch 3.5</span></td><td class="notes">Moved to current work</td></tr>
+    <tr><td>101</td><td>CPU2 Card Discrete</td><td><span class="status s-ongoing">→ Batch 3.5</span></td><td class="notes">Moved to current work</td></tr>
+    <tr><td>103</td><td>DAC7 Line Test</td><td><span class="status s-ongoing">→ Batch 3.5</span></td><td class="notes">Moved to current work</td></tr>
+    <tr><td>107</td><td>Reset Input Voltages</td><td><span class="status s-ongoing">→ Batch 3.5</span></td><td class="notes">Moved to current work</td></tr>
+    <tr><td>127</td><td>Initialization</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>130</td><td>Initialization</td><td><span class="status s-pending">Pending</span></td><td class="notes">Init sequence</td></tr>
+  </table>
+</div>
+
+<!-- ===== BATCH 5: GAL + RD_DIGITAL ===== -->
+<div class="batch">
+  <div class="batch-header">
+    <h2>Batch 5 — GAL + Digital I/O + Flow Control</h2>
+    <span class="badge badge-blocked">7 tests</span>
+  </div>
+  <table>
+    <tr><th>#</th><th>Test Name</th><th>Status</th><th>Key Functions &amp; Blockers</th></tr>
+    <tr><td>16</td><td>Initialization</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">RD_DIGITAL</span></td></tr>
+    <tr><td>51</td><td>Gyro Stabilization Speed</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">RD_DIGITAL</span> <span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>70</td><td>Gyro Supply Voltage Resistance</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">RD_DIGITAL</span> <span class="func-tag hw">SCOP_READ</span></td></tr>
+    <tr><td>71</td><td>GAL-B Communication</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">RD_DIGITAL</span></td></tr>
+    <tr><td>108</td><td>AC Input to A/D Card</td><td><span class="status s-ongoing">→ Batch 3.5</span></td><td class="notes">Moved to current work (sub-call to 109)</td></tr>
+    <tr><td>110</td><td>I/O-1 Inputs</td><td><span class="status s-ongoing">→ Batch 3.5</span></td><td class="notes">Moved to current work (case/label flow)</td></tr>
+    <tr><td>128</td><td>FIFO</td><td><span class="status s-pending">Pending</span></td><td class="notes"><span class="func-tag hw">RD_DIGITAL</span></td></tr>
+  </table>
+</div>
+
+<!-- ===== BATCH 6: Complex ===== -->
+<div class="batch">
+  <div class="batch-header">
+    <h2>Batch 6 — Complex (AO/Servo/Scope/Comm + Flow Control)</h2>
+    <span class="badge badge-pending">52 tests</span>
+  </div>
+  <table>
+    <tr><th>#</th><th>Test Name</th><th>Key Functions</th></tr>
+    <tr><td>31</td><td>SCU Communication Channel</td><td class="notes"><span class="func-tag hw">INIT_SCU</span> <span class="func-tag hw">SCU_TRANS</span></td></tr>
+    <tr><td>37</td><td>Commander Aiming Communication</td><td class="notes"><span class="func-tag hw">RS232_INIT</span> <span class="func-tag hw">FLIR_TX_RX</span></td></tr>
+    <tr><td>38</td><td>FIFO Communication to PLA</td><td class="notes"><span class="func-tag hw">FIFO functions</span></td></tr>
+    <tr><td>39</td><td>I/O-INT Outputs</td><td class="notes"><span class="func-tag hw">TST_YAHAB</span> <span class="func-tag hw">DMM_READ</span></td></tr>
+    <tr><td>47-50</td><td>Resolvers / Gyro Elevation</td><td class="notes"><span class="func-tag hw">CON_RO</span> <span class="func-tag hw">RO_SET</span> <span class="func-tag hw">CON_VREF</span></td></tr>
+    <tr><td>54,56</td><td>Gyro Mirror/AZ Force</td><td class="notes"><span class="func-tag hw">SCOP_READ</span> <span class="func-tag hw">SERVO_GAIN</span></td></tr>
+    <tr><td>58,60</td><td>EL/AZ Current Amplifier</td><td class="notes"><span class="func-tag hw">SCOP_READ</span> <span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>64-65</td><td>I/O Outputs</td><td class="notes"><span class="func-tag hw">WR_DIGITAL</span> <span class="func-tag hw">DMM_READ</span></td></tr>
+    <tr><td>73</td><td>Measurement Result Pass</td><td class="notes"><span class="func-tag hw">TST_YAHAB</span> <span class="func-tag flow">comp_param</span></td></tr>
+    <tr><td>80-90</td><td>Gyro AZ/EL Speed/Drift/Counter</td><td class="notes"><span class="func-tag hw">SERVO_GAIN</span> <span class="func-tag hw">SCOP_READ</span> <span class="func-tag hw">TC_READ</span></td></tr>
+    <tr><td>92-98</td><td>AZ Drift/Force/Stabilization</td><td class="notes"><span class="func-tag hw">CON_RO</span> <span class="func-tag hw">SCOP_READ</span> <span class="func-tag hw">TST_YAHAB</span></td></tr>
+    <tr><td>104-106</td><td>AZ Force Error / EL Write</td><td class="notes"><span class="func-tag hw">CON_VREF</span> <span class="func-tag hw">RO_SET</span> <span class="func-tag flow">case/label</span></td></tr>
+    <tr><td>111-126</td><td>CPU Memory/Watchdog/Clock</td><td class="notes"><span class="func-tag hw">TST_YAHAB</span> <span class="func-tag hw">GAL functions</span></td></tr>
+  </table>
+  <div style="padding: 10px 18px; background: #0d1117; font-size: 0.85em; color: #8b949e;">
+    All wrapper stubs exist. Main blockers: scope hardware availability + advanced flow control patterns.
+  </div>
+</div>
+
+<!-- ===== BATCH 7: CMD_* Legacy ===== -->
+<div class="batch">
+  <div class="batch-header">
+    <h2>Batch 7 — CMD_* Legacy (Corrupted Binary Conversion)</h2>
+    <span class="badge badge-legacy">15 tests</span>
+  </div>
+  <table>
+    <tr><th>#</th><th>Test Name</th><th>Status</th><th>Notes</th></tr>
+    <tr><td>34</td><td>I/O-2 Discrete Inputs</td><td><span class="status s-legacy">CMD_*</span></td><td class="notes">Contains CMD_ garbage from binary conversion</td></tr>
+    <tr><td>46</td><td>DC Inputs to A/D</td><td><span class="status s-legacy">CMD_*</span></td><td class="notes">CMD_ lines mixed with valid steps</td></tr>
+    <tr><td>57</td><td>Azimuth Gyro Transducer</td><td><span class="status s-legacy">CMD_*</span></td><td class="notes">CMD_ lines</td></tr>
+    <tr><td>78</td><td>Gyro Elevation BIT</td><td><span class="status s-legacy">CMD_*</span></td><td class="notes">CMD_ lines</td></tr>
+    <tr><td>102</td><td>Battery Test</td><td><span class="status s-ongoing">→ Batch 3.5</span></td><td class="notes">Valid until line 41, garbage after test_end</td></tr>
+    <tr><td>132</td><td>Exit from Voltage</td><td><span class="status s-legacy">CMD_*</span></td><td class="notes">CMD_ lines in firmware burn</td></tr>
+    <tr><td>134</td><td>Exit from Voltage</td><td><span class="status s-legacy">CMD_*</span></td><td class="notes">CMD_ lines + <span class="func-tag new">run</span></td></tr>
+    <tr><td>135</td><td>Exit from Voltage</td><td><span class="status s-legacy">CMD_*</span></td><td class="notes">CMD_ lines + <span class="func-tag new">run</span></td></tr>
+    <tr><td>136-142</td><td>Exit from Voltage (7 tests)</td><td><span class="status s-legacy">CMD_*</span></td><td class="notes">All firmware burn variants with CMD_ garbage</td></tr>
+  </table>
+  <div style="padding: 10px 18px; background: #0d1117; font-size: 0.85em; color: #8b949e;">
+    CMD_* lines are artifacts from binary .SEQ→TXT conversion. Valid steps exist between CMD_ lines.
+    Could be recoverable by filtering CMD_ lines and using <code>run</code> wrapper.
+  </div>
+</div>
+
+<!-- ===== Wrapper Functions Status ===== -->
+<div class="wrapper-section">
+  <h2>Wrapper Functions — Implementation Status</h2>
+  <div class="wrapper-grid">
+    <div class="wrapper-item"><span class="name">TST_YAHAB</span><span class="status s-done" style="font-size:0.75em">✓ Impl</span><span class="count">1,404 calls</span></div>
+    <div class="wrapper-item"><span class="name">DMM_SETUP / DMM_READ</span><span class="status s-done" style="font-size:0.75em">✓ Impl</span><span class="count">~300 calls</span></div>
+    <div class="wrapper-item"><span class="name">CON / DISCON</span><span class="status s-done" style="font-size:0.75em">✓ Impl</span><span class="count">~500 calls</span></div>
+    <div class="wrapper-item"><span class="name">CON_MAT / DISCON_MAT</span><span class="status s-done" style="font-size:0.75em">✓ Impl</span><span class="count">~350 calls</span></div>
+    <div class="wrapper-item"><span class="name">WR_DIGITAL / RD_DIGITAL</span><span class="status s-done" style="font-size:0.75em">✓ Stub</span><span class="count">~200 calls</span></div>
+    <div class="wrapper-item"><span class="name">CON_PS_HP / DCON_PS_HP</span><span class="status s-done" style="font-size:0.75em">✓ Impl</span><span class="count">~80 calls</span></div>
+    <div class="wrapper-item"><span class="name">CON_AO_DC / CON_AO_AC</span><span class="status s-done" style="font-size:0.75em">✓ Impl</span><span class="count">~60 calls</span></div>
+    <div class="wrapper-item"><span class="name">SCOP_SETUP / SCOP_READ</span><span class="status s-done" style="font-size:0.75em">✓ Impl</span><span class="count">~50 calls</span></div>
+    <div class="wrapper-item"><span class="name">TC_SETUP / TC_READ</span><span class="status s-done" style="font-size:0.75em">✓ Impl</span><span class="count">~20 calls</span></div>
+    <div class="wrapper-item"><span class="name">SERVO_MUX / SERVO_GAIN</span><span class="status s-done" style="font-size:0.75em">✓ Impl</span><span class="count">~15 calls</span></div>
+    <div class="wrapper-item"><span class="name">CON_VREF / CON_RO / RO_SET</span><span class="status s-done" style="font-size:0.75em">✓ Stub</span><span class="count">~40 calls</span></div>
+    <div class="wrapper-item"><span class="name">SET_DG_PLS</span><span class="status s-done" style="font-size:0.75em">✓ Impl</span><span class="count">~30 calls</span></div>
+    <div class="wrapper-item"><span class="name" style="color:#3fb950">run (NEW)</span><span class="status s-done" style="font-size:0.75em">✓ Stub</span><span class="count">19 calls</span></div>
+    <div class="wrapper-item"><span class="name">RS232 / SDLC / FLIR</span><span class="status s-manual" style="font-size:0.75em">Stub</span><span class="count">~15 calls</span></div>
+    <div class="wrapper-item"><span class="name">SCU / FIFO / GAL</span><span class="status s-manual" style="font-size:0.75em">Stub</span><span class="count">~10 calls</span></div>
+  </div>
+</div>
+
+<!-- ===== Pipeline Tools ===== -->
+<div class="wrapper-section">
+  <h2>Pipeline Tools &amp; Key Learnings</h2>
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; font-size: 0.88em;">
+    <div>
+      <h3 style="color: #58a6ff; margin-bottom: 8px;">Tools</h3>
+      <ul style="padding-left: 20px; line-height: 1.8;">
+        <li><code>create_otm_test.py</code> — JSON → Access DB</li>
+        <li><code>parse_tests.py</code> — TXT → JSON recipes</li>
+        <li><code>dump_otm_test.py</code> — DB → readable output</li>
+        <li><code>export_test_excel.py</code> — TXT → Excel</li>
+        <li><code>analyze_otm_report.py</code> — PDF report analyzer</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="color: #d29922; margin-bottom: 8px;">Pattern Status</h3>
+      <ul style="padding-left: 20px; line-height: 1.8;">
+        <li style="color:#3fb950;">✅ <b>case/label/dec_failur</b> — SOLVED manually (→ If/Else/While/Break). Not yet automated.</li>
+        <li style="color:#3fb950;">✅ <b>Scope DLL</b> — verified: new DLL matches wrapper ✓</li>
+        <li style="color:#3fb950;">✅ <b>set VAR=VAR</b> — solved: Math.GetValue + GlobalVar wiring (used in test 109 step 7)</li>
+        <li style="color:#d29922;">⏳ <b>Sub-test call</b> — <code>call UNCOND 109</code> (tests 108, 105). User will demo in OTM.</li>
+        <li style="color:#8b949e;">📝 <b>MEASURE-8 bug</b> — test 108 reads 9 values but references 10 (original TPG bug)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="timestamp">
+  Generated: 2026-03-15 | MASHA OTM Automation Pipeline
+</div>
+
+</body>
+</html>

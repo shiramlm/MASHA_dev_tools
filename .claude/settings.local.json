@@ -37,7 +37,24 @@
       "Bash(git add:*)",
       "Bash(git rm:*)",
       "Bash(git commit:*)",
-      "Bash(git config:*)"
+      "Bash(git config:*)",
+      "Bash(git:*)",
+      "Bash(gh repo:*)",
+      "Bash(\"C:\\\\Windows\\\\SysWOW64\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -ExecutionPolicy Bypass -File \"C:\\\\tmp\\\\dump_sequences.ps1\")",
+      "Bash(\"C:\\\\Windows\\\\SysWOW64\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\":*)",
+      "Bash(for test:*)",
+      "Read(//c/Users/User/Documents/GitHub/MASHA/automation/tests/**)",
+      "Bash(\"C:\\\\Windows\\\\SysWOW64\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -ExecutionPolicy Bypass -File \"C:\\\\tmp\\\\q1_teststeps.ps1\")",
+      "Bash(\"C:\\\\Windows\\\\SysWOW64\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -ExecutionPolicy Bypass -File \"C:\\\\tmp\\\\q2_stepvarsin.ps1\")",
+      "Bash(\"C:\\\\Windows\\\\SysWOW64\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -ExecutionPolicy Bypass -File \"C:\\\\tmp\\\\q3_stepvarsout.ps1\")",
+      "Bash(\"C:\\\\Windows\\\\SysWOW64\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -ExecutionPolicy Bypass -File \"C:\\\\tmp\\\\q4_localvars.ps1\")",
+      "Bash(\"C:\\\\Windows\\\\SysWOW64\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -ExecutionPolicy Bypass -File \"C:\\\\tmp\\\\q5_more_vars.ps1\")",
+      "Bash(powershell -NoProfile -Command '$a = [System.Reflection.Assembly]::LoadFrom\\(\"C:\\\\Users\\\\User\\\\Documents\\\\GitHub\\\\MASHA\\\\OTM_Drivers\\\\BK2565_SCOPE_Driver.dll\"\\); $a.GetExportedTypes\\(\\) | ForEach-Object { $_.FullName }')",
+      "Bash(powershell -NoProfile -Command '$a = [System.Reflection.Assembly]::LoadFrom\\(\"C:\\\\Users\\\\User\\\\Documents\\\\GitHub\\\\MASHA\\\\OTM_Drivers\\\\BK2565_SCOPE_Driver.dll\"\\); $t = $a.GetType\\(\"BK2565_SCOPE_Driver.BK2565B_Driver\"\\); $t.GetConstructors\\(\\) | ForEach-Object { $params = $_.GetParameters\\(\\) | ForEach-Object { \"$\\($_.ParameterType.Name\\) $\\($_.Name\\)\" }; \"ctor\\($\\($params -join \", \"\\)\\)\" }; $t.GetMethods\\([System.Reflection.BindingFlags]::Public -bor [System.Reflection.BindingFlags]::Instance -bor [System.Reflection.BindingFlags]::DeclaredOnly\\) | ForEach-Object { \"$\\($_.ReturnType.Name\\) $\\($_.Name\\)\\($\\( \\($_.GetParameters\\(\\) | ForEach-Object { \"$\\($_.ParameterType.Name\\) $\\($_.Name\\)\" }\\) -join \", \" \\)\\)\" }')",
+      "Bash(cp \"C:/Users/User/Documents/GitHub/MASHA/OTM_Drivers/BK2565_SCOPE_Driver/bin/Debug/BK2565_SCOPE_Driver.dll\" \"C:/Users/User/Documents/GitHub/MASHA/OTM_Drivers/BK2565_SCOPE_Driver.dll\" && powershell -NoProfile -Command '$a = [System.Reflection.Assembly]::LoadFrom\\(\"C:\\\\Users\\\\User\\\\Documents\\\\GitHub\\\\MASHA\\\\OTM_Drivers\\\\BK2565_SCOPE_Driver.dll\"\\); $a.GetExportedTypes\\(\\) | ForEach-Object { $_.FullName }')",
+      "Bash(for f:*)",
+      "Bash(find \"/c/Users/User/Documents/GitHub/MASHA\" -type f \\\\\\( -name \"*.SEQ\" -o -name \"*.seq\" -o -name \"*.TBL\" -o -name \"*.tbl\" -o -name \"*.BIN\" -o -name \"*.bin\" \\\\\\) 2>/dev/null | head -20)",
+      "Bash(for t:*)"
     ]
   }
 }
