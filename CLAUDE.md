@@ -53,24 +53,34 @@ python automation/create_otm_test.py 31 --force       # Delete + recreate
 python automation/create_otm_test.py 31 --dry-run     # Preview without inserting
 ```
 
-### Current DB State (2026-03-14) — 11 automated + 4 manual
-| Test | # | Steps | Category |
-|------|---|-------|----------|
-| 17_Partial Test | 17 | 1 | No-op (set variable, disabled) |
-| 18_Reset | 18 | 1 | Single RESET |
-| 28_ELBIT Sequential Programming | 28 | 16 | Firmware burn (CON, screens, run, cleanup) |
-| 33_Program CPU ELOP | 33 | 16 | Firmware burn (ELOP) |
-| 36_LED Test | 36 | 15 | Power, delays, LED checks |
-| 45_Initialization | 45 | 49 | A/D stability loop + flow control |
-| 61_Program CPU ELBIT | 61 | 16 | Firmware burn (ELBIT) |
-| 62_Program CPU ELOP | 62 | 16 | Firmware burn (ELOP) |
-| 63_Exit from Voltage | 63 | 13 | ON/OFF switch, LED checks |
-| 69_Gyro Supply Voltages | 69 | 54 | Scope measurements (awaiting hardware) |
-| 109_Absolute | 109 | 8 | Math (verified working) |
-| ITECH2700 | - | - | PS driver test (manual) |
-| DMM | - | - | DMM driver test (manual) |
-| SCOPE | - | - | Scope driver test (manual) |
-| RELAY | - | - | Relay driver test (manual) |
+### Current DB State (2026-03-15) — 18 automated + 4 manual
+Working DB: `YAHAB_TestsDefinitions.data` (base=batch3V_1 + batch 3.5)
+Git branch: `batch-3.5`
+
+| Test | # | Steps | Batch |
+|------|---|-------|-------|
+| 17_Partial Test | 17 | 1 | 3.0 |
+| 18_Reset | 18 | 1 | 3.0 |
+| 28_ELBIT Sequential Programming | 28 | 16 | 3.0 |
+| 33_Program CPU ELOP | 33 | 16 | 3.0 |
+| 36_LED Test | 36 | 15 | 3.0 |
+| 45_Initialization | 45 | 49 | 2.5 |
+| 61_Program CPU ELBIT | 61 | 16 | 3.0 |
+| 62_Program CPU ELOP | 62 | 16 | 3.0 |
+| 63_Exit from Voltage | 63 | 13 | 3.0 |
+| 69_Gyro Supply Voltages | 69 | 54 | 2.5 (needs testing) |
+| **99_Azimuth Card Discrete** | **99** | **18** | **3.5** |
+| **100_Current Amplifier Discrete** | **100** | **20** | **3.5** |
+| **101_CPU2 Card Discrete** | **101** | **10** | **3.5** |
+| **102_Battery Test** | **102** | **18** | **3.5** |
+| **103_DAC7 Line Test** | **103** | **14** | **3.5** |
+| **104_Azimuth Force Mode Error 3** | **104** | **34** | **3.5** |
+| **107_Reset Input Voltages** | **107** | **14** | **3.5** |
+| 109_Absolute | 109 | 8 | 2.5 (verified) |
+| ITECH2700 | - | - | manual |
+| DMM | - | - | manual |
+| SCOPE | - | - | manual |
+| RELAY | - | - | manual |
 
 ### DEMO Test (#900) - Hardware Validation
 A hand-crafted test for validating Power Supply and DMM wrapper functions.

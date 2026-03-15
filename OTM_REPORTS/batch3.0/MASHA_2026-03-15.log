@@ -1,0 +1,156 @@
+2026-03-15 18:54:43.178 | SystemFunctions.RESET | CALLED | mode=4
+2026-03-15 18:54:43.178 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-15 18:54:43.182 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-15 18:54:43.247 | HardwareManager.EnsureInitialized | CALLED | Config loaded
+2026-03-15 18:54:43.255 | HardwareManager.GetMatrix | CALLED | Loaded from C:\Program Files (x86)\OTM\OTM Drivers\MASHA\Config.ini
+2026-03-15 18:54:43.255 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-15 18:54:46.015 | MatrixFunctions.CON | CALLED | device=J7-22
+2026-03-15 18:54:46.015 | MatrixFunctions.CON | CALLED | 'J7-22' -> Card=7, Relay=22, action=ON OK
+2026-03-15 18:54:46.015 | MatrixFunctions.CON | CALLED | device=J1-27
+2026-03-15 18:54:46.015 | MatrixFunctions.CON | CALLED | 'J1-27' -> Card=1, Relay=27, action=ON OK
+2026-03-15 18:54:46.015 | MatrixFunctions.CON | CALLED | device=J1-28
+2026-03-15 18:54:46.015 | MatrixFunctions.CON | CALLED | 'J1-28' -> Card=1, Relay=28, action=ON OK
+2026-03-15 18:54:46.050 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-15 18:54:48.095 | HardwareManager.GetPs | CALLED | Failed to connect to PS: SCPI TCP connect timed out.
+2026-03-15 18:54:48.095 | PowerSupplyFunctions.CON_PS_HP | CALLED | ERROR: SCPI TCP connect timed out.
+2026-03-15 18:54:48.105 | SerialFunctions.run | CALLED | program=dnldelbm, p2=0, p3=0, p4=0
+2026-03-15 18:54:49.308 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-15 18:54:51.311 | HardwareManager.GetPs | CALLED | Failed to connect to PS: SCPI TCP connect timed out.
+2026-03-15 18:54:51.311 | PowerSupplyFunctions.DCON_PS_HP | CALLED | ERROR: SCPI TCP connect timed out.
+2026-03-15 18:54:51.318 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-15 18:54:51.322 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-15 18:54:51.322 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-15 18:54:51.324 | SystemFunctions.IdrClrFlg | CALLED | label=???? ????, param2=, param3=, param4=
+2026-03-15 18:54:51.324 | SystemFunctions.IdrClrFlg | CALLED | label=A :?????, param2=, param3=, param4=
+2026-03-15 18:54:51.324 | SystemFunctions.IdrClrFlg | CALLED | label=B :?????, param2=, param3=, param4=
+2026-03-15 18:54:51.324 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-15 18:54:51.324 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-15 18:54:51.324 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-15 18:54:53.715 | MatrixFunctions.CON | CALLED | device=J7-21
+2026-03-15 18:54:53.715 | MatrixFunctions.CON | CALLED | 'J7-21' -> Card=7, Relay=21, action=ON OK
+2026-03-15 18:54:53.715 | MatrixFunctions.CON | CALLED | device=J7-33
+2026-03-15 18:54:53.715 | MatrixFunctions.CON | CALLED | 'J7-33' -> Card=7, Relay=33, action=ON OK
+2026-03-15 18:54:53.715 | MatrixFunctions.CON | CALLED | device=J7-47
+2026-03-15 18:54:53.715 | MatrixFunctions.CON | CALLED | 'J7-47' -> Card=7, Relay=47, action=ON OK
+2026-03-15 18:54:53.715 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-15 18:54:55.725 | HardwareManager.GetPs | CALLED | Failed to connect to PS: SCPI TCP connect timed out.
+2026-03-15 18:54:55.725 | PowerSupplyFunctions.CON_PS_HP | CALLED | ERROR: SCPI TCP connect timed out.
+2026-03-15 18:54:55.731 | SerialFunctions.run | CALLED | program=dnldelom, p2=0, p3=0, p4=0
+2026-03-15 18:54:56.794 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-15 18:54:58.802 | HardwareManager.GetPs | CALLED | Failed to connect to PS: SCPI TCP connect timed out.
+2026-03-15 18:54:58.802 | PowerSupplyFunctions.DCON_PS_HP | CALLED | ERROR: SCPI TCP connect timed out.
+2026-03-15 18:54:58.808 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-15 18:54:58.812 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-15 18:54:58.812 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-15 18:54:58.815 | SystemFunctions.IdrClrFlg | CALLED | label=???? ????, param2=, param3=, param4=
+2026-03-15 18:54:58.815 | SystemFunctions.IdrClrFlg | CALLED | label=A :?????, param2=, param3=, param4=
+2026-03-15 18:54:58.815 | SystemFunctions.IdrClrFlg | CALLED | label=B :?????, param2=, param3=, param4=
+2026-03-15 18:54:58.815 | SystemFunctions.IdrClrFlg | CALLED | label=???? ????, param2=, param3=, param4=
+2026-03-15 18:54:58.815 | SystemFunctions.idr | CALLED | label=???? ????, param2=, param3=, param4=
+2026-03-15 18:54:59.921 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-15 18:55:01.928 | HardwareManager.GetPs | CALLED | Failed to connect to PS: SCPI TCP connect timed out.
+2026-03-15 18:55:01.928 | PowerSupplyFunctions.CON_PS_HP | CALLED | ERROR: SCPI TCP connect timed out.
+2026-03-15 18:55:01.934 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-15 18:55:01.934 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-15 18:55:17.995 | SystemFunctions.IdrClrFlg | CALLED | label=???? ????, param2=, param3=, param4=
+2026-03-15 18:55:17.995 | SystemFunctions.idr | CALLED | label=???? ????, param2=, param3=, param4=
+2026-03-15 18:55:17.995 | SystemFunctions.IdrClrFlg | CALLED | label=A :?????, param2=, param3=, param4=
+2026-03-15 18:55:17.995 | SystemFunctions.IdrClrFlg | CALLED | label=B :?????, param2=, param3=, param4=
+2026-03-15 18:55:23.134 | AnalogOutputFunctions.CON_AO_AC | CALLED | amplitude=1V -> 1V, frequency=0.1HZ -> 0.1Hz
+2026-03-15 18:55:23.561 | HardwareManager.WriteAoWaveform | CALLED | 'AC_OUT' (Dev1/ao0) AC: 1V @ 0.1Hz, rate=10000
+2026-03-15 18:55:23.561 | MatrixFunctions.CON | CALLED | device=J5-80
+2026-03-15 18:55:23.561 | MatrixFunctions.CON | CALLED | 'J5-80' -> Card=5, Relay=80, action=ON OK
+2026-03-15 18:55:24.802 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:25.011 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:25.200 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:25.404 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:25.414 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:25.619 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:25.632 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:25.835 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:25.849 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:26.051 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:26.062 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:26.270 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:26.277 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:26.481 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$400A, value=-, direction=
+2026-03-15 18:55:26.491 | MatrixFunctions.DISCON | CALLED | device=J5-80
+2026-03-15 18:55:26.491 | MatrixFunctions.DISCON | CALLED | 'J5-80' -> Card=5, Relay=80, action=OFF OK
+2026-03-15 18:55:26.500 | AnalogOutputFunctions.CON_AO_AC | CALLED | amplitude=1V -> 1V, frequency=0.1HZ -> 0.1Hz
+2026-03-15 18:55:26.532 | HardwareManager.WriteAoWaveform | CALLED | 'AC_OUT' (Dev1/ao0) AC: 1V @ 0.1Hz, rate=10000
+2026-03-15 18:55:26.532 | MatrixFunctions.CON | CALLED | device=J5-87
+2026-03-15 18:55:26.532 | MatrixFunctions.CON | CALLED | 'J5-87' -> Card=5, Relay=87, action=ON OK
+2026-03-15 18:55:27.739 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$410A, value=-, direction=
+2026-03-15 18:55:27.941 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$410A, value=-, direction=
+2026-03-15 18:55:27.952 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$410A, value=-, direction=
+2026-03-15 18:55:28.158 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$410A, value=-, direction=
+2026-03-15 18:55:28.366 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$410A, value=-, direction=
+2026-03-15 18:55:28.561 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$410A, value=-, direction=
+2026-03-15 18:55:28.582 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$410A, value=-, direction=
+2026-03-15 18:55:28.785 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$410A, value=-, direction=
+2026-03-15 18:55:28.793 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$410A, value=-, direction=
+2026-03-15 18:55:29.001 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$410A, value=-, direction=
+2026-03-15 18:55:29.012 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$410A, value=-, direction=
+2026-03-15 18:55:29.219 | YahabFunctions.TST_YAHAB | CALLED | command=$00C6, address=$410A, value=-, direction=
+2026-03-15 18:55:29.229 | MatrixFunctions.DISCON | CALLED | device=J5-87
+2026-03-15 18:55:29.229 | MatrixFunctions.DISCON | CALLED | 'J5-87' -> Card=5, Relay=87, action=OFF OK
+2026-03-15 18:55:29.229 | MeasurementFunctions.tst | CALLED | measured=0, expected=0, tolerance=±0, range=[0,0], pass=True
+2026-03-15 18:55:29.229 | AnalogOutputFunctions.DCON_AO_AC | CALLED | channel=1
+2026-03-15 18:55:29.236 | HardwareManager.StopAoChannel | CALLED | Stopped AO channel 'AC_OUT'
+2026-03-15 18:55:29.236 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-15 18:55:29.236 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-15 18:55:29.236 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-15 18:55:36.600 | MatrixFunctions.CON | CALLED | device=J7-22
+2026-03-15 18:55:36.600 | MatrixFunctions.CON | CALLED | 'J7-22' -> Card=7, Relay=22, action=ON OK
+2026-03-15 18:55:36.600 | MatrixFunctions.CON | CALLED | device=J1-27
+2026-03-15 18:55:36.600 | MatrixFunctions.CON | CALLED | 'J1-27' -> Card=1, Relay=27, action=ON OK
+2026-03-15 18:55:36.600 | MatrixFunctions.CON | CALLED | device=J1-28
+2026-03-15 18:55:36.600 | MatrixFunctions.CON | CALLED | 'J1-28' -> Card=1, Relay=28, action=ON OK
+2026-03-15 18:55:36.600 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-15 18:55:38.610 | HardwareManager.GetPs | CALLED | Failed to connect to PS: SCPI TCP connect timed out.
+2026-03-15 18:55:38.610 | PowerSupplyFunctions.CON_PS_HP | CALLED | ERROR: SCPI TCP connect timed out.
+2026-03-15 18:55:38.618 | SerialFunctions.run | CALLED | program=dnldelbi, p2=0, p3=0, p4=0
+2026-03-15 18:55:41.022 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-15 18:55:43.029 | HardwareManager.GetPs | CALLED | Failed to connect to PS: SCPI TCP connect timed out.
+2026-03-15 18:55:43.029 | PowerSupplyFunctions.DCON_PS_HP | CALLED | ERROR: SCPI TCP connect timed out.
+2026-03-15 18:55:43.036 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-15 18:55:43.036 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-15 18:55:43.036 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-15 18:55:43.039 | SystemFunctions.IdrClrFlg | CALLED | label=???? ????, param2=, param3=, param4=
+2026-03-15 18:55:43.039 | SystemFunctions.IdrClrFlg | CALLED | label=A :?????, param2=, param3=, param4=
+2026-03-15 18:55:43.039 | SystemFunctions.IdrClrFlg | CALLED | label=B :?????, param2=, param3=, param4=
+2026-03-15 18:55:43.045 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-15 18:55:43.049 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-15 18:55:43.049 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-15 18:55:49.186 | MatrixFunctions.CON | CALLED | device=J7-21
+2026-03-15 18:55:49.186 | MatrixFunctions.CON | CALLED | 'J7-21' -> Card=7, Relay=21, action=ON OK
+2026-03-15 18:55:49.186 | MatrixFunctions.CON | CALLED | device=J7-33
+2026-03-15 18:55:49.186 | MatrixFunctions.CON | CALLED | 'J7-33' -> Card=7, Relay=33, action=ON OK
+2026-03-15 18:55:49.186 | MatrixFunctions.CON | CALLED | device=J7-47
+2026-03-15 18:55:49.186 | MatrixFunctions.CON | CALLED | 'J7-47' -> Card=7, Relay=47, action=ON OK
+2026-03-15 18:55:49.186 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-15 18:55:51.194 | HardwareManager.GetPs | CALLED | Failed to connect to PS: SCPI TCP connect timed out.
+2026-03-15 18:55:51.194 | PowerSupplyFunctions.CON_PS_HP | CALLED | ERROR: SCPI TCP connect timed out.
+2026-03-15 18:55:51.203 | SerialFunctions.run | CALLED | program=dnldelop, p2=0, p3=0, p4=0
+2026-03-15 18:55:53.825 | PowerSupplyFunctions.DCON_PS_HP | CALLED |
+2026-03-15 18:55:55.827 | HardwareManager.GetPs | CALLED | Failed to connect to PS: SCPI TCP connect timed out.
+2026-03-15 18:55:55.827 | PowerSupplyFunctions.DCON_PS_HP | CALLED | ERROR: SCPI TCP connect timed out.
+2026-03-15 18:55:55.833 | SystemFunctions.RESET | CALLED | mode=RESET NO.4
+2026-03-15 18:55:55.835 | MatrixFunctions.DISCON | CALLED | device=+5V(PS-02)
+2026-03-15 18:55:55.835 | MatrixFunctions.DISCON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-15 18:55:55.837 | SystemFunctions.IdrClrFlg | CALLED | label=???? ????, param2=, param3=, param4=
+2026-03-15 18:55:55.837 | SystemFunctions.IdrClrFlg | CALLED | label=A :?????, param2=, param3=, param4=
+2026-03-15 18:55:55.839 | SystemFunctions.IdrClrFlg | CALLED | label=B :?????, param2=, param3=, param4=
+2026-03-15 18:55:55.839 | SystemFunctions.IdrClrFlg | CALLED | label=???? ????, param2=, param3=, param4=
+2026-03-15 18:55:55.839 | SystemFunctions.idr | CALLED | label=???? ????, param2=, param3=, param4=
+2026-03-15 18:56:05.080 | MatrixFunctions.CON | CALLED | device=J2-25-40
+2026-03-15 18:56:05.080 | MatrixFunctions.CON | CALLED | 'J2-25-40' -> Card=2, Relay=25, action=ON OK
+2026-03-15 18:56:05.080 | PowerSupplyFunctions.CON_PS_HP | CALLED | voltage=24V, connection=V-4Hi/4Lo, reference=V/GND, currentLimit=4A
+2026-03-15 18:56:07.089 | HardwareManager.GetPs | CALLED | Failed to connect to PS: SCPI TCP connect timed out.
+2026-03-15 18:56:07.089 | PowerSupplyFunctions.CON_PS_HP | CALLED | ERROR: SCPI TCP connect timed out.
+2026-03-15 18:56:07.098 | MatrixFunctions.CON | CALLED | device=+5V(PS-02)
+2026-03-15 18:56:07.098 | MatrixFunctions.CON | CALLED | ERROR: Device '+5V(PS-02)' not found in Config.ini [MATRIX_PINS]
+2026-03-15 18:56:10.308 | SystemFunctions.IdrClrFlg | CALLED | label=???? ????, param2=, param3=, param4=
+2026-03-15 18:56:10.308 | SystemFunctions.idr | CALLED | label=???? ????, param2=, param3=, param4=
+2026-03-15 18:56:10.308 | SystemFunctions.IdrClrFlg | CALLED | label=A :?????, param2=, param3=, param4=
+2026-03-15 18:56:10.308 | SystemFunctions.IdrClrFlg | CALLED | label=B :?????, param2=, param3=, param4=

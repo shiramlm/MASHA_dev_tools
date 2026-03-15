@@ -9,28 +9,22 @@ nul
 
 # PDFs (large manuals)
 *.pdf
+# Keep OTM test reports
+!OTM_REPORTS/**/*.pdf
 
 # OTM installation & binaries
 OTM/
-Orion/*
+Orion/
 AUTOMATION_CLAUDE/
 
-# Keep DB templates + YAHAB batch .data files
+# Keep DB template as example
 !Orion/OTM/
-Orion/OTM/*
 !Orion/OTM/DB/
-Orion/OTM/DB/*
 !Orion/OTM/DB/Templates/
-Orion/OTM/DB/Templates/*
 !Orion/OTM/DB/Templates/TestsDefinitions.data
-!Orion/OTM/DB/UUTs/
-Orion/OTM/DB/UUTs/*
-!Orion/OTM/DB/UUTs/YAHAB/
-Orion/OTM/DB/UUTs/YAHAB/*
-!Orion/OTM/DB/UUTs/YAHAB/*.data
-!Orion/OTM/DB/UUTs/YAHAB/archive/
-Orion/OTM/DB/UUTs/YAHAB/archive/*
-!Orion/OTM/DB/UUTs/YAHAB/archive/*.data
+
+# Temp scripts
+tmp_*
 
 # Driver binaries
 OTM_Drivers/
