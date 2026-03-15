@@ -1,0 +1,426 @@
+{
+  "test_file": "101.txt",
+  "test_number": "75",
+  "test_purpose": "******************************************************",
+  "total_steps": 20,
+  "step_summary": {
+    "wrapper_functions": 9,
+    "otm_flow_functions": 11,
+    "wrapper_pending": 0,
+    "unresolvable": 0
+  },
+  "steps": [
+    {
+      "line": 1,
+      "function": "test",
+      "category": "otm_flow",
+      "params": {
+        "param1": "75"
+      },
+      "otm_note": "Set test number in OTM test header"
+    },
+    {
+      "line": 2,
+      "function": "idr",
+      "category": "wrapper",
+      "class": "SystemFunctions",
+      "method": "idr",
+      "named_params": {
+        "label": "A :אתחול"
+      },
+      "otm_instruction": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.SystemFunctions",
+        "function": "idr",
+        "inputs": [
+          {
+            "name": "label",
+            "value": "A :אתחול"
+          }
+        ],
+        "outputs": []
+      }
+    },
+    {
+      "line": 3,
+      "function": "screen",
+      "category": "otm_flow",
+      "params": {
+        "param1": "50",
+        "param2": "NO STOP"
+      },
+      "result": "OK",
+      "otm_note": "Configure screen display"
+    },
+    {
+      "line": 4,
+      "function": "remark",
+      "category": "otm_flow",
+      "params": {
+        "param1": "******************************************************"
+      },
+      "otm_note": "Add as comment/remark in OTM step"
+    },
+    {
+      "line": 5,
+      "function": "remark",
+      "category": "otm_flow",
+      "params": {
+        "param1": "PORT \"DISCRD~\""
+      },
+      "otm_note": "Add as comment/remark in OTM step"
+    },
+    {
+      "line": 6,
+      "function": "remark",
+      "category": "otm_flow",
+      "params": {
+        "param1": "======================================================"
+      },
+      "otm_note": "Add as comment/remark in OTM step"
+    },
+    {
+      "line": 7,
+      "function": "WR_DIGITAL",
+      "category": "wrapper",
+      "class": "DigitalFunctions",
+      "method": "WR_DIGITAL",
+      "named_params": {
+        "pin": "A-J5/96",
+        "bitCount": "1",
+        "value": "1"
+      },
+      "otm_instruction": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.DigitalFunctions",
+        "function": "WR_DIGITAL",
+        "inputs": [
+          {
+            "name": "pin",
+            "value": "A-J5/96"
+          },
+          {
+            "name": "bitCount",
+            "value": "1"
+          },
+          {
+            "name": "value",
+            "value": "1"
+          }
+        ],
+        "outputs": []
+      }
+    },
+    {
+      "line": 8,
+      "function": "WR_DIGITAL",
+      "category": "wrapper",
+      "class": "DigitalFunctions",
+      "method": "WR_DIGITAL",
+      "named_params": {
+        "pin": "A-J5/95",
+        "bitCount": "1",
+        "value": "0"
+      },
+      "otm_instruction": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.DigitalFunctions",
+        "function": "WR_DIGITAL",
+        "inputs": [
+          {
+            "name": "pin",
+            "value": "A-J5/95"
+          },
+          {
+            "name": "bitCount",
+            "value": "1"
+          },
+          {
+            "name": "value",
+            "value": "0"
+          }
+        ],
+        "outputs": []
+      }
+    },
+    {
+      "line": 9,
+      "function": "WR_DIGITAL",
+      "category": "wrapper",
+      "class": "DigitalFunctions",
+      "method": "WR_DIGITAL",
+      "named_params": {
+        "pin": "A-J5/94",
+        "bitCount": "1",
+        "value": "1"
+      },
+      "otm_instruction": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.DigitalFunctions",
+        "function": "WR_DIGITAL",
+        "inputs": [
+          {
+            "name": "pin",
+            "value": "A-J5/94"
+          },
+          {
+            "name": "bitCount",
+            "value": "1"
+          },
+          {
+            "name": "value",
+            "value": "1"
+          }
+        ],
+        "outputs": []
+      }
+    },
+    {
+      "line": 10,
+      "function": "TST_YAHAB",
+      "category": "wrapper",
+      "class": "YahabFunctions",
+      "method": "TST_YAHAB",
+      "named_params": {
+        "command": "$00D4",
+        "address": "$0080",
+        "value": "$F000",
+        "direction": "-"
+      },
+      "otm_instruction": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.YahabFunctions",
+        "function": "TST_YAHAB",
+        "inputs": [
+          {
+            "name": "command",
+            "value": "$00D4"
+          },
+          {
+            "name": "address",
+            "value": "$0080"
+          },
+          {
+            "name": "value",
+            "value": "$F000"
+          },
+          {
+            "name": "direction",
+            "value": "-"
+          }
+        ],
+        "outputs": [
+          {
+            "name": "<-- RetVal",
+            "type": "double"
+          }
+        ],
+        "expected_result": "$2000"
+      },
+      "result": "$2000"
+    },
+    {
+      "line": 11,
+      "function": "remark",
+      "category": "otm_flow",
+      "params": {
+        "param1": "-------------------------------------------"
+      },
+      "otm_note": "Add as comment/remark in OTM step"
+    },
+    {
+      "line": 12,
+      "function": "WR_DIGITAL",
+      "category": "wrapper",
+      "class": "DigitalFunctions",
+      "method": "WR_DIGITAL",
+      "named_params": {
+        "pin": "A-J5/96",
+        "bitCount": "1",
+        "value": "0"
+      },
+      "otm_instruction": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.DigitalFunctions",
+        "function": "WR_DIGITAL",
+        "inputs": [
+          {
+            "name": "pin",
+            "value": "A-J5/96"
+          },
+          {
+            "name": "bitCount",
+            "value": "1"
+          },
+          {
+            "name": "value",
+            "value": "0"
+          }
+        ],
+        "outputs": []
+      }
+    },
+    {
+      "line": 13,
+      "function": "WR_DIGITAL",
+      "category": "wrapper",
+      "class": "DigitalFunctions",
+      "method": "WR_DIGITAL",
+      "named_params": {
+        "pin": "A-J5/95",
+        "bitCount": "1",
+        "value": "1"
+      },
+      "otm_instruction": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.DigitalFunctions",
+        "function": "WR_DIGITAL",
+        "inputs": [
+          {
+            "name": "pin",
+            "value": "A-J5/95"
+          },
+          {
+            "name": "bitCount",
+            "value": "1"
+          },
+          {
+            "name": "value",
+            "value": "1"
+          }
+        ],
+        "outputs": []
+      }
+    },
+    {
+      "line": 14,
+      "function": "WR_DIGITAL",
+      "category": "wrapper",
+      "class": "DigitalFunctions",
+      "method": "WR_DIGITAL",
+      "named_params": {
+        "pin": "A-J5/94",
+        "bitCount": "1",
+        "value": "0"
+      },
+      "otm_instruction": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.DigitalFunctions",
+        "function": "WR_DIGITAL",
+        "inputs": [
+          {
+            "name": "pin",
+            "value": "A-J5/94"
+          },
+          {
+            "name": "bitCount",
+            "value": "1"
+          },
+          {
+            "name": "value",
+            "value": "0"
+          }
+        ],
+        "outputs": []
+      }
+    },
+    {
+      "line": 15,
+      "function": "TST_YAHAB",
+      "category": "wrapper",
+      "class": "YahabFunctions",
+      "method": "TST_YAHAB",
+      "named_params": {
+        "command": "$00D4",
+        "address": "$0080",
+        "value": "$F000",
+        "direction": "-"
+      },
+      "otm_instruction": {
+        "dll": "MASHA_Wrapper.dll",
+        "class": "MASHA_Wrapper.YahabFunctions",
+        "function": "TST_YAHAB",
+        "inputs": [
+          {
+            "name": "command",
+            "value": "$00D4"
+          },
+          {
+            "name": "address",
+            "value": "$0080"
+          },
+          {
+            "name": "value",
+            "value": "$F000"
+          },
+          {
+            "name": "direction",
+            "value": "-"
+          }
+        ],
+        "outputs": [
+          {
+            "name": "<-- RetVal",
+            "type": "double"
+          }
+        ],
+        "expected_result": "$5000"
+      },
+      "result": "$5000"
+    },
+    {
+      "line": 16,
+      "function": "remark",
+      "category": "otm_flow",
+      "params": {
+        "param1": "------------------------------------------------------"
+      },
+      "otm_note": "Add as comment/remark in OTM step"
+    },
+    {
+      "line": 17,
+      "function": "remark",
+      "category": "otm_flow",
+      "params": {
+        "param1": "קטע סטנדרטי לחיווי תוצאות בדיקה"
+      },
+      "otm_note": "Add as comment/remark in OTM step"
+    },
+    {
+      "line": 18,
+      "function": "call",
+      "category": "otm_flow",
+      "params": {
+        "param1": "UNCOND",
+        "param2": "קטע סטנדרט",
+        "param3": "התחלת הקטע",
+        "param4": "0"
+      },
+      "otm_note": "Call subroutine sequence"
+    },
+    {
+      "line": 19,
+      "function": "remark",
+      "category": "otm_flow",
+      "params": {
+        "param1": "------------------------------------------------------"
+      },
+      "otm_note": "Add as comment/remark in OTM step"
+    },
+    {
+      "line": 20,
+      "function": "test_end",
+      "category": "otm_flow",
+      "params": {},
+      "otm_note": "End of test block"
+    }
+  ],
+  "measurement_points": [],
+  "variables_used": [],
+  "devices_used": [],
+  "pins_used": [
+    "A-J5/94",
+    "A-J5/95",
+    "A-J5/96"
+  ]
+}

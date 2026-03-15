@@ -5416,7 +5416,7 @@
       "parameters": [
         {
           "index": 1,
-          "name": "address",
+          "name": "pin",
           "type": "string",
           "examples": [
             "A-J5/94",
@@ -5428,9 +5428,18 @@
         },
         {
           "index": 2,
+          "name": "bitCount",
+          "type": "string",
+          "examples": [
+            "1"
+          ]
+        },
+        {
+          "index": 3,
           "name": "value",
           "type": "string",
           "examples": [
+            "0",
             "1"
           ]
         }
@@ -5441,16 +5450,11 @@
         "class": "MASHA_Wrapper.DigitalFunctions",
         "function": "WR_DIGITAL",
         "inputs": [
-          "Param1->address",
-          "Param2->value"
+          "Param1->pin",
+          "Param2->bitCount",
+          "Param3->value"
         ],
         "outputs": []
-      },
-      "signature_mismatch": {
-        "chk_params": 3,
-        "cs_input_params": 2,
-        "cs_total_params": 2,
-        "note": "CHK.TBL declares 3 params, C# has 2 input params. TXT files use CHK.TBL count."
       }
     },
     "ai_start": {

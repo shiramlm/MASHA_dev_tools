@@ -558,7 +558,7 @@ def _descriptive_name(func_name, inputs, named_params=None, expected_result="",
     # --- Digital I/O ---
     if fu == "WR_DIGITAL":
         pin = params.get("param1") or inp_map.get("pin", "") or inp_map.get("param1", "")
-        val = params.get("param2") or inp_map.get("value", "") or inp_map.get("param2", "")
+        val = params.get("param3") or inp_map.get("value", "") or inp_map.get("param3", "")
         on_off = "ON" if str(val) == "1" else "OFF" if str(val) == "0" else val
         return f"Digital Write: {clean_pin(pin)} {on_off}"
 
@@ -592,8 +592,14 @@ def _descriptive_name(func_name, inputs, named_params=None, expected_result="",
     if fu == "TST_YAHAB":
         signal = last_signal_remark or ""
         addr = params.get("param2") or inp_map.get("address", "") or inp_map.get("param2", "")
-        direction = params.get("param4") or inp_map.get("direction", "") or inp_map.get("param4", "")
-        rw = "Read" if direction and direction.upper().startswith("R") else "Write"
+        cmd = params.get("param1") or inp_map.get("command", "") or inp_map.get("param1", "")
+        # Even commands = read, odd commands = write (YAHAB convention)
+        # $00C4/$00C6/$00D4 = read, $00C5/$00C7/$00D5 = write
+        cmd_hex = cmd.upper().replace("$", "")
+        try:
+            rw = "Read" if int(cmd_hex, 16) % 2 == 0 else "Write"
+        except ValueError:
+            rw = "Write"
         if signal:
             return f"YAHAB {rw} {addr}: {signal}"
         return f"YAHAB {rw} {addr}"
@@ -1163,34 +1169,11 @@ def build_test_sql(test_num, recipe, mapping, tolerances=None):
                     steps_data.append(step_info)
                     pos += 1
                 else:
-                    # NO STOP - status display using Progressbar.Display
-                    diag_remark = ", ".join(remark_buffer) if remark_buffer else ""
-                    remark_buffer = []
-
-                    pb_inputs = []
-                    for p in PROGRESSBAR_DEFAULTS:
-                        inp = dict(p)
-                        if inp["name"] == "formCaption":
-                            inp["value"] = msg_caption
-                        elif inp["name"] == "message":
-                            inp["value"] = msg_body if msg_body else msg_caption
-                        pb_inputs.append(inp)
-
-                    step_info = {
-                        "name": msg_caption if msg_caption else "Status display",
-                        "dll": SYSTEM_DLL,
-                        "class": "TestExecutive.Progressbar",
-                        "function": "Display",
-                        "full_function": PROGRESSBAR_FULL_SIGNATURE,
-                        "inputs": pb_inputs,
-                        "outputs": [],
-                        "expected_result": "",
-                        "pos": pos,
-                        "category": "system",
-                        "diagnostic_remark": diag_remark if diag_remark else msg_remark,
-                    }
-                    steps_data.append(step_info)
-                    pos += 1
+                    # NO STOP - status display only, no operator action needed.
+                    # Progressbar.Display requires SetValue+Close to work properly
+                    # (OTM manual 7.8.2), so we skip it and just add to remark buffer.
+                    if msg_remark and msg_remark != "status display":
+                        remark_buffer.append(msg_remark)
 
             elif func_name == "delay":
                 # Replace delay with OTM SystemSteps.Wait
