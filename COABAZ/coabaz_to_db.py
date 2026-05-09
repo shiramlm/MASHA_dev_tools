@@ -145,6 +145,8 @@ def parse_plan(seq_num):
         outputs = []
         # Parse String output (RD_DIGITAL: "HIGH"/"LOW"/hex criteria)
         sm = re.search(r'Output: <-- RetVal, String, \[([^\]]+)\]\s*display=(.+)', block)
+        # Parse String output with no criteria (TC_READ String overload)
+        sm_nc = re.search(r'Output: <-- RetVal, String, no criteria display=(.+)', block)
         # Parse output line — upper-bound only format  [X <= max]
         om_upper = re.search(r'Output: <-- RetVal, Double, \[X <= (-?[\d.]+)\] unit_id=(\d+), precision=(\d+), display=(.+)', block)
         # Parse output line — range format
@@ -156,6 +158,14 @@ def parse_plan(seq_num):
                 "comp": 1, "unit_id": 0, "precision": 2,
                 "display": sm.group(2).strip(),
                 "string_criteria": sm.group(1).strip(),
+                "mins": None, "maxs": None,
+            })
+        elif sm_nc:
+            outputs.append({
+                "name": "<-- RetVal", "type": "String", "is_ret": 1,
+                "record": 1, "compact": 1, "visible": 1,
+                "comp": 0, "unit_id": 0, "precision": 2,
+                "display": sm_nc.group(1).strip(),
                 "mins": None, "maxs": None,
             })
         elif om_upper:
@@ -511,6 +521,7 @@ def _full_fn(fn):
         "AO_VDC_SET":  "AO_VDC_SET(System.String, System.String)",
         "WR_DIGITAL":  "WR_DIGITAL(System.String, System.String, System.String)",
         "RD_DIGITAL":  "RD_DIGITAL(System.String, System.String)",
+        "TC_READ":     "TC_READ(System.String)",
     }
     return SIGS.get(fn, f"{fn}()")
 

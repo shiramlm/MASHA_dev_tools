@@ -158,11 +158,7 @@ def build_plan(seq_num):
     _LA_SKIP = frozenset({"remark", "test", "calculine"})
 
     def lookahead_comp_param(start):
-        """
-        Scan forward from index `start`, skipping only remark/calculine lines,
-        and return (idx, parts) of the next CompParam row, or (None, None) if any
-        other function is encountered first.
-        """
+        """Scan forward for CompParam, skipping remark/calculine. Returns (idx, parts) or (None, None)."""
         j = start
         while j < len(lines):
             fn_j = lines[j][0]
@@ -170,6 +166,19 @@ def build_plan(seq_num):
                 j += 1
                 continue
             if fn_j == "CompParam":
+                return j, lines[j]
+            return None, None
+        return None, None
+
+    def lookahead_storemes(start):
+        """Scan forward for StoreMes, skipping remark/calculine. Returns (idx, parts) or (None, None)."""
+        j = start
+        while j < len(lines):
+            fn_j = lines[j][0]
+            if fn_j in _LA_SKIP:
+                j += 1
+                continue
+            if fn_j == "StoreMes":
                 return j, lines[j]
             return None, None
         return None, None
@@ -272,6 +281,14 @@ def build_plan(seq_num):
                 "fn": "DMM_READ", "remark": display,
                 "inputs": [], "outputs": [out]
             })
+
+            # Absorb immediately following StoreMes (+ its CompParam) — avoids a duplicate DMM_READ
+            sm_idx, _sm = lookahead_storemes(i)
+            if _sm is not None:
+                i = sm_idx + 1
+                cp_idx2, cp_parts2 = lookahead_comp_param(i)
+                if cp_parts2 is not None:
+                    i = cp_idx2 + 1
 
         elif fn == "StoreMes":
             # StoreMes reads the connected DMM channel and stores with linear transform:
@@ -407,17 +424,17 @@ def build_plan(seq_num):
 
         elif fn == "TcRead":
             tol_name = col(parts, 5)
-            tol = lookup_tol(tol_name)
             display = remark_txt or tol_name
-            out = {"name": "<-- RetVal", "type": "Double", "is_ret": 1,
-                   "record": 1, "compact": 1, "visible": 1, "display": display}
-            if tol and tol.get("type") == "range":
-                out.update({"mins": tol["lower"], "maxs": tol["upper"],
-                            "comp": 1, "unit_id": tol.get("unit_id", 0),
-                            "precision": tol_precision(tol)})
-            else:
-                out.update({"mins": "", "maxs": "", "comp": 0, "unit_id": 0, "precision": 2})
-            steps.append({"fn": "TC_READ", "remark": display, "inputs": [], "outputs": [out]})
+            steps.append({
+                "fn": "TC_READ", "remark": display,
+                "inputs": [("expectedResult", tol_name)],
+                "outputs": [{
+                    "name": "<-- RetVal", "type": "String", "is_ret": 1,
+                    "record": 1, "compact": 1, "visible": 1,
+                    "comp": 0, "unit_id": 0, "precision": 2,
+                    "display": display,
+                }]
+            })
 
         elif fn == "ServoMux":
             steps.append({
@@ -703,7 +720,10 @@ def render_md(seq_num, test_id, test_name, steps):
         for o in outs:
             if o.get("type") == "String":
                 crit = o.get("criteria", "")
-                lines.append(f"  Output: <-- RetVal, String, [{crit}] display={o.get('display','')}")
+                if crit:
+                    lines.append(f"  Output: <-- RetVal, String, [{crit}] display={o.get('display','')}")
+                else:
+                    lines.append(f"  Output: <-- RetVal, String, no criteria display={o.get('display','')}")
             elif o.get("type") == "CeuResult":
                 if "static_lower" in o:
                     prec = o.get("static_precision", 3)
