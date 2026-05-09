@@ -143,11 +143,22 @@ def parse_plan(seq_num):
                     inputs.append((k.strip(), v.strip()))
 
         outputs = []
+        # Parse String output (RD_DIGITAL: "HIGH"/"LOW"/hex criteria)
+        sm = re.search(r'Output: <-- RetVal, String, \[([^\]]+)\]\s*display=(.+)', block)
         # Parse output line — upper-bound only format  [X <= max]
         om_upper = re.search(r'Output: <-- RetVal, Double, \[X <= (-?[\d.]+)\] unit_id=(\d+), precision=(\d+), display=(.+)', block)
         # Parse output line — range format
         om = re.search(r'Output: <-- RetVal, Double, \[(-?[\d.]+) <= X <= (-?[\d.]+)\] unit_id=(\d+), precision=(\d+), display=(.+)', block)
-        if om_upper:
+        if sm:
+            outputs.append({
+                "name": "<-- RetVal", "type": "String", "is_ret": 1,
+                "record": 1, "compact": 1, "visible": 1,
+                "comp": 1, "unit_id": 0, "precision": 2,
+                "display": sm.group(2).strip(),
+                "string_criteria": sm.group(1).strip(),
+                "mins": None, "maxs": None,
+            })
+        elif om_upper:
             outputs.append({
                 "name": "<-- RetVal",
                 "type": "Double",
@@ -460,6 +471,9 @@ def generate_ps(seq_num, name, otm_id, steps, force=False):
         for out in step.get("outputs", []):
             if out.get("type") == "CeuResult":
                 _insert_ceu_result_rows(lines, pos, out)
+            elif out.get("type") == "String" and out.get("string_criteria"):
+                crit = out["string_criteria"]
+                _insert_out_row(lines, pos, out, mins_str=crit, maxs_str=crit)
             else:
                 _insert_out_row(lines, pos, out)
 

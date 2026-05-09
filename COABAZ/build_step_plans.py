@@ -489,21 +489,16 @@ def build_plan(seq_num):
         elif fn == "RdDigital":
             tol_name  = col(parts, 5)
             display   = remark_txt or tol_name
-            exp_str   = col(parts, 2)
-            try:
-                ev       = float(exp_str)
-                out_comp = 1; out_mins = ev; out_maxs = ev; out_prec = 0
-            except (ValueError, AttributeError):
-                out_comp = 0; out_mins = ""; out_maxs = ""; out_prec = 2
+            criteria  = (remark_txt or tol_name).strip() or "HIGH"
             steps.append({
                 "fn": "RD_DIGITAL", "remark": display,
                 "inputs": [("pin",           clean_pin(col(parts, 1))),
-                           ("expectedValue", exp_str)],
+                           ("expectedValue", col(parts, 2))],
                 "outputs": [{
-                    "name": "<-- RetVal", "type": "Double", "is_ret": 1,
+                    "name": "<-- RetVal", "type": "String", "is_ret": 1,
                     "record": 1, "compact": 1, "visible": 1,
-                    "mins": out_mins, "maxs": out_maxs, "comp": out_comp,
-                    "unit_id": 0, "precision": out_prec, "display": display,
+                    "comp": 1, "unit_id": 0, "precision": 2,
+                    "criteria": criteria, "display": display,
                 }]
             })
 
@@ -706,7 +701,10 @@ def render_md(seq_num, test_id, test_name, steps):
         if inputs:
             lines.append(f"  Inputs: {inputs}")
         for o in outs:
-            if o.get("type") == "CeuResult":
+            if o.get("type") == "String":
+                crit = o.get("criteria", "")
+                lines.append(f"  Output: <-- RetVal, String, [{crit}] display={o.get('display','')}")
+            elif o.get("type") == "CeuResult":
                 if "static_lower" in o:
                     prec = o.get("static_precision", 3)
                     lines.append(
