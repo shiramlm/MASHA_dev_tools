@@ -431,7 +431,9 @@ def build_plan(seq_num):
                 "outputs": [{
                     "name": "<-- RetVal", "type": "String", "is_ret": 1,
                     "record": 1, "compact": 1, "visible": 1,
-                    "comp": 0, "unit_id": 0, "precision": 2,
+                    "comp": 1 if tol_name else 0,
+                    "unit_id": 0, "precision": 2,
+                    "criteria": tol_name,
                     "display": display,
                 }]
             })
