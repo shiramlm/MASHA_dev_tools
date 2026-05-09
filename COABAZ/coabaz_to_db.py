@@ -521,7 +521,7 @@ def _full_fn(fn):
         "AO_VDC_SET":  "AO_VDC_SET(System.String, System.String)",
         "WR_DIGITAL":  "WR_DIGITAL(System.String, System.String, System.String)",
         "RD_DIGITAL":  "RD_DIGITAL(System.String, System.String)",
-        "TC_READ":     "TC_READ(System.String)",
+        "TC_READ":     "TC_READ()",
     }
     return SIGS.get(fn, f"{fn}()")
 

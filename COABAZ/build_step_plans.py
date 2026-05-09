@@ -424,19 +424,17 @@ def build_plan(seq_num):
 
         elif fn == "TcRead":
             tol_name = col(parts, 5)
+            tol = lookup_tol(tol_name)
             display = remark_txt or tol_name
-            steps.append({
-                "fn": "TC_READ", "remark": display,
-                "inputs": [("expectedResult", tol_name)],
-                "outputs": [{
-                    "name": "<-- RetVal", "type": "String", "is_ret": 1,
-                    "record": 1, "compact": 1, "visible": 1,
-                    "comp": 1 if tol_name else 0,
-                    "unit_id": 0, "precision": 2,
-                    "criteria": tol_name,
-                    "display": display,
-                }]
-            })
+            out = {"name": "<-- RetVal", "type": "Double", "is_ret": 1,
+                   "record": 1, "compact": 1, "visible": 1, "display": display}
+            if tol and tol.get("type") == "range":
+                out.update({"mins": tol["lower"], "maxs": tol["upper"],
+                            "comp": 1, "unit_id": tol.get("unit_id", 3),
+                            "precision": tol_precision(tol)})
+            else:
+                out.update({"mins": "", "maxs": "", "comp": 0, "unit_id": 0, "precision": 0})
+            steps.append({"fn": "TC_READ", "remark": display, "inputs": [], "outputs": [out]})
 
         elif fn == "ServoMux":
             steps.append({
