@@ -144,25 +144,22 @@
     "precision": 3
   },
   "400HZ": {
-    "type": "range",
-    "lower": 396.0,
-    "upper": 404.0,
+    "type": "exact",
+    "value": 400.0,
     "unit_name": "HZ",
     "unit_id": 3,
     "precision": 0
   },
   "900HZ": {
-    "type": "range",
-    "lower": 891.0,
-    "upper": 909.0,
+    "type": "exact",
+    "value": 900.0,
     "unit_name": "HZ",
     "unit_id": 3,
     "precision": 0
   },
   "3600HZ": {
-    "type": "range",
-    "lower": 3564.0,
-    "upper": 3636.0,
+    "type": "exact",
+    "value": 3600.0,
     "unit_name": "HZ",
     "unit_id": 3,
     "precision": 0
@@ -372,17 +369,15 @@
     "precision": 0
   },
   "730HZ": {
-    "type": "range",
-    "lower": 726.0,
-    "upper": 734.0,
+    "type": "exact",
+    "value": 730.0,
     "unit_name": "HZ",
     "unit_id": 3,
     "precision": 0
   },
   "365HZ": {
-    "type": "range",
-    "lower": 363.0,
-    "upper": 367.0,
+    "type": "exact",
+    "value": 365.0,
     "unit_name": "HZ",
     "unit_id": 3,
     "precision": 0

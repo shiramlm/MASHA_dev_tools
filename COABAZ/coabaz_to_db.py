@@ -143,15 +143,47 @@ def parse_plan(seq_num):
                     inputs.append((k.strip(), v.strip()))
 
         outputs = []
+        # TcResult outputs (paired TC_READ: Status + Value)
+        tcr_exact = re.search(r'Output: <-- TcResult, \[X = (-?[\d.]+)\] unit_id=(\d+), precision=(\d+), display=(.+)', block)
+        tcr_range = re.search(r'Output: <-- TcResult, \[(-?[\d.]+) <= X <= (-?[\d.]+)\] unit_id=(\d+), precision=(\d+), display=(.+)', block)
+        tcr_nc    = re.search(r'Output: <-- TcResult, no criteria', block)
         # Parse String output (RD_DIGITAL: "HIGH"/"LOW"/hex criteria)
         sm = re.search(r'Output: <-- RetVal, String, \[([^\]]+)\]\s*display=(.+)', block)
-        # Parse String output with no criteria (TC_READ String overload)
+        # Parse String output with no criteria
         sm_nc = re.search(r'Output: <-- RetVal, String, no criteria display=(.+)', block)
+        # Parse Double exact [X = value]
+        om_exact = re.search(r'Output: <-- RetVal, Double, \[X = (-?[\d.]+)\] unit_id=(\d+), precision=(\d+), display=(.+)', block)
         # Parse output line — upper-bound only format  [X <= max]
         om_upper = re.search(r'Output: <-- RetVal, Double, \[X <= (-?[\d.]+)\] unit_id=(\d+), precision=(\d+), display=(.+)', block)
         # Parse output line — range format
         om = re.search(r'Output: <-- RetVal, Double, \[(-?[\d.]+) <= X <= (-?[\d.]+)\] unit_id=(\d+), precision=(\d+), display=(.+)', block)
-        if sm:
+        if tcr_exact or tcr_range or tcr_nc:
+            if tcr_exact:
+                v = float(tcr_exact.group(1))
+                val_out = {"mins": v, "maxs": v,
+                           "unit_id": int(tcr_exact.group(2)),
+                           "precision": int(tcr_exact.group(3)),
+                           "display": tcr_exact.group(4).strip(),
+                           "comp": 1, "record": 1}
+            elif tcr_range:
+                val_out = {"mins": float(tcr_range.group(1)),
+                           "maxs": float(tcr_range.group(2)),
+                           "unit_id": int(tcr_range.group(3)),
+                           "precision": int(tcr_range.group(4)),
+                           "display": tcr_range.group(5).strip(),
+                           "comp": 1, "record": 1}
+            else:
+                val_out = {"mins": None, "maxs": None, "comp": 0,
+                           "unit_id": 3, "precision": 0,
+                           "display": remark or fn, "record": 1}
+            outputs.append({
+                "name": "<-- RetVal", "type": "TcResult", "is_ret": 1,
+                "display": "Result",
+                "record": 1, "compact": 1, "visible": 0, "comp": 0,
+                "mins": None, "maxs": None, "unit_id": 0, "precision": 2,
+                "tc_subrows": [val_out],
+            })
+        elif sm:
             outputs.append({
                 "name": "<-- RetVal", "type": "String", "is_ret": 1,
                 "record": 1, "compact": 1, "visible": 1,
@@ -167,6 +199,16 @@ def parse_plan(seq_num):
                 "comp": 0, "unit_id": 0, "precision": 2,
                 "display": sm_nc.group(1).strip(),
                 "mins": None, "maxs": None,
+            })
+        elif om_exact:
+            v = float(om_exact.group(1))
+            outputs.append({
+                "name": "<-- RetVal", "type": "Double",
+                "mins": v, "maxs": v,
+                "unit_id": int(om_exact.group(2)),
+                "precision": int(om_exact.group(3)),
+                "display": om_exact.group(4).strip(),
+                "comp": 1, "record": 1, "compact": 1, "visible": 1, "is_ret": 1,
             })
         elif om_upper:
             outputs.append({
@@ -329,6 +371,36 @@ def _insert_ceu_result_rows(lines, pos, out):
     })
 
 
+def _insert_tc_result_rows(lines, pos, out):
+    """Insert 3 StepVariablesOut rows for TcResult — Status (String) + Value (Double)."""
+    val_out = out["tc_subrows"][0]
+    # Row 0: TcResult class object (hidden)
+    _insert_out_row(lines, pos, {
+        "name": "<-- RetVal", "display": "Result", "type": "TcResult",
+        "is_ret": 1, "comp": 0, "record": 1, "compact": 1, "visible": 0,
+        "mins": None, "maxs": None, "unit_id": 0, "precision": 2,
+    })
+    # Row 1: Status — always "OK"
+    _insert_out_row(lines, pos, {
+        "name": "<-- RetVal/Status", "display": "Status", "type": "String",
+        "is_ret": 0, "comp": 1, "record": 1, "compact": 1, "visible": 1,
+        "mins": None, "maxs": None, "unit_id": 0, "precision": 2,
+    }, mins_str="OK", maxs_str="OK")
+    # Row 2: Value — the actual measurement
+    _insert_out_row(lines, pos, {
+        "name": "<-- RetVal/Value", "display": "Value",
+        "type": "Double", "is_ret": 0,
+        "comp":    val_out.get("comp", 0),
+        "record":  1,
+        "compact": 1,
+        "visible": 1,
+        "mins":    val_out.get("mins"),
+        "maxs":    val_out.get("maxs"),
+        "unit_id": val_out.get("unit_id", 3),
+        "precision": val_out.get("precision", 0),
+    })
+
+
 # ── Generate PowerShell script ──
 def generate_ps(seq_num, name, otm_id, steps, force=False):
     lines = []
@@ -455,7 +527,7 @@ def generate_ps(seq_num, name, otm_id, steps, force=False):
             f"  $cmd.Parameters.AddWithValue('@ffn', {ps_str(full_fn)}) | Out-Null",
             f"  $cmd.Parameters.AddWithValue('@sn',  {ps_str(_step_name(otm_fn, step))}) | Out-Null",
             f"  $cmd.Parameters.AddWithValue('@dr',  {ps_str(remark)}) | Out-Null",
-            f"  $cmd.Parameters.AddWithValue('@cap', [int]{1 if otm_fn in ('DMM_READ', 'TSTCEU_COM') else 0}) | Out-Null",
+            f"  $cmd.Parameters.AddWithValue('@cap', [int]{1 if otm_fn in ('DMM_READ', 'TSTCEU_COM', 'TC_READ') else 0}) | Out-Null",
             f"  $cmd.ExecuteNonQuery() | Out-Null",
             f"  $cmd = $conn.CreateCommand(); $cmd.Transaction = $trans",
             f"  $cmd.CommandText = 'SELECT @@IDENTITY'",
@@ -479,7 +551,9 @@ def generate_ps(seq_num, name, otm_id, steps, force=False):
 
         # Insert outputs
         for out in step.get("outputs", []):
-            if out.get("type") == "CeuResult":
+            if out.get("type") == "TcResult":
+                _insert_tc_result_rows(lines, pos, out)
+            elif out.get("type") == "CeuResult":
                 _insert_ceu_result_rows(lines, pos, out)
             elif out.get("type") == "String" and out.get("string_criteria"):
                 crit = out["string_criteria"]

@@ -423,18 +423,55 @@ def build_plan(seq_num):
             })
 
         elif fn == "TcRead":
-            tol_name = col(parts, 5)
-            tol = lookup_tol(tol_name)
-            display = remark_txt or tol_name
-            out = {"name": "<-- RetVal", "type": "Double", "is_ret": 1,
-                   "record": 1, "compact": 1, "visible": 1, "display": display}
-            if tol and tol.get("type") == "range":
-                out.update({"mins": tol["lower"], "maxs": tol["upper"],
-                            "comp": 1, "unit_id": tol.get("unit_id", 3),
-                            "precision": tol_precision(tol)})
+            tol_name_1 = col(parts, 5)
+            display_1  = remark_txt or tol_name_1
+
+            # Lookahead: is the very next non-skip line another TcRead?
+            j = i
+            while j < len(lines) and lines[j][0] in _LA_SKIP:
+                j += 1
+
+            if j < len(lines) and lines[j][0] == "TcRead":
+                # Paired pattern: TcRead[OK] + TcRead[frequency] → one TC_READ step
+                parts2    = lines[j]
+                i         = j + 1           # consume the second TcRead
+                tol_name_2 = col(parts2, 5)  # e.g. "730HZ"
+                tol2      = lookup_tol(tol_name_2)
+                display_2 = tol_name_2
+
+                val_out = {"name": "<-- Value", "type": "Double",
+                           "is_ret": 0, "record": 1, "compact": 1, "visible": 1,
+                           "display": display_2}
+                if tol2 and tol2.get("type") == "exact":
+                    val_out.update({"mins": tol2["value"], "maxs": tol2["value"],
+                                    "comp": 1, "unit_id": tol2.get("unit_id", 3), "precision": 0})
+                elif tol2 and tol2.get("type") == "range":
+                    val_out.update({"mins": tol2["lower"], "maxs": tol2["upper"],
+                                    "comp": 1, "unit_id": tol2.get("unit_id", 3),
+                                    "precision": tol_precision(tol2)})
+                else:
+                    val_out.update({"mins": None, "maxs": None, "comp": 0,
+                                    "unit_id": 3, "precision": 0})
+
+                steps.append({"fn": "TC_READ", "remark": display_2, "inputs": [],
+                               "outputs": [{"type": "TcResult", "val": val_out}]})
             else:
-                out.update({"mins": "", "maxs": "", "comp": 0, "unit_id": 0, "precision": 0})
-            steps.append({"fn": "TC_READ", "remark": display, "inputs": [], "outputs": [out]})
+                # Single TcRead — no pair
+                tol    = lookup_tol(tol_name_1)
+                display = display_1
+                out = {"name": "<-- RetVal", "type": "Double", "is_ret": 1,
+                       "record": 1, "compact": 1, "visible": 1, "display": display}
+                if tol and tol.get("type") == "exact":
+                    out.update({"mins": tol["value"], "maxs": tol["value"],
+                                "comp": 1, "unit_id": tol.get("unit_id", 3), "precision": 0})
+                elif tol and tol.get("type") == "range":
+                    out.update({"mins": tol["lower"], "maxs": tol["upper"],
+                                "comp": 1, "unit_id": tol.get("unit_id", 3),
+                                "precision": tol_precision(tol)})
+                else:
+                    out.update({"mins": None, "maxs": None, "comp": 0,
+                                "unit_id": 0, "precision": 0})
+                steps.append({"fn": "TC_READ", "remark": display, "inputs": [], "outputs": [out]})
 
         elif fn == "ServoMux":
             steps.append({
@@ -718,7 +755,23 @@ def render_md(seq_num, test_id, test_name, steps):
         if inputs:
             lines.append(f"  Inputs: {inputs}")
         for o in outs:
-            if o.get("type") == "String":
+            if o.get("type") == "TcResult":
+                val = o.get("val", {})
+                if val.get("comp") == 1 and val.get("mins") is not None:
+                    prec = val.get("precision", 0)
+                    if val["mins"] == val["maxs"]:
+                        lines.append(
+                            f"  Output: <-- TcResult, [X = {val['mins']:.{prec}f}]"
+                            f" unit_id={val.get('unit_id',3)}, precision={prec}, display={val.get('display','')}"
+                        )
+                    else:
+                        lines.append(
+                            f"  Output: <-- TcResult, [{val['mins']:.{prec}f} <= X <= {val['maxs']:.{prec}f}]"
+                            f" unit_id={val.get('unit_id',3)}, precision={prec}, display={val.get('display','')}"
+                        )
+                else:
+                    lines.append(f"  Output: <-- TcResult, no criteria")
+            elif o.get("type") == "String":
                 crit = o.get("criteria", "")
                 if crit:
                     lines.append(f"  Output: <-- RetVal, String, [{crit}] display={o.get('display','')}")
@@ -738,7 +791,12 @@ def render_md(seq_num, test_id, test_name, steps):
                         lines.append(f"  Output: <-- CeuResult, no criteria")
             elif o.get("comp") == 1:
                 prec = o.get("precision", 2)
-                if o.get("mins") is None:
+                if o.get("mins") is not None and o["mins"] == o.get("maxs"):
+                    lines.append(
+                        f"  Output: <-- RetVal, Double, [X = {o['mins']:.{prec}f}]"
+                        f" unit_id={o.get('unit_id',0)}, precision={prec}, display={o.get('display','')}"
+                    )
+                elif o.get("mins") is None:
                     lines.append(
                         f"  Output: <-- RetVal, Double, [X <= {o['maxs']:.{prec}f}]"
                         f" unit_id={o.get('unit_id',1)}, precision={prec}, display={o.get('display','')}"
