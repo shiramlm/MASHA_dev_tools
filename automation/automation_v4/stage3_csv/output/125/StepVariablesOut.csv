@@ -1,0 +1,9 @@
+TestNumber,StepPos,MinPhrase,MaxPhrase,MinPhraseCompilationFileName,MaxPhraseCompilationFileName,VarMinsCriteriaVars,VarMaxsCriteriaVars,StatusReport,VariableBase,IsReturnValue,RecordOnFailure,ArgOutVarId,LoopCondition,VarDescription,VarUnit,GlobalVarId,LocalVarId,LocalVarPos,UpdateDate,OutputPos,Name,DisplayName,VarTypeName,VarMins,VarMaxs,VarComparisonTypes,Record,CompactReport,VarVisible,VarPrecision
+125,6,NA,NA,NA,NA,0,0,0,10,1,0,0,0,,0,,,,2026-03-29 09:24:21,0,<-- RetVal,FLIR_TX_RX $3290,Double,50,50,1,1,1,1,2
+125,8,NA,NA,NA,NA,0,0,0,10,1,0,0,0,,0,,,,2026-03-29 09:30:00,0,<-- RetVal,<-- RetVal,YahabResult,,,0,0,0,0,2
+125,8,NA,NA,NA,NA,0,0,0,10,0,0,0,0,,0,,,,2026-03-29 09:30:00,1,<-- RetVal/Status,<-- RetVal/Status,String,$90,$90,1,1,1,1,2
+125,8,NA,NA,NA,NA,0,0,0,10,0,0,0,0,,0,,,,2026-03-29 09:30:00,2,<-- RetVal/Value,<-- RetVal/Value,Double,,,0,1,1,1,2
+125,11,NA,NA,NA,NA,0,0,0,10,1,0,0,0,,0,,,,2026-03-29 09:24:21,0,<-- RetVal,FLIR_TX_RX $32FF,Double,50,50,1,1,1,1,2
+125,13,NA,NA,NA,NA,0,0,0,10,1,0,0,0,,0,,,,2026-03-29 09:30:00,0,<-- RetVal,<-- RetVal,YahabResult,,,0,0,0,0,2
+125,13,NA,NA,NA,NA,0,0,0,10,0,0,0,0,,0,,,,2026-03-29 09:30:00,1,<-- RetVal/Status,<-- RetVal/Status,String,$FF,$FF,1,1,1,1,2
+125,13,NA,NA,NA,NA,0,0,0,10,0,0,0,0,,0,,,,2026-03-29 09:30:00,2,<-- RetVal/Value,<-- RetVal/Value,Double,,,0,1,1,1,2

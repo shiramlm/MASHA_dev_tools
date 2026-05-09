@@ -1,0 +1,142 @@
+{
+  "test_number": 128,
+  "test_name": "128_FIFO",
+  "pipeline_run": "2026-03-29",
+  "agent_tags": {
+    "messages": {
+      "status": "DONE",
+      "changes": 7,
+      "details": [
+        "Step 7: StepName fixed from 'CON: System ON/OFF SWITCH ON' to 'CON: System ON/OFF SWITCH - ON' (dash restored)",
+        "Step 7: DiagnosticRemark fixed from 'System ON/OFF SWITCH ON' to 'System ON/OFF SWITCH - ON' (dash restored)",
+        "Step 18: StepName fixed from 'CON +5V PS-02' to 'CON: +5V PS-02' (colon added for consistency)",
+        "Steps 44-46: IdrClrFlg DiagnosticRemark added from Hebrew-cleaned TXT source: 'Exit from Voltage', 'A: Init', 'B: Init'",
+        "TXT line 72: IdrClrFlg param1 'יציה ממתח' cleaned to 'Exit from Voltage' (already in step plan)",
+        "TXT lines 73-74: IdrClrFlg params 'A :אתחול' and 'B :אתחול' cleaned to 'A: Init' and 'B: Init' (already in step plan)",
+        "No other Hebrew characters found in any field"
+      ]
+    },
+    "calculate": {
+      "status": "DONE",
+      "changes": 0,
+      "details": [
+        "No set/calculate/tst steps in test 128",
+        "No LocalVars needed - test has no math operations",
+        "LocalVars.csv is empty (correct)"
+      ]
+    },
+    "yahab": {
+      "status": "DONE",
+      "changes": 0,
+      "details": [
+        "No TST_YAHAB steps in test 128",
+        "GALSLAVE is handled by GalFunctions, not YahabFunctions - out of scope for this agent"
+      ]
+    },
+    "dmm": {
+      "status": "DONE",
+      "changes": 0,
+      "details": [
+        "No DMM_READ or DMM_SETUP steps in test 128"
+      ]
+    },
+    "matrix": {
+      "status": "DONE",
+      "changes": 2,
+      "details": [
+        "Step 6: L-01-01 verified in Config.ini (mock Card:99,Relay:1) - already present",
+        "Step 7: J2-25-40 verified in Config.ini OK (Card:2, Relay:25)",
+        "Step 8: A+:CON-DIS verified in Config.ini (mock Card:99,Relay:2) - already present",
+        "Step 9: A-:CON-DIS verified in Config.ini (mock Card:99,Relay:3) - already present",
+        "Step 11: B+:CON-DIS verified in Config.ini (mock Card:99,Relay:4) - already present",
+        "Step 13: B-:CON-DIS verified in Config.ini (mock Card:99,Relay:5) - already present",
+        "Step 16: J7-17 verified in Config.ini OK (Card:7, Relay:17)",
+        "Step 18: +5V(PS-02) verified in Config.ini OK (Card:99, Relay:99)",
+        "Step 39: J7-22 verified in Config.ini OK (Card:7, Relay:22)",
+        "WARNING: L-01-01, A+/-:CON-DIS, B+/-:CON-DIS are GAL communication device aliases with mock entries - need real hardware mapping from hardware team",
+        "No CON/DISCON imbalance found (CON without DISCON is expected for persistent connections in this initialization test)"
+      ]
+    },
+    "digital": {
+      "status": "DONE",
+      "changes": 0,
+      "details": [
+        "Step 2: WR_DIGITAL pin='SET A', value='0' (OFF), bitCount='1' - parameter order CORRECT",
+        "Step 15: WR_DIGITAL pin='J5-20', value='0' (OFF), bitCount='1' - parameter order CORRECT",
+        "Step 2: ClassName=MASHA_Wrapper.DigitalFunctions - CORRECT",
+        "Step 15: ClassName=MASHA_Wrapper.DigitalFunctions - CORRECT",
+        "No RD_DIGITAL steps in test 128"
+      ]
+    },
+    "analog": {
+      "status": "DONE",
+      "changes": 0,
+      "details": [
+        "No servo/AO/counter steps in test 128",
+        "CON_PS_HP: ClassName=MASHA_Wrapper.PowerSupplyFunctions - CORRECT",
+        "DCON_PS_HP: ClassName=MASHA_Wrapper.PowerSupplyFunctions - CORRECT"
+      ]
+    },
+    "scope": {
+      "status": "DONE",
+      "changes": 0,
+      "details": [
+        "No SCOP_SETUP/SCOP_READ/START_SCOP steps in test 128 - agent skips"
+      ]
+    },
+    "serial": {
+      "status": "DONE",
+      "changes": 0,
+      "details": [
+        "No 'run' firmware burn steps in test 128",
+        "Step 4: RS422_DIS - ClassName=MASHA_Wrapper.SerialFunctions, FunctionName=RS422_DIS - CORRECT",
+        "Note: function_mapping.json key is 'RS422-DIS' (TXT name) but C# method is RS422_DIS (underscore) - plan_to_csv already uses correct underscore form"
+      ]
+    },
+    "flowcontrol": {
+      "status": "DONE",
+      "changes": 0,
+      "details": [
+        "No flow control keywords (case/label/select/return) in TXT_OUTPUT/128.txt",
+        "Test is purely sequential - LINEAR",
+        "call |UNCOND line is absent - no SubTest needed"
+      ]
+    },
+    "dataflow": {
+      "status": "DONE",
+      "changes": 0,
+      "details": [
+        "No LocalVars or GlobalVars used in test 128",
+        "No variable chains to verify",
+        "GALSLAVE result is recorded in output but not stored to a variable - correct"
+      ]
+    },
+    "validator": {
+      "status": "PASS - ready to deploy",
+      "changes": 0,
+      "details": [
+        "Check 1: 46 steps total - matches step plan",
+        "Check 2: No TST_YAHAB steps - N/A",
+        "Check 3: All StepVariablesOut MinPhrase/MaxPhrase/CompilationFileNames = 'NA' - PASS",
+        "Check 4: All StepPhase = NULL - PASS",
+        "Check 5: All Condition = NULL (no flow control) - PASS",
+        "Check 6: DiagnosticRemark checked - all steps with active remarks have clean text (no Hebrew, no separators, no quotes)",
+        "Check 7: GALSLAVE output 4 rows with correct VarMins=-99999999 VarMaxs=999999999 (OK tolerance) - PASS",
+        "Check 8: WR_DIGITAL parameter order verified - value=0 (level), bitCount=1 - PASS",
+        "Check 9: RS422_DIS mapped to SerialFunctions.RS422_DIS - PASS",
+        "Check 10: INIT_GAL mapped to GalFunctions.INIT_GAL with 3 params - PASS",
+        "Check 11: GALSLAVE mapped to GalFunctions.GALSLAVE with 4 params (address/command/data/param4) - PASS",
+        "WARNINGS (not errors):",
+        "  - 5 CON device aliases (L-01-01, A+/-:CON-DIS, B+/-:CON-DIS) have mock Config.ini entries - hardware team review needed",
+        "  - +5V(PS-02) has mock Config.ini entry - needs real PS channel verification"
+      ]
+    }
+  },
+  "summary": {
+    "total_steps": 46,
+    "total_fixes": 7,
+    "errors_remaining": 0,
+    "warnings": 2,
+    "ready_to_deploy": true
+  }
+}

@@ -1,0 +1,4 @@
+TestNumber,Name,VarType,VarValue,Pos,VarPrecision,UpdateDate
+94,OFFSET1,1,0.0,0,1,2026-03-29 15:20:22
+94,MEASURED,1,0.0,1,1,2026-03-29 15:20:22
+94,RESULT-END | Flow Control: none,1,0.0,2,1,2026-03-29 15:20:22

@@ -1,0 +1,82 @@
+TestNumber,StepPos,Name,DisplayName,VarTypeName,VarComparisonTypes,VarMins,VarMaxs,VarUnit,Record,CompactReport,VarVisible,StatusReport,VarPrecision,LocalVarPos,IsReturnValue,MinPhrase,MaxPhrase,MinPhraseCompilationFileName,MaxPhraseCompilationFileName,VarMinsCriteriaVars,VarMaxsCriteriaVars,VariableBase,RecordOnFailure,ArgOutVarId,LoopCondition,VarDescription,AddCaption2Report,UpdateDate
+50,24,<-- RetVal,BODE_GAL SPEC1,Double,1,1,1,0,1,1,1,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,28,<-- RetVal,BODE_GAL SPEC2,Double,1,1,1,0,1,1,1,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,40,<-- RetVal,YAHAB Write $1194,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,40,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,40,<-- RetVal/Value,Value,Double,0,,,0,0,0,0,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,43,<-- RetVal,YAHAB Write $13FBF,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,43,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,43,<-- RetVal/Value,Value,Double,0,,,0,0,0,0,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,44,<-- RetVal,YAHAB Write $2CFEF,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,44,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,44,<-- RetVal/Value,Value,Double,0,,,0,0,0,0,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,45,<-- RetVal,YAHAB Write $1194 EL,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,45,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,45,<-- RetVal/Value,Value,Double,0,,,0,0,0,0,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,49,<-- RetVal,J7-11 OFFSET1,Double,0,,,1,1,1,1,0,2,0,1,NA,NA,NA,NA,0,0,10,0,0,0,,1,2026-03-29 00:00:00
+50,51,result,OFFSET5,Double&,0,,,0,0,0,0,0,2,3,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,54,<-- RetVal,J3-98 OFFSET1,Double,0,,,1,1,1,1,0,2,0,1,NA,NA,NA,NA,0,0,10,0,0,0,,1,2026-03-29 00:00:00
+50,58,<-- RetVal,J7-45 OFFSET3,Double,0,,,1,1,1,1,0,2,1,1,NA,NA,NA,NA,0,0,10,0,0,0,,1,2026-03-29 00:00:00
+50,62,<-- RetVal,J9-31 OFFSET4,Double,0,,,1,1,1,1,0,2,2,1,NA,NA,NA,NA,0,0,10,0,0,0,,1,2026-03-29 00:00:00
+50,68,<-- RetVal,J3-98 RG-RESULT,Double,0,,,1,1,1,1,0,2,5,1,NA,NA,NA,NA,0,0,10,0,0,0,,1,2026-03-29 00:00:00
+50,70,result,RESULT-END 1.7V,Double&,1,1.5,1.9,1,1,1,1,0,2,6,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,74,<-- RetVal,J9-31 RG-RESULT,Double,0,,,1,1,1,1,0,2,5,1,NA,NA,NA,NA,0,0,10,0,0,0,,1,2026-03-29 00:00:00
+50,76,result,RESULT-END 0.87V,Double&,1,0.77,0.97,1,1,1,1,0,2,6,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,77,<-- RetVal,YAHAB Read $4038,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,77,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,77,<-- RetVal/Value,RG-RESULT,Double,0,,,0,1,1,1,0,2,5,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,78,result,OFFSET4-1,Double&,0,,,0,1,1,1,0,2,4,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,79,result,RESULT-END 0.44V,Double&,1,0.24,0.64,1,1,1,1,0,2,6,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,82,<-- RetVal,J7-11 RG-RESULT,Double,0,,,1,1,1,1,0,2,5,1,NA,NA,NA,NA,0,0,10,0,0,0,,1,2026-03-29 00:00:00
+50,84,result,RESULT-END 0.44V-2,Double&,1,0.14,0.74,1,1,1,1,0,2,6,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,88,<-- RetVal,J7-45 RG-RESULT,Double,0,,,1,1,1,1,0,2,5,1,NA,NA,NA,NA,0,0,10,0,0,0,,1,2026-03-29 00:00:00
+50,90,result,RESULT-END 0.87V-2,Double&,1,0.67,1.07,1,1,1,1,0,2,6,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,95,<-- RetVal,J3-98 RG-RESULT,Double,0,,,1,1,1,1,0,2,5,1,NA,NA,NA,NA,0,0,10,0,0,0,,1,2026-03-29 00:00:00
+50,97,result,RESULT-END -1.7V,Double&,1,-1.9,-1.5,1,1,1,1,0,2,6,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,101,<-- RetVal,J9-31 RG-RESULT,Double,0,,,1,1,1,1,0,2,5,1,NA,NA,NA,NA,0,0,10,0,0,0,,1,2026-03-29 00:00:00
+50,103,result,RESULT-END -0.87V,Double&,1,-1.07,-0.67,1,1,1,1,0,2,6,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,104,<-- RetVal,YAHAB Read $4038 B,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,104,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,104,<-- RetVal/Value,RG-RESULT,Double,0,,,0,1,1,1,0,2,5,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,105,result,OFFSET4-1,Double&,0,,,0,1,1,1,0,2,4,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,106,result,RESULT-END -0.44V,Double&,1,-0.64,-0.24,1,1,1,1,0,2,6,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,109,<-- RetVal,J7-11 RG-RESULT,Double,0,,,1,1,1,1,0,2,5,1,NA,NA,NA,NA,0,0,10,0,0,0,,1,2026-03-29 00:00:00
+50,111,result,RESULT-END -0.44V-2,Double&,1,-0.74,-0.14,1,1,1,1,0,2,6,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,115,<-- RetVal,J7-45 RG-RESULT,Double,0,,,1,1,1,1,0,2,5,1,NA,NA,NA,NA,0,0,10,0,0,0,,1,2026-03-29 00:00:00
+50,117,result,RESULT-END -0.87V-2,Double&,1,-1.07,-0.67,1,1,1,1,0,2,6,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,132,<-- RetVal,YAHAB Write $1190 $0010,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,132,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,132,<-- RetVal/Value,Value,Double,0,,,0,0,0,0,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,133,<-- RetVal,YAHAB Read $4068,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,133,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,133,<-- RetVal/Value,MEASURED 3.5V,Double,1,3.0,4.0,1,1,1,1,0,2,7,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,134,<-- RetVal,YAHAB Write $1190 $0030,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,134,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,134,<-- RetVal/Value,Value,Double,0,,,0,0,0,0,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,135,<-- RetVal,YAHAB Read $4068,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,135,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,135,<-- RetVal/Value,MEASURED -1V,Double,1,-1.2,-0.8,1,1,1,1,0,2,7,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,136,<-- RetVal,YAHAB Write $1190 $0050,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,136,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,136,<-- RetVal/Value,Value,Double,0,,,0,0,0,0,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,137,<-- RetVal,YAHAB Read $4068,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,137,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,137,<-- RetVal/Value,MEASURED 0V,Double,1,-0.5,0.5,1,1,1,1,0,2,7,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,138,<-- RetVal,YAHAB Write $1190 $0070,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,138,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,138,<-- RetVal/Value,Value,Double,0,,,0,0,0,0,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,139,<-- RetVal,YAHAB Read $4068,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,139,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,139,<-- RetVal/Value,MEASURED 0V-2,Double,1,-0.5,0.5,1,1,1,1,0,2,7,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,140,<-- RetVal,YAHAB Write $1190 $0090,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,140,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,140,<-- RetVal/Value,Value,Double,0,,,0,0,0,0,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,142,<-- RetVal,YAHAB Read $4068,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,142,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,142,<-- RetVal/Value,MEASURED 4.5V,Double,1,4.0,5.0,1,1,1,1,0,2,7,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,145,<-- RetVal,YAHAB Write $1190 $0090 B,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,145,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,145,<-- RetVal/Value,Value,Double,0,,,0,0,0,0,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,147,<-- RetVal,YAHAB Read $4068,YahabResult,0,,,-1,0,0,0,0,2,-1,1,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,147,<-- RetVal/Status,Status OK,String,1,OK,OK,0,1,1,1,0,2,-1,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00
+50,147,<-- RetVal/Value,MEASURED -4.5V,Double,1,-5.0,-4.0,1,1,1,1,0,2,7,0,NA,NA,NA,NA,0,0,10,0,0,0,,0,2026-03-29 00:00:00

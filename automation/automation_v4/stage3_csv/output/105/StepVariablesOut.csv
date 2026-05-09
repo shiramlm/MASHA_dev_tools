@@ -1,0 +1,29 @@
+TestNumber,StepPos,OutputPos,Name,DisplayName,VarTypeName,VarMins,VarMaxs,VarComparisonTypes,MinPhrase,MaxPhrase,MinPhraseCompilationFileName,MaxPhraseCompilationFileName,VarMinsCriteriaVars,VarMaxsCriteriaVars,Record,CompactReport,StatusReport,VarVisible,VarPrecision,VariableBase,IsReturnValue,RecordOnFailure,ArgOutVarId,LoopCondition,VarDescription,VarUnit,GlobalVarId,LocalVarId,LocalVarPos,UpdateDate
+105,10,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-29 00:00:00
+105,10,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-29 00:00:00
+105,10,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-29 00:00:00
+105,11,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-29 00:00:00
+105,11,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-29 00:00:00
+105,11,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-29 00:00:00
+105,20,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-29 00:00:00
+105,20,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-29 00:00:00
+105,20,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-29 00:00:00
+105,21,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-29 00:00:00
+105,21,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-29 00:00:00
+105,21,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-29 00:00:00
+105,30,0,<-- RetVal,SCOP TIME POSITIVE 40ms,Double,0.03,0.05,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,4,,,,2026-03-29 00:00:00
+105,31,0,<-- RetVal,SCOP TIME NEGATIVE 40ms,Double,0.03,0.05,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,4,,,,2026-03-29 00:00:00
+105,32,0,<-- RetVal,SCOP PWID POSITIVE 40ms,Double,0.03,0.05,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,4,,,,2026-03-29 00:00:00
+105,33,0,<-- RetVal,SCOP PWID POSITIVE 40ms,Double,0.03,0.05,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,4,,,,2026-03-29 00:00:00
+105,34,0,<-- RetVal,SCOP PWID NEGATIVE 40ms,Double,0.03,0.05,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,4,,,,2026-03-29 00:00:00
+105,40,0,<-- RetVal,SCOP TIME POSITIVE 40ms,Double,0.03,0.05,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,4,,,,2026-03-29 00:00:00
+105,41,0,<-- RetVal,SCOP TIME NEGATIVE 40ms,Double,0.03,0.05,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,4,,,,2026-03-29 00:00:00
+105,42,0,<-- RetVal,SCOP NWID POSITIVE,Double,-99999999,999999999,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,,2026-03-29 00:00:00
+105,43,0,<-- RetVal,SCOP NWID POSITIVE,Double,-99999999,999999999,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,,2026-03-29 00:00:00
+105,44,0,<-- RetVal,SCOP NWID NEGATIVE,Double,-99999999,999999999,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,,2026-03-29 00:00:00
+105,45,0,<-- RetVal,SCOP NWID POSITIVE,Double,-99999999,999999999,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,,2026-03-29 00:00:00
+105,46,0,<-- RetVal,SCOP NWID NEGATIVE,Double,-99999999,999999999,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,,2026-03-29 00:00:00
+105,56,0,<-- RetVal,TC_READ OK,Double,-99999999,999999999,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,,2026-03-29 00:00:00
+105,59,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-29 00:00:00
+105,59,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-29 00:00:00
+105,59,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-29 00:00:00

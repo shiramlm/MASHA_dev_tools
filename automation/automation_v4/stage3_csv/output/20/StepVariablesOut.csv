@@ -1,0 +1,31 @@
+TestNumber,StepPos,OutputPos,Name,DisplayName,VarTypeName,VarMins,VarMaxs,VarComparisonTypes,MinPhrase,MaxPhrase,MinPhraseCompilationFileName,MaxPhraseCompilationFileName,VarMinsCriteriaVars,VarMaxsCriteriaVars,Record,CompactReport,StatusReport,VarVisible,VarPrecision,VariableBase,IsReturnValue,RecordOnFailure,ArgOutVarId,LoopCondition,VarDescription,VarUnit,GlobalVarId,LocalVarId,LocalVarPos,UpdateDate
+20,6,0,<-- RetVal,GND,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,9,0,<-- RetVal,GND,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,12,0,<-- RetVal,GND,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,15,0,<-- RetVal,GND,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,18,0,<-- RetVal,GND 5V,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,21,0,<-- RetVal,MIRR.TACHO.LO,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,24,0,<-- RetVal,TXDA_2,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,27,0,<-- RetVal,RXDA_2,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,30,0,<-- RetVal,GAL A+,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,33,0,<-- RetVal,GAL A+,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,36,0,<-- RetVal,GAL A+,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,39,0,<-- RetVal,GAL A-,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,42,0,<-- RetVal,GAL A-,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,45,0,<-- RetVal,GAL A-,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,48,0,<-- RetVal,GAL B+,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,51,0,<-- RetVal,GAL B+,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,54,0,<-- RetVal,GAL B+,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,57,0,<-- RetVal,GAL B-,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,60,0,<-- RetVal,GAL B-,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,63,0,<-- RetVal,GAL B-,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,66,0,<-- RetVal,SPU_ON,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,69,0,<-- RetVal,TV_V SYNC,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,72,0,<-- RetVal,MRS,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,75,0,<-- RetVal,KOAH -10V,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,78,0,<-- RetVal,KOAH +10V,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,81,0,<-- RetVal,POT CEN/-TACHO,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,84,0,<-- RetVal,POT CEN/+TACHO,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,87,0,<-- RetVal,SPARE-RELAY KOACH,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,90,0,<-- RetVal,CONNECT GAGASH+R,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57
+20,93,0,<-- RetVal,COMS_RET,Double,-5,30,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,11,,,,2026-03-30 02:35:57

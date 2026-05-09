@@ -1,0 +1,170 @@
+TestNumber,StepPos,InputPos,Name,DisplayName,VarValue,VarTypeName,GlobalVarId,LocalVarId,LocalVarPos,VarUnit,VarPrecision,UpdateDate
+89,1,0,label,label,A :Init,String,,,,,2,2026-03-28 00:00:00
+89,1,1,param2,param2,EMPTY,String,,,,,2,2026-03-28 00:00:00
+89,1,2,param3,param3,EMPTY,String,,,,,2,2026-03-28 00:00:00
+89,1,3,param4,param4,EMPTY,String,,,,,2,2026-03-28 00:00:00
+89,2,0,mode,mode,VDC,String,,,,,2,2026-03-28 00:00:00
+89,2,1,range,range,AUTO-DMM,String,,,,,2,2026-03-28 00:00:00
+89,2,2,resolution,resolution,MID,String,,,,,2,2026-03-28 00:00:00
+89,4,0,channel,channel,D2A2,String,,,,,2,2026-03-28 00:00:00
+89,4,1,gain,gain,0,String,,,,,2,2026-03-28 00:00:00
+89,5,0,channel,channel,D2A1,String,,,,,2,2026-03-28 00:00:00
+89,5,1,gain,gain,0,String,,,,,2,2026-03-28 00:00:00
+89,6,0,channel,channel,D2A0,String,,,,,2,2026-03-28 00:00:00
+89,6,1,gain,gain,0,String,,,,,2,2026-03-28 00:00:00
+89,7,0,command,command,$00C5,String,,,,,2,2026-03-28 00:00:00
+89,7,1,address,address,$1196,String,,,,,2,2026-03-28 00:00:00
+89,7,2,value,value,$0047,String,,,,,2,2026-03-28 00:00:00
+89,7,3,direction,direction,-,String,,,,,2,2026-03-28 00:00:00
+89,8,0,device,device,J3-02-03,String,,,,,2,2026-03-28 00:00:00
+89,9,0,device,device,DMM-1,String,,,,,2,2026-03-28 00:00:00
+89,9,1,pin1,pin1,J3-44,String,,,,,2,2026-03-28 00:00:00
+89,9,2,pin2,pin2,J4-28,String,,,,,2,2026-03-28 00:00:00
+89,10,0,mux1,mux1,MUXC-7 INP,String,,,,,2,2026-03-28 00:00:00
+89,10,1,mux2,mux2,MUXB-3 INP,String,,,,,2,2026-03-28 00:00:00
+89,10,2,mux3,mux3,MUXA-1 OUT,String,,,,,2,2026-03-28 00:00:00
+89,10,3,mux4,mux4,MUXS-1 INP,String,,,,,2,2026-03-28 00:00:00
+89,11,0,channel,channel,D2A-2,String,,,,,2,2026-03-28 00:00:00
+89,11,1,param1,param1,0,String,,,,,2,2026-03-28 00:00:00
+89,11,2,param2,param2,10,String,,,,,2,2026-03-28 00:00:00
+89,12,0,device,device,DMM-1,String,,,,,2,2026-03-28 00:00:00
+89,12,1,pin1,pin1,J3-44,String,,,,,2,2026-03-28 00:00:00
+89,12,2,pin2,pin2,J4-28,String,,,,,2,2026-03-28 00:00:00
+89,13,0,mux1,mux1,MUXC-8 INP,String,,,,,2,2026-03-28 00:00:00
+89,13,1,mux2,mux2,MUXD-1 INP,String,,,,,2,2026-03-28 00:00:00
+89,13,2,mux3,mux3,MUXB-4 INP,String,,,,,2,2026-03-28 00:00:00
+89,13,3,mux4,mux4,EMPTY,String,,,,,2,2026-03-28 00:00:00
+89,14,0,mux1,mux1,MUXA-1 OUT,String,,,,,2,2026-03-28 00:00:00
+89,14,1,mux2,mux2,MUXS-1 INP,String,,,,,2,2026-03-28 00:00:00
+89,14,2,mux3,mux3,EMPTY,String,,,,,2,2026-03-28 00:00:00
+89,14,3,mux4,mux4,EMPTY,String,,,,,2,2026-03-28 00:00:00
+89,15,0,channel,channel,D2A0,String,,,,,2,2026-03-28 00:00:00
+89,15,1,gain,gain,0,String,,,,,2,2026-03-28 00:00:00
+89,16,0,device,device,SPEC-CH1,String,,,,,2,2026-03-28 00:00:00
+89,16,1,pin1,pin1,J3-44,String,,,,,2,2026-03-28 00:00:00
+89,16,2,pin2,pin2,J4-28,String,,,,,2,2026-03-28 00:00:00
+89,17,0,device,device,SPEC-CH2,String,,,,,2,2026-03-28 00:00:00
+89,17,1,pin1,pin1,J2-47,String,,,,,2,2026-03-28 00:00:00
+89,17,2,pin2,pin2,J4-28,String,,,,,2,2026-03-28 00:00:00
+89,18,0,command,command,$00C5,String,,,,,2,2026-03-28 00:00:00
+89,18,1,address,address,$1194,String,,,,,2,2026-03-28 00:00:00
+89,18,2,value,value,$0020,String,,,,,2,2026-03-28 00:00:00
+89,18,3,direction,direction,-,String,,,,,2,2026-03-28 00:00:00
+89,19,0,intervalSec,intervalSec,0.5,Double,,,,,2,2026-03-28 00:00:00
+89,19,1,caption,caption,,String,,,,,2,2026-03-28 00:00:00
+89,19,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-28 00:00:00
+89,19,3,progessType,progessType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,19,4,countType,countType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,19,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-28 00:00:00
+89,20,0,param1,param1,SPEC11.INI,String,,,,,2,2026-03-28 00:00:00
+89,20,1,param2,param2,30,String,,,,,2,2026-03-28 00:00:00
+89,21,0,intervalSec,intervalSec,45,Double,,,,,2,2026-03-28 00:00:00
+89,21,1,caption,caption,,String,,,,,2,2026-03-28 00:00:00
+89,21,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-28 00:00:00
+89,21,3,progessType,progessType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,21,4,countType,countType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,21,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-28 00:00:00
+89,22,0,channel,channel,SPEC13.DAT,String,,,,,2,2026-03-28 00:00:00
+89,22,1,param2,param2,30,String,,,,,2,2026-03-28 00:00:00
+89,22,2,param3,param3,,String,,,,,2,2026-03-28 00:00:00
+89,23,0,intervalSec,intervalSec,1,Double,,,,,2,2026-03-28 00:00:00
+89,23,1,caption,caption,,String,,,,,2,2026-03-28 00:00:00
+89,23,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-28 00:00:00
+89,23,3,progessType,progessType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,23,4,countType,countType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,23,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-28 00:00:00
+89,24,0,param1,param1,SPEC12.INI,String,,,,,2,2026-03-28 00:00:00
+89,24,1,param2,param2,30,String,,,,,2,2026-03-28 00:00:00
+89,25,0,intervalSec,intervalSec,15,Double,,,,,2,2026-03-28 00:00:00
+89,25,1,caption,caption,,String,,,,,2,2026-03-28 00:00:00
+89,25,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-28 00:00:00
+89,25,3,progessType,progessType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,25,4,countType,countType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,25,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-28 00:00:00
+89,26,0,channel,channel,SPEC14.DAT,String,,,,,2,2026-03-28 00:00:00
+89,26,1,param2,param2,30,String,,,,,2,2026-03-28 00:00:00
+89,26,2,param3,param3,,String,,,,,2,2026-03-28 00:00:00
+89,27,0,intervalSec,intervalSec,1,Double,,,,,2,2026-03-28 00:00:00
+89,27,1,caption,caption,,String,,,,,2,2026-03-28 00:00:00
+89,27,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-28 00:00:00
+89,27,3,progessType,progessType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,27,4,countType,countType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,27,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-28 00:00:00
+89,28,0,device,device,SPEC-CH1,String,,,,,2,2026-03-28 00:00:00
+89,28,1,pin1,pin1,J3-44,String,,,,,2,2026-03-28 00:00:00
+89,28,2,pin2,pin2,J4-28,String,,,,,2,2026-03-28 00:00:00
+89,29,0,device,device,SPEC-CH2,String,,,,,2,2026-03-28 00:00:00
+89,29,1,pin1,pin1,J2-47,String,,,,,2,2026-03-28 00:00:00
+89,29,2,pin2,pin2,J4-28,String,,,,,2,2026-03-28 00:00:00
+89,30,0,command,command,$00C5,String,,,,,2,2026-03-28 00:00:00
+89,30,1,address,address,$1196,String,,,,,2,2026-03-28 00:00:00
+89,30,2,value,value,$0000,String,,,,,2,2026-03-28 00:00:00
+89,30,3,direction,direction,-,String,,,,,2,2026-03-28 00:00:00
+89,31,0,device,device,J3-02-03,String,,,,,2,2026-03-28 00:00:00
+89,32,0,mux1,mux1,MUXS-2 INP,String,,,,,2,2026-03-28 00:00:00
+89,32,1,mux2,mux2,EMPTY,String,,,,,2,2026-03-28 00:00:00
+89,32,2,mux3,mux3,EMPTY,String,,,,,2,2026-03-28 00:00:00
+89,32,3,mux4,mux4,EMPTY,String,,,,,2,2026-03-28 00:00:00
+89,33,0,channel,channel,for MUXS_2,String,,,,,2,2026-03-28 00:00:00
+89,33,1,voltage,voltage,0V,String,,,,,2,2026-03-28 00:00:00
+89,34,0,command,command,$00C5,String,,,,,2,2026-03-28 00:00:00
+89,34,1,address,address,$1194,String,,,,,2,2026-03-28 00:00:00
+89,34,2,value,value,$0720,String,,,,,2,2026-03-28 00:00:00
+89,34,3,direction,direction,-,String,,,,,2,2026-03-28 00:00:00
+89,35,0,intervalSec,intervalSec,0.2,Double,,,,,2,2026-03-28 00:00:00
+89,35,1,caption,caption,,String,,,,,2,2026-03-28 00:00:00
+89,35,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-28 00:00:00
+89,35,3,progessType,progessType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,35,4,countType,countType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,35,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-28 00:00:00
+89,36,0,command,command,$00C6,String,,,,,2,2026-03-28 00:00:00
+89,36,1,address,address,$4058,String,,,,,2,2026-03-28 00:00:00
+89,36,2,value,value,-,String,,,,,2,2026-03-28 00:00:00
+89,36,3,direction,direction,OFFSET1,String,,,,,2,2026-03-28 00:00:00
+89,37,0,command,command,$00C6,String,,,,,2,2026-03-28 00:00:00
+89,37,1,address,address,$4018,String,,,,,2,2026-03-28 00:00:00
+89,37,2,value,value,-,String,,,,,2,2026-03-28 00:00:00
+89,37,3,direction,direction,OFFSET2,String,,,,,2,2026-03-28 00:00:00
+89,38,0,channel,channel,for MUXS_2,String,,,,,2,2026-03-28 00:00:00
+89,38,1,voltage,voltage,0.5V,String,,,,,2,2026-03-28 00:00:00
+89,39,0,intervalSec,intervalSec,0.5,Double,,,,,2,2026-03-28 00:00:00
+89,39,1,caption,caption,,String,,,,,2,2026-03-28 00:00:00
+89,39,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-28 00:00:00
+89,39,3,progessType,progessType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,39,4,countType,countType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,39,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-28 00:00:00
+89,40,0,command,command,$00C6,String,,,,,2,2026-03-28 00:00:00
+89,40,1,address,address,$4058,String,,,,,2,2026-03-28 00:00:00
+89,40,2,value,value,-,String,,,,,2,2026-03-28 00:00:00
+89,40,3,direction,direction,MEASURED,String,,,,,2,2026-03-28 00:00:00
+89,41,0,value1,value1,,Double,,,2,2,,2,2026-03-28 00:00:00
+89,41,1,value2,value2,,Double,,,0,0,,2,2026-03-28 00:00:00
+89,42,0,command,command,$00C6,String,,,,,2,2026-03-28 00:00:00
+89,42,1,address,address,$4018,String,,,,,2,2026-03-28 00:00:00
+89,42,2,value,value,-,String,,,,,2,2026-03-28 00:00:00
+89,42,3,direction,direction,MEASURED,String,,,,,2,2026-03-28 00:00:00
+89,43,0,value1,value1,,Double,,,2,2,,2,2026-03-28 00:00:00
+89,43,1,value2,value2,,Double,,,1,1,,2,2026-03-28 00:00:00
+89,44,0,channel,channel,for MUXS_2,String,,,,,2,2026-03-28 00:00:00
+89,44,1,voltage,voltage,-0.5V,String,,,,,2,2026-03-28 00:00:00
+89,45,0,intervalSec,intervalSec,0.5,Double,,,,,2,2026-03-28 00:00:00
+89,45,1,caption,caption,,String,,,,,2,2026-03-28 00:00:00
+89,45,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-28 00:00:00
+89,45,3,progessType,progessType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,45,4,countType,countType,0,Int32,,,,,2,2026-03-28 00:00:00
+89,45,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-28 00:00:00
+89,46,0,command,command,$00C6,String,,,,,2,2026-03-28 00:00:00
+89,46,1,address,address,$4058,String,,,,,2,2026-03-28 00:00:00
+89,46,2,value,value,-,String,,,,,2,2026-03-28 00:00:00
+89,46,3,direction,direction,MEASURED,String,,,,,2,2026-03-28 00:00:00
+89,47,0,value1,value1,,Double,,,2,2,,2,2026-03-28 00:00:00
+89,47,1,value2,value2,,Double,,,0,0,,2,2026-03-28 00:00:00
+89,48,0,command,command,$00C6,String,,,,,2,2026-03-28 00:00:00
+89,48,1,address,address,$4018,String,,,,,2,2026-03-28 00:00:00
+89,48,2,value,value,-,String,,,,,2,2026-03-28 00:00:00
+89,48,3,direction,direction,MEASURED,String,,,,,2,2026-03-28 00:00:00
+89,49,0,value1,value1,,Double,,,2,2,,2,2026-03-28 00:00:00
+89,49,1,value2,value2,,Double,,,1,1,,2,2026-03-28 00:00:00
+89,50,0,channel,channel,for MUXS_2,String,,,,,2,2026-03-28 00:00:00
+89,50,1,voltage,voltage,0V,String,,,,,2,2026-03-28 00:00:00
+89,51,0,text,text,Standard results display,String,,,,,2,2026-03-28 00:00:00

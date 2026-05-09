@@ -1,0 +1,7 @@
+TestNumber,Pos,StepActive,StepName,DllPath,ClassName,FunctionName,FullFunctionName,StepType,StepPhase,Condition,SubTestNum,DiagnosticRemarkActive,DiagnosticRemark,AddCaption2Report,ManualFailureAction,FailureMessage,UpdateDate
+10,1,1,RESET_COMM: Power Off,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SystemFunctions,RESET_COMM,RESET_COMM(),0,NULL,NULL,0,True,Power Off,0,63,Step failed.,2026-03-30 02:26:24
+10,2,1,DCON_PS_HP: Disconnect HP Power,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.PowerSupplyFunctions,DCON_PS_HP,DCON_PS_HP(),0,NULL,NULL,0,True,Power Off,0,63,Step failed.,2026-03-30 02:26:24
+10,3,1,RESET: mode 4,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SystemFunctions,RESET,RESET(System.String),0,NULL,NULL,0,True,Power Off,0,63,Step failed.,2026-03-30 02:26:24
+10,4,1,DISCON: +5V(PS-02),\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.MatrixFunctions,DISCON,DISCON(System.String),0,NULL,NULL,0,True,Power Off,0,63,Step failed.,2026-03-30 02:26:24
+10,5,1,IdrClrFlg: CH A Init,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SystemFunctions,IdrClrFlg,"IdrClrFlg(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,Init,0,63,Step failed.,2026-03-30 02:26:24
+10,6,1,IdrClrFlg: CH B Init,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SystemFunctions,IdrClrFlg,"IdrClrFlg(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,Init,0,63,Step failed.,2026-03-30 02:26:24

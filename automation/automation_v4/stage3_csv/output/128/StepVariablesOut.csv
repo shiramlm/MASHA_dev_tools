@@ -1,0 +1,5 @@
+TestNumber,StepPos,OutputPos,Name,DisplayName,VarTypeName,VarMins,VarMaxs,VarComparisonTypes,MinPhrase,MaxPhrase,MinPhraseCompilationFileName,MaxPhraseCompilationFileName,VarMinsCriteriaVars,VarMaxsCriteriaVars,Record,CompactReport,StatusReport,VarVisible,VarPrecision,VariableBase,IsReturnValue,RecordOnFailure,ArgOutVarId,LoopCondition,VarDescription,VarUnit,GlobalVarId,LocalVarId,LocalVarPos,UpdateDate
+128,23,0,<-- RetVal,GALSLAVE cmd 27,Double,-99999999,999999999,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,, 2026-03-29 11:06:13
+128,25,0,<-- RetVal,GALSLAVE cmd 29,Double,-99999999,999999999,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,, 2026-03-29 11:06:13
+128,27,0,<-- RetVal,GALSLAVE cmd 28,Double,-99999999,999999999,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,, 2026-03-29 11:06:13
+128,35,0,<-- RetVal,GALSLAVE cmd 1,Double,-99999999,999999999,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,, 2026-03-29 11:06:13

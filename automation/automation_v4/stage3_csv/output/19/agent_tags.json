@@ -1,0 +1,134 @@
+{
+  "test_number": 19,
+  "test_name": "Power Supply Voltage Check",
+  "locked": true,
+  "lock_reason": "Verified working — locked per rules.md",
+  "agent_tags": {
+    "messages": {
+      "status": "DONE",
+      "locked": true,
+      "changes": 0,
+      "details": [
+        "LOCKED: analyze only, no modifications",
+        "Hebrew in TXT lines 2-3 (IdrClrFlg labels): 'יציה ממתח' correctly translated to 'Exit from Voltage'",
+        "Hebrew in TXT lines 33-34 (IdrClrFlg labels): 'A :אתחול' / 'B :אתחול' correctly translated to 'A: Init' / 'B: Init'",
+        "Hebrew in TXT line 36 (remark): 'קטע סטנדרטי לחיווי תוצאות בדיקה' = 'Standard results display section' — not used in DB, call step uses 'call UNCOND' remark OK",
+        "Separator-only remarks (---) correctly skipped",
+        "No remaining Hebrew in any DB fields — PASS"
+      ]
+    },
+    "calculate": {
+      "status": "DONE",
+      "locked": true,
+      "changes": 0,
+      "details": [
+        "LOCKED: analyze only, no modifications",
+        "No set/calculate/tst steps in test 19",
+        "No LocalVars — PASS"
+      ]
+    },
+    "yahab": {
+      "status": "DONE",
+      "locked": true,
+      "changes": 0,
+      "details": [
+        "LOCKED: analyze only, no modifications",
+        "No TST_YAHAB steps in test 19 — PASS"
+      ]
+    },
+    "dmm": {
+      "status": "DONE",
+      "locked": true,
+      "changes": 0,
+      "details": [
+        "LOCKED: analyze only, no modifications",
+        "Step 10: DMM_READ tolerance '24V≤2V' → VarMins=22, VarMaxs=24, VarUnit=1 (VOLT) — PASS",
+        "Step 16: DMM_READ tolerance '0±5V' → VarMins=-5, VarMaxs=5, VarUnit=1 (VOLT) — PASS",
+        "Both DMM_READ outputs: DisplayName='24VPS' (from remark), VarComparisonTypes=1, Record=1, CompactReport=1, AddCaption2Report=1, StatusReport=0 — PASS",
+        "MinPhrase='NA', MaxPhrase='NA', VarMinsCriteriaVars=0, VarMaxsCriteriaVars=0 — PASS"
+      ]
+    },
+    "matrix": {
+      "status": "DONE",
+      "locked": true,
+      "changes": 0,
+      "details": [
+        "LOCKED: analyze only, no modifications",
+        "Step 8/14: CON_MAT pin1='J2-53' verified in Config.ini (Card:2, Relay:53) — PASS",
+        "Step 8/14: CON_MAT pin2='J2-04' verified in Config.ini (Card:2, Relay:4) — PASS",
+        "Step 11/17: DISCON_MAT same pins — PASS",
+        "WARNING: Step 6: CON device='+5V(PS-02)' is a power supply alias, not a matrix relay pin — known workaround"
+      ]
+    },
+    "digital": {
+      "status": "DONE",
+      "locked": true,
+      "changes": 0,
+      "details": [
+        "LOCKED: analyze only, no modifications",
+        "No WR_DIGITAL or RD_DIGITAL steps in test 19 — PASS"
+      ]
+    },
+    "analog": {
+      "status": "DONE",
+      "locked": true,
+      "changes": 0,
+      "details": [
+        "LOCKED: analyze only, no modifications",
+        "No servo/AO/counter steps in test 19 — PASS"
+      ]
+    },
+    "scope": {
+      "status": "DONE",
+      "locked": true,
+      "changes": 0,
+      "details": [
+        "LOCKED: analyze only, no modifications",
+        "No scope steps in test 19 — PASS"
+      ]
+    },
+    "serial": {
+      "status": "DONE",
+      "locked": true,
+      "changes": 0,
+      "details": [
+        "LOCKED: analyze only, no modifications",
+        "No run steps in test 19 — PASS"
+      ]
+    },
+    "flowcontrol": {
+      "status": "DONE",
+      "locked": true,
+      "changes": 0,
+      "details": [
+        "LOCKED: analyze only, no modifications",
+        "TXT has no case/label/select/return keywords — test is fully linear — PASS"
+      ]
+    },
+    "dataflow": {
+      "status": "DONE",
+      "locked": true,
+      "changes": 0,
+      "details": [
+        "LOCKED: analyze only, no modifications",
+        "No variables used (no set/calculate/store_mes/tst) — no variable chains to verify — PASS"
+      ]
+    },
+    "validator": {
+      "status": "PASS — ready to deploy",
+      "locked": true,
+      "changes": 0,
+      "details": [
+        "LOCKED: read-only validation",
+        "Check 1: DEMO comparison — field patterns match DEMO format — PASS",
+        "Check 2: NULL field scan — all output rows have MinPhrase='NA', MaxPhrase='NA', VariableBase=10 — PASS",
+        "Check 2: StepPhase=NULL, Condition=NULL for all steps — PASS",
+        "Check 3: DLL+Class+Function — all wrapper steps have correct DLL path and class — PASS",
+        "Check 4: Remark cleanliness — no separators, no quotes, no Hebrew in any DiagnosticRemark — PASS",
+        "Check 5: All agent tags present — PASS",
+        "Check 6: 22 steps total, 2 output rows (DMM_READ x2), 0 LocalVars — PASS",
+        "WARNING: Step 6 CON('+5V(PS-02)') uses PS alias — hardware team must verify Card:Relay mapping"
+      ]
+    }
+  }
+}

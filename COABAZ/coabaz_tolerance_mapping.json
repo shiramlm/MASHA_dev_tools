@@ -1,0 +1,2029 @@
+{
+  "": {
+    "type": "range",
+    "lower": 29000.0,
+    "upper": 31000.0,
+    "unit_name": "OHM",
+    "unit_id": 11,
+    "precision": 0
+  },
+  "-5V+/-0.25": {
+    "type": "range",
+    "lower": -5.25,
+    "upper": -4.75,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-10V+/-0.5": {
+    "type": "range",
+    "lower": -10.5,
+    "upper": -9.5,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "-10V+/-0.1": {
+    "type": "range",
+    "lower": -10.1,
+    "upper": -9.9,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "24V": {
+    "type": "range",
+    "lower": 22.601,
+    "upper": 23.999,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "OHM": {
+    "type": "range",
+    "lower": 1000.0,
+    "upper": 0.0,
+    "unit_name": "OHM",
+    "unit_id": 11,
+    "precision": 0
+  },
+  "1.6A": {
+    "type": "range",
+    "lower": 1.2,
+    "upper": 2.0,
+    "unit_name": "AMP",
+    "unit_id": 2,
+    "precision": 1
+  },
+  "5V": {
+    "type": "range",
+    "lower": 4.75,
+    "upper": 5.25,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "15V": {
+    "type": "range",
+    "lower": 14.25,
+    "upper": 15.75,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-15V": {
+    "type": "range",
+    "lower": -15.75,
+    "upper": -14.25,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "10V": {
+    "type": "range",
+    "lower": 9.95,
+    "upper": 10.05,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-10V": {
+    "type": "range",
+    "lower": -10.05,
+    "upper": -9.95,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "4.77V": {
+    "type": "range",
+    "lower": 4.72,
+    "upper": 4.82,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "3.6V": {
+    "type": "range",
+    "lower": 3.45,
+    "upper": 3.75,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "4.7V": {
+    "type": "range",
+    "lower": 4.2,
+    "upper": 5.2,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "8.5V": {
+    "type": "range",
+    "lower": 8.0,
+    "upper": 9.0,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 0
+  },
+  "26VRMS": {
+    "type": "range",
+    "lower": 24.7,
+    "upper": 27.3,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "7.07VRMS": {
+    "type": "range",
+    "lower": 6.717,
+    "upper": 7.423,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "400HZ": {
+    "type": "range",
+    "lower": 396.0,
+    "upper": 404.0,
+    "unit_name": "HZ",
+    "unit_id": 3,
+    "precision": 0
+  },
+  "900HZ": {
+    "type": "range",
+    "lower": 891.0,
+    "upper": 909.0,
+    "unit_name": "HZ",
+    "unit_id": 3,
+    "precision": 0
+  },
+  "3600HZ": {
+    "type": "range",
+    "lower": 3564.0,
+    "upper": 3636.0,
+    "unit_name": "HZ",
+    "unit_id": 3,
+    "precision": 0
+  },
+  "6.4V": {
+    "type": "range",
+    "lower": 5.9,
+    "upper": 6.9,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "HIGH": {
+    "type": "range",
+    "lower": 1.0,
+    "upper": 1.0,
+    "unit_name": "BUL",
+    "unit_id": 0,
+    "precision": 0
+  },
+  "LOW": {
+    "type": "range",
+    "lower": 0.0,
+    "upper": 0.0,
+    "unit_name": "BUL",
+    "unit_id": 0,
+    "precision": 0
+  },
+  "5AH": {
+    "type": "hex",
+    "value": "$5A",
+    "unit": 0,
+    "precision": 0
+  },
+  "A5H": {
+    "type": "hex",
+    "value": "$A5",
+    "unit": 0,
+    "precision": 0
+  },
+  "B2H": {
+    "type": "hex",
+    "value": "$B2",
+    "unit": 0,
+    "precision": 0
+  },
+  "59H": {
+    "type": "hex",
+    "value": "$59",
+    "unit": 0,
+    "precision": 0
+  },
+  "52H": {
+    "type": "hex",
+    "value": "$52",
+    "unit": 0,
+    "precision": 0
+  },
+  "A3H": {
+    "type": "hex",
+    "value": "$A3",
+    "unit": 0,
+    "precision": 0
+  },
+  "80H": {
+    "type": "hex",
+    "value": "$80",
+    "unit": 0,
+    "precision": 0
+  },
+  "04H": {
+    "type": "hex",
+    "value": "$04",
+    "unit": 0,
+    "precision": 0
+  },
+  "BAH": {
+    "type": "hex",
+    "value": "$BA",
+    "unit": 0,
+    "precision": 0
+  },
+  "55H": {
+    "type": "hex",
+    "value": "$55",
+    "unit": 0,
+    "precision": 0
+  },
+  "EAH": {
+    "type": "hex",
+    "value": "$EA",
+    "unit": 0,
+    "precision": 0
+  },
+  "D5H": {
+    "type": "hex",
+    "value": "$D5",
+    "unit": 0,
+    "precision": 0
+  },
+  "AAH": {
+    "type": "hex",
+    "value": "$AA",
+    "unit": 0,
+    "precision": 0
+  },
+  "$75": {
+    "type": "hex",
+    "value": "$75",
+    "unit": 0,
+    "precision": 0
+  },
+  "$03": {
+    "type": "hex",
+    "value": "$03",
+    "unit": 0,
+    "precision": 0
+  },
+  "$00": {
+    "type": "hex",
+    "value": "$00",
+    "unit": 0,
+    "precision": 0
+  },
+  "$0C": {
+    "type": "hex",
+    "value": "$0C",
+    "unit": 0,
+    "precision": 0
+  },
+  "$3C": {
+    "type": "hex",
+    "value": "$3C",
+    "unit": 0,
+    "precision": 0
+  },
+  "$30": {
+    "type": "hex",
+    "value": "$30",
+    "unit": 0,
+    "precision": 0
+  },
+  "$40": {
+    "type": "hex",
+    "value": "$40",
+    "unit": 0,
+    "precision": 0
+  },
+  "$8A": {
+    "type": "hex",
+    "value": "$8A",
+    "unit": 0,
+    "precision": 0
+  },
+  "$15": {
+    "type": "hex",
+    "value": "$15",
+    "unit": 0,
+    "precision": 0
+  },
+  "$25": {
+    "type": "hex",
+    "value": "$25",
+    "unit": 0,
+    "precision": 0
+  },
+  "$2A": {
+    "type": "hex",
+    "value": "$2A",
+    "unit": 0,
+    "precision": 0
+  },
+  "$2B": {
+    "type": "hex",
+    "value": "$2B",
+    "unit": 0,
+    "precision": 0
+  },
+  "$D4": {
+    "type": "hex",
+    "value": "$D4",
+    "unit": 0,
+    "precision": 0
+  },
+  "$01": {
+    "type": "hex",
+    "value": "$01",
+    "unit": 0,
+    "precision": 0
+  },
+  "$66": {
+    "type": "hex",
+    "value": "$66",
+    "unit": 0,
+    "precision": 0
+  },
+  "$99": {
+    "type": "hex",
+    "value": "$99",
+    "unit": 0,
+    "precision": 0
+  },
+  "$02": {
+    "type": "hex",
+    "value": "$02",
+    "unit": 0,
+    "precision": 0
+  },
+  "730HZ": {
+    "type": "range",
+    "lower": 726.0,
+    "upper": 734.0,
+    "unit_name": "HZ",
+    "unit_id": 3,
+    "precision": 0
+  },
+  "365HZ": {
+    "type": "range",
+    "lower": 363.0,
+    "upper": 367.0,
+    "unit_name": "HZ",
+    "unit_id": 3,
+    "precision": 0
+  },
+  "0V": {
+    "type": "range",
+    "lower": -0.1,
+    "upper": 0.1,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "-1V": {
+    "type": "range",
+    "lower": -1.1,
+    "upper": -0.9,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "1V": {
+    "type": "range",
+    "lower": 0.9,
+    "upper": 1.1,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "0V+/-50M": {
+    "type": "range",
+    "lower": -0.05,
+    "upper": 0.05,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "$C0": {
+    "type": "hex",
+    "value": "$C0",
+    "unit": 0,
+    "precision": 0
+  },
+  "21.5": {
+    "type": "range",
+    "lower": 18.275,
+    "upper": 24.725,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "8V": {
+    "type": "range",
+    "lower": 7.6,
+    "upper": 8.4,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "4V": {
+    "type": "range",
+    "lower": 3.8,
+    "upper": 4.2,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "-4V": {
+    "type": "range",
+    "lower": -4.2,
+    "upper": -3.8,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "-8V": {
+    "type": "range",
+    "lower": -8.4,
+    "upper": -7.6,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "9V": {
+    "type": "range",
+    "lower": 8.95,
+    "upper": 9.05,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "6V": {
+    "type": "range",
+    "lower": 5.95,
+    "upper": 6.05,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "3V": {
+    "type": "range",
+    "lower": 2.95,
+    "upper": 3.05,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-3V": {
+    "type": "range",
+    "lower": -3.05,
+    "upper": -2.95,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-6V": {
+    "type": "range",
+    "lower": -6.05,
+    "upper": -5.95,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-9V": {
+    "type": "range",
+    "lower": -9.05,
+    "upper": -8.95,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "9*1.001": {
+    "type": "range",
+    "lower": 8.959,
+    "upper": 9.059,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "6*1.001": {
+    "type": "range",
+    "lower": 5.956,
+    "upper": 6.056,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "3*1.001": {
+    "type": "range",
+    "lower": 2.953,
+    "upper": 3.053,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-3*1.001": {
+    "type": "range",
+    "lower": -3.053,
+    "upper": -2.953,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-6*1.001": {
+    "type": "range",
+    "lower": -6.056,
+    "upper": -5.956,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-9*1.001": {
+    "type": "range",
+    "lower": -9.059,
+    "upper": -8.959,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "9*0.1": {
+    "type": "range",
+    "lower": 0.88,
+    "upper": 0.92,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-9*0.1": {
+    "type": "range",
+    "lower": -0.92,
+    "upper": -0.88,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "9*0.1577": {
+    "type": "range",
+    "lower": 1.3693,
+    "upper": 1.4693,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "6*0.1577": {
+    "type": "range",
+    "lower": 0.8962,
+    "upper": 0.9962,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "3*0.1577": {
+    "type": "range",
+    "lower": 0.4231,
+    "upper": 0.5231,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "-3*0.1577": {
+    "type": "range",
+    "lower": -0.5231,
+    "upper": -0.4231,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "-6*0.1577": {
+    "type": "range",
+    "lower": -0.9962,
+    "upper": -0.8962,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "-9*0.1577": {
+    "type": "range",
+    "lower": -1.4693,
+    "upper": -1.3693,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "7.8283V": {
+    "type": "range",
+    "lower": 7.7283,
+    "upper": 7.9283,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "-7.8283V": {
+    "type": "range",
+    "lower": -7.9283,
+    "upper": -7.7283,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "0V+/-10M": {
+    "type": "range",
+    "lower": -0.01,
+    "upper": 0.01,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0.2*16V": {
+    "type": "range",
+    "lower": 3.15,
+    "upper": 3.25,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0.2*24V": {
+    "type": "range",
+    "lower": 4.75,
+    "upper": 4.85,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0.2*32V": {
+    "type": "range",
+    "lower": 6.35,
+    "upper": 6.45,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "9*0.411": {
+    "type": "range",
+    "lower": 3.65,
+    "upper": 3.75,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "6*0.411": {
+    "type": "range",
+    "lower": 2.416,
+    "upper": 2.496,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "3*0.411": {
+    "type": "range",
+    "lower": 1.183,
+    "upper": 1.283,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-3*0.41": {
+    "type": "range",
+    "lower": -1.283,
+    "upper": -1.183,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-6*0.41": {
+    "type": "range",
+    "lower": -2.496,
+    "upper": -2.416,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-9*0.41": {
+    "type": "range",
+    "lower": -3.75,
+    "upper": -3.65,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "2.7V": {
+    "type": "range",
+    "lower": 2.295,
+    "upper": 3.105,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "1.8V": {
+    "type": "range",
+    "lower": 1.53,
+    "upper": 2.07,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0.9V": {
+    "type": "range",
+    "lower": 0.765,
+    "upper": 1.035,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-0.9V": {
+    "type": "range",
+    "lower": -1.035,
+    "upper": -0.765,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-1.8V": {
+    "type": "range",
+    "lower": -2.07,
+    "upper": -1.53,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-2.7V": {
+    "type": "range",
+    "lower": -3.105,
+    "upper": -2.295,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-5V": {
+    "type": "range",
+    "lower": -5.05,
+    "upper": -4.95,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "6*1.597": {
+    "type": "range",
+    "lower": 9.282,
+    "upper": 9.883,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "3*1.597": {
+    "type": "range",
+    "lower": 4.491,
+    "upper": 5.091,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-3*1.597": {
+    "type": "range",
+    "lower": -5.091,
+    "upper": -4.491,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-6*1.597": {
+    "type": "range",
+    "lower": -9.883,
+    "upper": -9.282,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "0V+/-300M": {
+    "type": "range",
+    "lower": -0.3,
+    "upper": 0.3,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "9V+/-100M": {
+    "type": "range",
+    "lower": 8.9,
+    "upper": 9.1,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "2.5V": {
+    "type": "range",
+    "lower": 2.45,
+    "upper": 2.55,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "5V+/-50M": {
+    "type": "range",
+    "lower": 4.95,
+    "upper": 5.05,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "10*0.7": {
+    "type": "range",
+    "lower": 6.65,
+    "upper": 7.35,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "5*0.7": {
+    "type": "range",
+    "lower": 3.325,
+    "upper": 3.675,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-5*0.7": {
+    "type": "range",
+    "lower": -3.675,
+    "upper": -3.325,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-10*0.7": {
+    "type": "range",
+    "lower": -7.35,
+    "upper": -6.65,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-8.5V": {
+    "type": "range",
+    "lower": -9.0,
+    "upper": -8.0,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 0
+  },
+  "3V+/-150M": {
+    "type": "range",
+    "lower": 2.85,
+    "upper": 3.15,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "2V+/-100M": {
+    "type": "range",
+    "lower": 1.9,
+    "upper": 2.1,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "70MV": {
+    "type": "range",
+    "lower": 0.06,
+    "upper": 0.08,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "2.52V": {
+    "type": "range",
+    "lower": 2.37,
+    "upper": 2.67,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0.16": {
+    "type": "range",
+    "lower": 0.11,
+    "upper": 0.21,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "8.143V": {
+    "type": "range",
+    "lower": 7.736,
+    "upper": 8.55,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-0.16": {
+    "type": "range",
+    "lower": -0.21,
+    "upper": -0.11,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-8.143V": {
+    "type": "range",
+    "lower": -8.55,
+    "upper": -7.736,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "11-3V+/-210M": {
+    "type": "range",
+    "lower": -2.79,
+    "upper": 1.0,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "3V+/-210M": {
+    "type": "range",
+    "lower": 2.79,
+    "upper": 3.21,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "6V+/-420M": {
+    "type": "range",
+    "lower": 5.58,
+    "upper": 6.42,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-6*0.73": {
+    "type": "range",
+    "lower": -4.687,
+    "upper": -4.073,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-3*0.73": {
+    "type": "range",
+    "lower": -2.343,
+    "upper": -2.037,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "3*0.73": {
+    "type": "range",
+    "lower": 2.037,
+    "upper": 2.343,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "6*0.73": {
+    "type": "range",
+    "lower": 4.073,
+    "upper": 4.687,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "$FFFF": {
+    "type": "hex",
+    "value": "1",
+    "unit": 0,
+    "precision": 0
+  },
+  "$FFF5": {
+    "type": "hex",
+    "value": "1",
+    "unit": 0,
+    "precision": 0
+  },
+  "$FFF4": {
+    "type": "hex",
+    "value": "1",
+    "unit": 0,
+    "precision": 0
+  },
+  "10V+/-0.5": {
+    "type": "range",
+    "lower": 9.5,
+    "upper": 10.5,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "11-10V+/-0.5": {
+    "type": "range",
+    "lower": -9.5,
+    "upper": 1.0,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "10V+/-0.1": {
+    "type": "range",
+    "lower": 9.9,
+    "upper": 10.1,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "0+/-180M": {
+    "type": "range",
+    "lower": -0.18,
+    "upper": 0.18,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "1.27V": {
+    "type": "range",
+    "lower": 1.092,
+    "upper": 1.452,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "3.813V": {
+    "type": "range",
+    "lower": 3.493,
+    "upper": 4.133,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "1.187V": {
+    "type": "range",
+    "lower": 0.867,
+    "upper": 1.508,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "$13": {
+    "type": "hex",
+    "value": "$13",
+    "unit": 0,
+    "precision": 0
+  },
+  "Vce_Sat": {
+    "type": "range",
+    "lower": -0.02,
+    "upper": 0.4,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0.2*8V": {
+    "type": "range",
+    "lower": 1.55,
+    "upper": 1.65,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "1V+/-50M": {
+    "type": "range",
+    "lower": 0.95,
+    "upper": 1.05,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-1V+/-50M": {
+    "type": "range",
+    "lower": -1.05,
+    "upper": -0.95,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "11-3V+/-150M": {
+    "type": "range",
+    "lower": -2.85,
+    "upper": 1.0,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "08H": {
+    "type": "hex",
+    "value": "$08",
+    "unit": 0,
+    "precision": 0
+  },
+  "10H": {
+    "type": "hex",
+    "value": "$10",
+    "unit": 0,
+    "precision": 0
+  },
+  "20H": {
+    "type": "hex",
+    "value": "$20",
+    "unit": 0,
+    "precision": 0
+  },
+  "14H": {
+    "type": "hex",
+    "value": "$14",
+    "unit": 0,
+    "precision": 0
+  },
+  "1.3125V": {
+    "type": "range",
+    "lower": 1.2625,
+    "upper": 1.3625,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "-1.3125V": {
+    "type": "range",
+    "lower": -1.3625,
+    "upper": -1.2625,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "5.13V": {
+    "type": "range",
+    "lower": 4.63,
+    "upper": 5.63,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-5.13V": {
+    "type": "range",
+    "lower": -5.63,
+    "upper": -4.63,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "5V_LOADED": {
+    "type": "range",
+    "lower": 4.65,
+    "upper": 5.2,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "56H": {
+    "type": "hex",
+    "value": "$56",
+    "unit": 0,
+    "precision": 0
+  },
+  "20+/-10m": {
+    "type": "range",
+    "lower": 0.0107,
+    "upper": 0.0308,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "54H": {
+    "type": "hex",
+    "value": "$54",
+    "unit": 0,
+    "precision": 0
+  },
+  "44H": {
+    "type": "hex",
+    "value": "$44",
+    "unit": 0,
+    "precision": 0
+  },
+  "0-1": {
+    "type": "range",
+    "lower": 0.0,
+    "upper": 1.0,
+    "unit_name": "logic",
+    "unit_id": 0,
+    "precision": 0
+  },
+  "A2H": {
+    "type": "hex",
+    "value": "$A2",
+    "unit": 0,
+    "precision": 0
+  },
+  "49H": {
+    "type": "hex",
+    "value": "$49",
+    "unit": 0,
+    "precision": 0
+  },
+  "4.73V": {
+    "type": "range",
+    "lower": 4.68,
+    "upper": 4.78,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "AFH": {
+    "type": "hex",
+    "value": "$AF",
+    "unit": 0,
+    "precision": 0
+  },
+  "B4H": {
+    "type": "hex",
+    "value": "$B4",
+    "unit": 0,
+    "precision": 0
+  },
+  "40H": {
+    "type": "hex",
+    "value": "$40",
+    "unit": 0,
+    "precision": 0
+  },
+  "4AH": {
+    "type": "hex",
+    "value": "$4A",
+    "unit": 0,
+    "precision": 0
+  },
+  "05H": {
+    "type": "hex",
+    "value": "$05",
+    "unit": 0,
+    "precision": 0
+  },
+  "1AH": {
+    "type": "hex",
+    "value": "$1A",
+    "unit": 0,
+    "precision": 0
+  },
+  "A0H": {
+    "type": "hex",
+    "value": "$A0",
+    "unit": 0,
+    "precision": 0
+  },
+  "-9*1.009": {
+    "type": "range",
+    "lower": -9.131,
+    "upper": -9.031,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-3*1.009": {
+    "type": "range",
+    "lower": -3.077,
+    "upper": -2.977,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "3*1.009": {
+    "type": "range",
+    "lower": 2.977,
+    "upper": 3.077,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "6*1.009": {
+    "type": "range",
+    "lower": 6.004,
+    "upper": 6.104,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "9*1.009": {
+    "type": "range",
+    "lower": 9.031,
+    "upper": 9.131,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "9*-1.009": {
+    "type": "range",
+    "lower": -9.181,
+    "upper": -8.981,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "6*-1.009": {
+    "type": "range",
+    "lower": -6.154,
+    "upper": -5.954,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "3*-1.009": {
+    "type": "range",
+    "lower": -3.127,
+    "upper": -2.927,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-3*-1.009": {
+    "type": "range",
+    "lower": 2.927,
+    "upper": 2.127,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-6*-1.009": {
+    "type": "range",
+    "lower": 5.954,
+    "upper": 6.154,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-9*-1.009": {
+    "type": "range",
+    "lower": 8.981,
+    "upper": 9.181,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "9*-0.1": {
+    "type": "range",
+    "lower": -0.94,
+    "upper": -0.86,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-9*-0.1": {
+    "type": "range",
+    "lower": -1.0,
+    "upper": -0.8,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "9*-0.1577": {
+    "type": "range",
+    "lower": -1.5193,
+    "upper": -1.3193,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "6*-0.1577": {
+    "type": "range",
+    "lower": -1.0462,
+    "upper": -0.8462,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "3*-0.1577": {
+    "type": "range",
+    "lower": -0.5731,
+    "upper": -0.3731,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "11-6*-0.1577": {
+    "type": "range",
+    "lower": 1.0462,
+    "upper": 1.0,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "-7.873": {
+    "type": "range",
+    "lower": -7.92,
+    "upper": -7.82,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "7.873": {
+    "type": "range",
+    "lower": 7.823,
+    "upper": 7.923,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "7.8734": {
+    "type": "range",
+    "lower": 7.7734,
+    "upper": 7.9734,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "-7.8734": {
+    "type": "range",
+    "lower": -7.9734,
+    "upper": -7.7734,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 4
+  },
+  "2.48V": {
+    "type": "range",
+    "lower": 2.43,
+    "upper": 2.53,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0-3": {
+    "type": "range",
+    "lower": 0.0,
+    "upper": 3.0,
+    "unit_name": "logic",
+    "unit_id": 0,
+    "precision": 0
+  },
+  "0.656": {
+    "type": "range",
+    "lower": 0.606,
+    "upper": 0.706,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-0.656": {
+    "type": "range",
+    "lower": -0.706,
+    "upper": -0.606,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-3.28": {
+    "type": "range",
+    "lower": -3.48,
+    "upper": -3.08,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "3.28": {
+    "type": "range",
+    "lower": 3.08,
+    "upper": 3.48,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0V+/-200M": {
+    "type": "range",
+    "lower": -0.2,
+    "upper": 0.2,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "9*0.34": {
+    "type": "range",
+    "lower": 2.96,
+    "upper": 3.16,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "6*0.34": {
+    "type": "range",
+    "lower": 1.94,
+    "upper": 2.14,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "3*0.34": {
+    "type": "range",
+    "lower": 0.92,
+    "upper": 1.12,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-3*0.34": {
+    "type": "range",
+    "lower": -1.12,
+    "upper": -0.92,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-6*0.34": {
+    "type": "range",
+    "lower": -2.14,
+    "upper": -1.94,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-9*0.34": {
+    "type": "range",
+    "lower": -3.16,
+    "upper": -2.96,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "2.5*3.65": {
+    "type": "range",
+    "lower": 9.065,
+    "upper": 9.185,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "11-1.25*3.66": {
+    "type": "range",
+    "lower": -4.531,
+    "upper": 1.0,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-2.5*3.65": {
+    "type": "range",
+    "lower": -9.185,
+    "upper": -9.065,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-9*0.065": {
+    "type": "range",
+    "lower": -0.62,
+    "upper": -0.56,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "9*0.065": {
+    "type": "range",
+    "lower": 0.56,
+    "upper": 0.62,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-0.131*10": {
+    "type": "range",
+    "lower": -1.63,
+    "upper": -0.99,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0.131*10": {
+    "type": "range",
+    "lower": 0.99,
+    "upper": 1.63,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0.2*34.91": {
+    "type": "range",
+    "lower": 6.882,
+    "upper": 7.082,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "0.8*1.47": {
+    "type": "range",
+    "lower": 1.123,
+    "upper": 1.224,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "0.6*1.47": {
+    "type": "range",
+    "lower": 0.83,
+    "upper": 0.93,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0.2*1.47": {
+    "type": "range",
+    "lower": 0.243,
+    "upper": 0.344,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-0.2*1.47": {
+    "type": "range",
+    "lower": -0.344,
+    "upper": -0.243,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-0.6*1.47": {
+    "type": "range",
+    "lower": -0.93,
+    "upper": -0.83,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-0.8*1.47": {
+    "type": "range",
+    "lower": -1.224,
+    "upper": -1.123,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "6*0.687": {
+    "type": "range",
+    "lower": 4.002,
+    "upper": 4.249,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-6*0.687": {
+    "type": "range",
+    "lower": -4.249,
+    "upper": -4.002,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "6+/-180M": {
+    "type": "range",
+    "lower": 5.82,
+    "upper": 6.18,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0.3V": {
+    "type": "range",
+    "lower": 0.25,
+    "upper": 0.35,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-0.3V": {
+    "type": "range",
+    "lower": -0.35,
+    "upper": -0.25,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-7.65V": {
+    "type": "range",
+    "lower": -7.8,
+    "upper": -7.5,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "7.65V": {
+    "type": "range",
+    "lower": 7.5,
+    "upper": 7.8,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "0V+/-150M": {
+    "type": "range",
+    "lower": -0.15,
+    "upper": 0.15,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "2.247V": {
+    "type": "range",
+    "lower": 2.197,
+    "upper": 2.297,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-2.247V": {
+    "type": "range",
+    "lower": -2.297,
+    "upper": -2.197,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "0.224V": {
+    "type": "range",
+    "lower": 0.174,
+    "upper": 0.274,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-0.224V": {
+    "type": "range",
+    "lower": -0.274,
+    "upper": -0.174,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "4.71V": {
+    "type": "range",
+    "lower": 4.51,
+    "upper": 4.91,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-4.71V": {
+    "type": "range",
+    "lower": -4.91,
+    "upper": -4.51,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0.078V": {
+    "type": "range",
+    "lower": 0.058,
+    "upper": 0.098,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "3.92V": {
+    "type": "range",
+    "lower": 3.72,
+    "upper": 4.12,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0V+/-0.5": {
+    "type": "range",
+    "lower": -0.5,
+    "upper": 0.5,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "-0.078V": {
+    "type": "range",
+    "lower": -0.098,
+    "upper": -0.058,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-3.92V": {
+    "type": "range",
+    "lower": -4.12,
+    "upper": -3.72,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0V+/-250M": {
+    "type": "range",
+    "lower": -0.25,
+    "upper": 0.25,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "-1.39V": {
+    "type": "range",
+    "lower": -1.64,
+    "upper": -1.14,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "1.39V": {
+    "type": "range",
+    "lower": 1.14,
+    "upper": 1.64,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "$28": {
+    "type": "hex",
+    "value": "$28",
+    "unit": 0,
+    "precision": 0
+  },
+  "B5H": {
+    "type": "hex",
+    "value": "$B5",
+    "unit": 0,
+    "precision": 0
+  },
+  "95H": {
+    "type": "hex",
+    "value": "$95",
+    "unit": 0,
+    "precision": 0
+  },
+  "3V+/-100M": {
+    "type": "range",
+    "lower": 2.9,
+    "upper": 3.1,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "6V+/-100M": {
+    "type": "range",
+    "lower": 5.9,
+    "upper": 6.1,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "0.65+/-.3": {
+    "type": "range",
+    "lower": 0.336,
+    "upper": 0.976,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "6.96V+-2%": {
+    "type": "range",
+    "lower": 6.82,
+    "upper": 7.1,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "111.26+-.18V": {
+    "type": "range",
+    "lower": 1.44,
+    "upper": 1.0,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "0.6V+-2%": {
+    "type": "range",
+    "lower": 0.588,
+    "upper": 0.612,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "-0.6V+-2%": {
+    "type": "range",
+    "lower": -0.612,
+    "upper": -0.588,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "TURR_GY": {
+    "type": "range",
+    "lower": 0.49,
+    "upper": 0.66,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "07H": {
+    "type": "hex",
+    "value": "$07",
+    "unit": 0,
+    "precision": 0
+  },
+  "26VRMSCAL": {
+    "type": "range",
+    "lower": 25.9,
+    "upper": 26.1,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "107.07VRMSCA": {
+    "type": "range",
+    "lower": 7.095,
+    "upper": 1.0,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "0V+/-1mv": {
+    "type": "range",
+    "lower": -0.001,
+    "upper": 0.001,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "B1H": {
+    "type": "hex",
+    "value": "$B1",
+    "unit": 0,
+    "precision": 0
+  },
+  "4EH": {
+    "type": "hex",
+    "value": "$4E",
+    "unit": 0,
+    "precision": 0
+  },
+  "ñ10%": {
+    "type": "range",
+    "lower": 3.0,
+    "upper": 3.666,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 3
+  },
+  "0-2": {
+    "type": "range",
+    "lower": 0.0,
+    "upper": 2.0,
+    "unit_name": "logic",
+    "unit_id": 0,
+    "precision": 0
+  },
+  "114.59ñ0.20V": {
+    "type": "range",
+    "lower": 4.79,
+    "upper": 1.0,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "TTL_HIGH": {
+    "type": "range",
+    "lower": 2.7,
+    "upper": 5.25,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 2
+  },
+  "TTL_LOW": {
+    "type": "range",
+    "lower": 0.0,
+    "upper": 0.8,
+    "unit_name": "VOLT",
+    "unit_id": 1,
+    "precision": 1
+  },
+  "OK": {
+    "type": "ok"
+  },
+  "<10 OHM": {
+    "type": "upper",
+    "upper": 10.0,
+    "unit_name": "OHM",
+    "unit_id": 11,
+    "precision": 3
+  },
+  "<1 OHM": {
+    "type": "upper",
+    "upper": 1.0,
+    "unit_name": "OHM",
+    "unit_id": 11,
+    "precision": 3
+  },
+  "ע": {
+    "type": "ok",
+    "note": "Hebrew ayin = pass, same as OK"
+  }
+}

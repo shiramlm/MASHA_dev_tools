@@ -1,0 +1,242 @@
+{
+  "ConMat": {
+    "fn": "CON_MAT",
+    "class": "MASHA_Wrapper.MatrixFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "DisConMat": {
+    "fn": "DISCON_MAT",
+    "class": "MASHA_Wrapper.MatrixFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "Con": {
+    "fn": "CON",
+    "class": "MASHA_Wrapper.MatrixFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "DisCon": {
+    "fn": "DISCON",
+    "class": "MASHA_Wrapper.MatrixFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "DmmRead": {
+    "fn": "DMM_READ",
+    "class": "MASHA_Wrapper.DmmFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "DmmSetUp": {
+    "fn": "DMM_SETUP",
+    "class": "MASHA_Wrapper.DmmFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "AoVdcSet": {
+    "fn": "AO_SET",
+    "class": "MASHA_Wrapper.AnalogOutputFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "ConAoDc": {
+    "fn": "CON_AO_DC",
+    "class": "MASHA_Wrapper.AnalogOutputFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "DconAoDc": {
+    "fn": "DCON_AO_DC",
+    "class": "MASHA_Wrapper.AnalogOutputFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "WrDigital": {
+    "fn": "WR_DIGITAL",
+    "class": "MASHA_Wrapper.DigitalFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "RdDigital": {
+    "fn": "RD_DIGITAL",
+    "class": "MASHA_Wrapper.DigitalFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "ServoMux": {
+    "fn": "SERVO_MUX",
+    "class": "MASHA_Wrapper.ServoFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "ServoGain": {
+    "fn": "SERVO_GAIN",
+    "class": "MASHA_Wrapper.ServoFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "Servo_cal": {
+    "fn": "SERVO_CAL",
+    "class": "MASHA_Wrapper.ServoFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "BodeGal": {
+    "fn": "BODE_GAL",
+    "class": "MASHA_Wrapper.GalFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "TcRead": {
+    "fn": "TC_READ",
+    "class": "MASHA_Wrapper.CounterFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "TcSetUp": {
+    "fn": "TC_SETUP",
+    "class": "MASHA_Wrapper.CounterFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "PsVoltSet": {
+    "fn": "PS_V_SET",
+    "class": "MASHA_Wrapper.PowerSupplyFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "PsRead": {
+    "fn": "PS_READ",
+    "class": "MASHA_Wrapper.PowerSupplyFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "PsCrntSet": {
+    "fn": "PS_I_SET",
+    "class": "MASHA_Wrapper.PowerSupplyFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "ConPsHp": {
+    "fn": "CON_PS_HP",
+    "class": "MASHA_Wrapper.PowerSupplyFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "InitGal": {
+    "fn": "INIT_GAL",
+    "class": "MASHA_Wrapper.GalFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "idr": {
+    "fn": "idr",
+    "class": "MASHA_Wrapper.SystemFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "idrClrFlg": {
+    "fn": "IdrClrFlg",
+    "class": "MASHA_Wrapper.SystemFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "Reset": {
+    "fn": "RESET",
+    "class": "MASHA_Wrapper.SystemFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "Reset_comm": {
+    "fn": "RESET_COMM",
+    "class": "MASHA_Wrapper.SystemFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "SpecInit": {
+    "fn": "SPEC_INIT",
+    "class": "MASHA_Wrapper.GalFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "Init_sl": {
+    "fn": "INIT_SLOOP",
+    "class": "MASHA_Wrapper.SystemFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "delayDrv": {
+    "fn": "Wait",
+    "class": "TestExecutive.SystemSteps",
+    "dll": "/SystemSteps/SystemSteps.dll"
+  },
+  "StoreMes": {
+    "fn": "store_mes",
+    "class": "__absorbed__",
+    "dll": ""
+  },
+  "CompParam": {
+    "fn": "comp_param",
+    "class": "__absorbed__",
+    "dll": ""
+  },
+  "ConVref": {
+    "fn": "CON_VREF",
+    "class": "MASHA_Wrapper.PowerSupplyFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "DisConRsl": {
+    "fn": "DISCON_RSL",
+    "class": "MASHA_Wrapper.ResolverFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "ConRo": {
+    "fn": "CON_RO",
+    "class": "MASHA_Wrapper.ResolverFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "CmpRdMsk": {
+    "fn": "CMP_RD_MSK",
+    "class": "MASHA_Wrapper.DigitalFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "CON_READ": {
+    "fn": "CON_READ",
+    "class": "MASHA_Wrapper.MatrixFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "AoCalDc": {
+    "fn": "AO_CAL_DC",
+    "class": "MASHA_Wrapper.AnalogOutputFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "MeasUntil": {
+    "fn": "MEAS_UNTIL",
+    "class": "MASHA_Wrapper.DmmFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "ConDo_10": {
+    "fn": "CON_DO_10",
+    "class": "MASHA_Wrapper.PowerSupplyFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "RS422_TXD": {
+    "fn": "RS422_TXD",
+    "class": "MASHA_Wrapper.SerialFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "ATP_SCR": {
+    "fn": "ATP_SCR",
+    "class": "MASHA_Wrapper.SystemFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll"
+  },
+  "TSTCEU_COM": {
+    "fn": "TSTCEU_COM",
+    "class": "MASHA_Wrapper.CeuFunctions",
+    "dll": "/MASHA/MASHA_Wrapper.dll",
+    "op_param": "field1_as_english",
+    "ops": {
+      "DM קרא בית":   "READ_BYTE",
+      "DM כתב בית":   "WRITE_BYTE",
+      "DM קרא בלק":   "READ_BLOCK",
+      "DM כתב בלק":   "WRITE_BLOCK",
+      "1 A/D דגום":   "READ_AD",
+      "C0 D/A כתב":   "WRITE_DA_C0",
+      "C1 D/A כתב":   "WRITE_DA_C1",
+      "C2 D/A כתב":   "WRITE_DA_C2",
+      "C3 D/A כתב":   "WRITE_DA_C3",
+      "C4 D/A כתב":   "WRITE_DA_C4",
+      "C5 D/A כתב":   "WRITE_DA_C5",
+      "C6 D/A כתב":   "WRITE_DA_C6",
+      "C7 D/A כתב":   "WRITE_DA_C7",
+      "C8 D/A כתב":   "WRITE_DA_C8",
+      "C9 D/A כתב":   "WRITE_DA_C9",
+      "CA D/A כתב":   "WRITE_DA_CA",
+      "0אתחל מונה":   "INIT_COUNTER_0",
+      "1אתחל מונה":   "INIT_COUNTER_1",
+      "2אתחל מונה":   "INIT_COUNTER_2",
+      "3אתחל מונה":   "INIT_COUNTER_3",
+      "0קרא מונים":   "READ_COUNTERS_0",
+      "1קרא מונים":   "READ_COUNTERS_1",
+      "RESET OUTP":   "RESET_OUTPUTS",
+      "WDT הפסק":     "STOP_WDT",
+      "אפס תקלות":    "RESET_FAULTS",
+      "שלח תקלות":    "SEND_FAULTS",
+      "שלח נעלמות":   "SEND_DISAPPEARED"
+    }
+  }
+}

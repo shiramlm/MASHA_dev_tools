@@ -1,0 +1,17 @@
+﻿TestNumber,Pos,StepActive,StepName,DllPath,ClassName,FunctionName,FullFunctionName,StepType,StepPhase,Condition,SubTestNum,DiagnosticRemarkActive,DiagnosticRemark,AddCaption2Report,ManualFailureAction,FailureMessage,UpdateDate
+125,1,1,idr: A Init,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SystemFunctions,idr,"idr(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,Init,0,63,Step failed.,2026-03-29 09:24:21
+125,2,1,CON: SR:J1-40,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.MatrixFunctions,CON,CON(System.String),0,NULL,NULL,0,True,SDLC,0,63,Step failed.,2026-03-29 09:24:21
+125,3,1,CON: SR:J1-47,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.MatrixFunctions,CON,CON(System.String),0,NULL,NULL,0,True,SDLC,0,63,Step failed.,2026-03-29 09:24:21
+125,4,1,INIT_SDLC: thermal,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SerialFunctions,INIT_SDLC,INIT_SDLC(),0,NULL,NULL,0,True,SDLC,0,63,Step failed.,2026-03-29 09:24:21
+125,5,1,Wait,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,Wait,"Wait(Double, System.String, Byte, TestExecutive.SystemSteps+ProgessTypes, TestExecutive.SystemSteps+CountTypes, Byte)",0,NULL,NULL,0,False,,0,63,Step failed.,2026-03-29 09:24:21
+125,6,1,FLIR_TX_RX: $3290,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SerialFunctions,FLIR_TX_RX,FLIR_TX_RX(),0,NULL,NULL,0,True,SDLC,0,63,Step failed.,2026-03-29 09:24:21
+125,7,1,INIT_GAL: CHAN-A YAHAB SLAVE,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.GalFunctions,INIT_GAL,INIT_GAL(),0,NULL,NULL,0,True,SDLC,0,63,Step failed.,2026-03-29 09:24:21
+125,8,1,YAHAB Read $3057E: SDLC,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.YahabFunctions,TST_YAHAB,"TST_YAHAB(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,SDLC,0,63,Step failed.,2026-03-29 09:24:21
+125,9,1,INIT_SDLC: thermal,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SerialFunctions,INIT_SDLC,INIT_SDLC(),0,NULL,NULL,0,True,SDLC,0,63,Step failed.,2026-03-29 09:24:21
+125,10,1,Wait,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,Wait,"Wait(Double, System.String, Byte, TestExecutive.SystemSteps+ProgessTypes, TestExecutive.SystemSteps+CountTypes, Byte)",0,NULL,NULL,0,False,,0,63,Step failed.,2026-03-29 09:24:21
+125,11,1,FLIR_TX_RX: $32FF,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SerialFunctions,FLIR_TX_RX,FLIR_TX_RX(),0,NULL,NULL,0,True,SDLC,0,63,Step failed.,2026-03-29 09:24:21
+125,12,1,INIT_GAL: CHAN-A YAHAB SLAVE,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.GalFunctions,INIT_GAL,INIT_GAL(),0,NULL,NULL,0,True,SDLC,0,63,Step failed.,2026-03-29 09:24:21
+125,13,1,YAHAB Read $3057E: SDLC,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.YahabFunctions,TST_YAHAB,"TST_YAHAB(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,SDLC,0,63,Step failed.,2026-03-29 09:24:21
+125,14,1,DISCON: SR:J1-40,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.MatrixFunctions,DISCON,DISCON(System.String),0,NULL,NULL,0,True,SDLC,0,63,Step failed.,2026-03-29 09:24:21
+125,15,1,DISCON: SR:J1-47,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.MatrixFunctions,DISCON,DISCON(System.String),0,NULL,NULL,0,True,SDLC,0,63,Step failed.,2026-03-29 09:24:21
+125,16,1,InfoMessage: Standard result display,\SystemSteps\SystemSteps.dll,TestExecutive.MessagesBoxes,InfoMessage,"InfoMessage(System.String, System.String, System.String, System.String, Double, Int32, System.String, Double, Int32, System.String, System.String, Double, Int32, Int32, Int32, Byte, Int32, Int32, Int32, System.String, System.String, Int32, Int32, Int32, Int32, Double)",0,NULL,NULL,0,True,Standard result display,0,63,Step failed.,2026-03-29 09:24:21

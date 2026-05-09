@@ -1,0 +1,2 @@
+TestNumber,Pos,StepActive,StepName,DllPath,ClassName,FunctionName,FullFunctionName,StepType,StepPhase,Condition,SubTestNum,DiagnosticRemarkActive,DiagnosticRemark,AddCaption2Report,ManualFailureAction,FailureMessage,UpdateDate
+18,1,1,RESET,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SystemFunctions,RESET,RESET(System.String),0,NULL,NULL,0,True,RESET,0,63,Step failed.,2026-03-30 02:27:22

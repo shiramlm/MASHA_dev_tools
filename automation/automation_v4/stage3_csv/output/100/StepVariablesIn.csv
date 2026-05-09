@@ -1,0 +1,86 @@
+TestNumber,StepPos,InputPos,Name,DisplayName,VarValue,VarTypeName,GlobalVarId,LocalVarId,LocalVarPos,VarUnit,VarPrecision,UpdateDate
+100,1,0,label,label,Exit voltage,String,,,,,2,2026-03-28 00:00:00
+100,1,1,param2,param2,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,1,2,param3,param3,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,1,3,param4,param4,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,2,0,label,label,A :Init,String,,,,,2,2026-03-28 00:00:00
+100,2,1,param2,param2,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,2,2,param3,param3,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,2,3,param4,param4,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,3,0,label,label,Exit voltage,String,,,,,2,2026-03-28 00:00:00
+100,3,1,param2,param2,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,3,2,param3,param3,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,3,3,param4,param4,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,4,0,label,label,A :Init,String,,,,,2,2026-03-28 00:00:00
+100,4,1,param2,param2,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,4,2,param3,param3,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,4,3,param4,param4,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,5,0,command,command,$00C4,String,,,,,2,2026-03-28 00:00:00
+100,5,1,address,address,$1196,String,,,,,2,2026-03-28 00:00:00
+100,5,2,value,value,$00FF,String,,,,,2,2026-03-28 00:00:00
+100,5,3,direction,direction,-,String,,,,,2,2026-03-28 00:00:00
+100,6,0,intervalSec,intervalSec,0.2,Double,,,,,2,2026-03-28 00:00:00
+100,6,1,caption,caption,,String,,,,,2,2026-03-28 00:00:00
+100,6,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-28 00:00:00
+100,6,3,progessType,progessType,0,Int32,,,,,2,2026-03-28 00:00:00
+100,6,4,countType,countType,0,Int32,,,,,2,2026-03-28 00:00:00
+100,6,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-28 00:00:00
+100,7,0,command,command,$00C5,String,,,,,2,2026-03-28 00:00:00
+100,7,1,address,address,$1196,String,,,,,2,2026-03-28 00:00:00
+100,7,2,value,value,$0047,String,,,,,2,2026-03-28 00:00:00
+100,7,3,direction,direction,-,String,,,,,2,2026-03-28 00:00:00
+100,8,0,command,command,$00C4,String,,,,,2,2026-03-28 00:00:00
+100,8,1,address,address,$1196,String,,,,,2,2026-03-28 00:00:00
+100,8,2,value,value,$00FF,String,,,,,2,2026-03-28 00:00:00
+100,8,3,direction,direction,-,String,,,,,2,2026-03-28 00:00:00
+100,9,0,intervalSec,intervalSec,0.2,Double,,,,,2,2026-03-28 00:00:00
+100,9,1,caption,caption,,String,,,,,2,2026-03-28 00:00:00
+100,9,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-28 00:00:00
+100,9,3,progessType,progessType,0,Int32,,,,,2,2026-03-28 00:00:00
+100,9,4,countType,countType,0,Int32,,,,,2,2026-03-28 00:00:00
+100,9,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-28 00:00:00
+100,10,0,command,command,$00C5,String,,,,,2,2026-03-28 00:00:00
+100,10,1,address,address,$1196,String,,,,,2,2026-03-28 00:00:00
+100,10,2,value,value,$0000,String,,,,,2,2026-03-28 00:00:00
+100,10,3,direction,direction,-,String,,,,,2,2026-03-28 00:00:00
+100,11,0,command,command,$00D5,String,,,,,2,2026-03-28 00:00:00
+100,11,1,address,address,$1980,String,,,,,2,2026-03-28 00:00:00
+100,11,2,value,value,$0100,String,,,,,2,2026-03-28 00:00:00
+100,11,3,direction,direction,-,String,,,,,2,2026-03-28 00:00:00
+100,12,0,intervalSec,intervalSec,1,Double,,,,,2,2026-03-28 00:00:00
+100,12,1,caption,caption,,String,,,,,2,2026-03-28 00:00:00
+100,12,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-28 00:00:00
+100,12,3,progessType,progessType,0,Int32,,,,,2,2026-03-28 00:00:00
+100,12,4,countType,countType,0,Int32,,,,,2,2026-03-28 00:00:00
+100,12,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-28 00:00:00
+100,13,0,command,command,$00D5,String,,,,,2,2026-03-28 00:00:00
+100,13,1,address,address,$1980,String,,,,,2,2026-03-28 00:00:00
+100,13,2,value,value,0,String,,,,,2,2026-03-28 00:00:00
+100,13,3,direction,direction,-,String,,,,,2,2026-03-28 00:00:00
+100,14,0,intervalSec,intervalSec,25,Double,,,,,2,2026-03-28 00:00:00
+100,14,1,caption,caption,,String,,,,,2,2026-03-28 00:00:00
+100,14,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-28 00:00:00
+100,14,3,progessType,progessType,0,Int32,,,,,2,2026-03-28 00:00:00
+100,14,4,countType,countType,0,Int32,,,,,2,2026-03-28 00:00:00
+100,14,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-28 00:00:00
+100,15,0,command,command,$00C4,String,,,,,2,2026-03-28 00:00:00
+100,15,1,address,address,$1196,String,,,,,2,2026-03-28 00:00:00
+100,15,2,value,value,$00F0,String,,,,,2,2026-03-28 00:00:00
+100,15,3,direction,direction,-,String,,,,,2,2026-03-28 00:00:00
+100,16,0,label,label,Exit voltage,String,,,,,2,2026-03-28 00:00:00
+100,16,1,param2,param2,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,16,2,param3,param3,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,16,3,param4,param4,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,17,0,label,label,A :Init,String,,,,,2,2026-03-28 00:00:00
+100,17,1,param2,param2,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,17,2,param3,param3,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,17,3,param4,param4,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,18,0,label,label,Exit voltage,String,,,,,2,2026-03-28 00:00:00
+100,18,1,param2,param2,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,18,2,param3,param3,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,18,3,param4,param4,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,19,0,label,label,A :Init,String,,,,,2,2026-03-28 00:00:00
+100,19,1,param2,param2,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,19,2,param3,param3,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,19,3,param4,param4,EMPTY,String,,,,,2,2026-03-28 00:00:00
+100,20,0,text,text,Standard results display,String,,,,,2,2026-03-28 00:00:00

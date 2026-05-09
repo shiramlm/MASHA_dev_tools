@@ -1,0 +1,52 @@
+TestNumber,Pos,StepActive,StepName,DllPath,ClassName,FunctionName,FullFunctionName,StepType,StepPhase,Condition,SubTestNum,DiagnosticRemarkActive,DiagnosticRemark,AddCaption2Report,ManualFailureAction,FailureMessage,UpdateDate
+106,1,1,Set RG = 0,\SystemSteps\SystemSteps.dll,TestExecutive.Math,SetValue,"SetValue(System.String, Double ByRef)",0,NULL,NULL,0,True,,0,63,Step failed.,2026-03-29 00:00:00
+106,2,1,Set RG-RESULT = 0,\SystemSteps\SystemSteps.dll,TestExecutive.Math,SetValue,"SetValue(System.String, Double ByRef)",0,NULL,NULL,0,True,,0,63,Step failed.,2026-03-29 00:00:00
+106,3,1,Set COUNT = 0,\SystemSteps\SystemSteps.dll,TestExecutive.Math,SetValue,"SetValue(System.String, Double ByRef)",0,NULL,NULL,0,True,,0,63,Step failed.,2026-03-29 00:00:00
+106,4,1,CON_MAT: J3-44 to J4-16,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.MatrixFunctions,CON_MAT,"CON_MAT(System.String, System.String, System.String)",0,NULL,NULL,0,True,,0,63,Step failed.,2026-03-29 00:00:00
+106,5,1,DMM_READ: D/A zero baseline,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.DmmFunctions,DMM_READ,DMM_READ(),0,NULL,NULL,1,True,,1,63,Step failed.,2026-03-29 00:00:00
+106,6,1,DISCON_MAT: J3-44 to J4-16,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.MatrixFunctions,DISCON_MAT,"DISCON_MAT(System.String, System.String, System.String)",0,NULL,NULL,0,True,,0,63,Step failed.,2026-03-29 00:00:00
+106,7,1,Mul: RG-RESULT = RG-RESULT * -15,\SystemSteps\SystemSteps.dll,TestExecutive.Math,Mul,"Mul(Double, Double, Double ByRef)",0,NULL,NULL,0,True,,0,63,Step failed.,2026-03-29 00:00:00
+106,8,1,Add: RG = RG-RESULT + RG,\SystemSteps\SystemSteps.dll,TestExecutive.Math,Add,"Add(Double, Double, Double ByRef)",0,NULL,NULL,0,True,,0,63,Step failed.,2026-03-29 00:00:00
+106,9,1,YAHAB Write $1194: Write to EL,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.YahabFunctions,TST_YAHAB,"TST_YAHAB(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,Write to EL,0,63,Step failed.,2026-03-29 00:00:00
+106,10,1,YAHAB Read $4058: Read A/D S6 MEASURED,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.YahabFunctions,TST_YAHAB,"TST_YAHAB(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,11,1,Wait 0.2s,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,Wait,"Wait(Double, System.String, Byte, TestExecutive.SystemSteps+ProgessTypes, TestExecutive.SystemSteps+CountTypes, Byte)",0,NULL,NULL,0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,12,1,YAHAB Read $4058: Re-read A/D S6 MEASURED,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.YahabFunctions,TST_YAHAB,"TST_YAHAB(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,13,1,GetValue: MEASURED in range -3 to +3V,\SystemSteps\SystemSteps.dll,TestExecutive.Math,GetValue,"GetValue(Double ByRef)",0,NULL,NULL,0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,14,1,If: MEASURED in range exit,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,If,If(),14,NULL,"Locals.3>=-3 AND Locals.3<=3",0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,15,1,GoTo L106-3: already zeroed,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,GoTo,GoTo(),3,NULL,NULL,50,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,16,1,EndIf,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,EndIf,EndIf(),6,NULL,NULL,0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,17,1,GetValue: MEASURED sign check 0 to 10,\SystemSteps\SystemSteps.dll,TestExecutive.Math,GetValue,"GetValue(Double ByRef)",0,NULL,NULL,0,True,What is the sign?,0,63,Step failed.,2026-03-29 00:00:00
+106,18,1,If: MEASURED positive - subtract branch,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,If,If(),14,NULL,"Locals.3>=0 AND Locals.3<=10",0,True,What is the sign?,0,63,Step failed.,2026-03-29 00:00:00
+106,19,1,GoTo L106-1: subtract loop,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,GoTo,GoTo(),3,NULL,NULL,22,True,What is the sign?,0,63,Step failed.,2026-03-29 00:00:00
+106,20,1,EndIf,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,EndIf,EndIf(),6,NULL,NULL,0,True,What is the sign?,0,63,Step failed.,2026-03-29 00:00:00
+106,21,1,GoTo L106-2: add loop,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,GoTo,GoTo(),3,NULL,NULL,36,True,What is the sign?,0,63,Step failed.,2026-03-29 00:00:00
+106,22,1,Add: COUNT = COUNT + 1,\SystemSteps\SystemSteps.dll,TestExecutive.Math,Add,"Add(Double, Double, Double ByRef)",0,NULL,NULL,0,True,SUBTRACT LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,23,1,GetValue: COUNT timeout check,\SystemSteps\SystemSteps.dll,TestExecutive.Math,GetValue,"GetValue(Double ByRef)",0,NULL,NULL,0,True,SUBTRACT LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,24,1,If: COUNT == 100 timeout,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,If,If(),14,NULL,"Locals.2==100",0,True,SUBTRACT LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,25,1,GoTo L106-3: exit on timeout,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,GoTo,GoTo(),3,NULL,NULL,50,True,SUBTRACT LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,26,1,EndIf,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,EndIf,EndIf(),6,NULL,NULL,0,True,SUBTRACT LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,27,1,Sub: RG = RG - 0.1,\SystemSteps\SystemSteps.dll,TestExecutive.Math,Sub,"Sub(Double, Double, Double ByRef)",0,NULL,NULL,0,True,SUBTRACT LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,28,1,YAHAB Write $3CFEF: Write D/A RG,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.YahabFunctions,TST_YAHAB,"TST_YAHAB(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,SUBTRACT LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,29,1,Wait 0.5s,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,Wait,"Wait(Double, System.String, Byte, TestExecutive.SystemSteps+ProgessTypes, TestExecutive.SystemSteps+CountTypes, Byte)",0,NULL,NULL,0,True,SUBTRACT LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,30,1,YAHAB Read $4058: Read A/D S6 MEASURED,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.YahabFunctions,TST_YAHAB,"TST_YAHAB(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,31,1,GetValue: MEASURED in range 0 to 3V,\SystemSteps\SystemSteps.dll,TestExecutive.Math,GetValue,"GetValue(Double ByRef)",0,NULL,NULL,0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,32,1,If: MEASURED in range exit subtract loop,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,If,If(),14,NULL,"Locals.3>=0 AND Locals.3<=3",0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,33,1,GoTo L106-3: subtract converged,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,GoTo,GoTo(),3,NULL,NULL,50,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,34,1,EndIf,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,EndIf,EndIf(),6,NULL,NULL,0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,35,1,GoTo L106-1: loop back subtract,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,GoTo,GoTo(),3,NULL,NULL,22,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,36,1,Add: COUNT = COUNT + 1,\SystemSteps\SystemSteps.dll,TestExecutive.Math,Add,"Add(Double, Double, Double ByRef)",0,NULL,NULL,0,True,ADD LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,37,1,GetValue: COUNT timeout check,\SystemSteps\SystemSteps.dll,TestExecutive.Math,GetValue,"GetValue(Double ByRef)",0,NULL,NULL,0,True,ADD LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,38,1,If: COUNT == 100 timeout,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,If,If(),14,NULL,"Locals.2==100",0,True,ADD LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,39,1,GoTo L106-3: exit on timeout,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,GoTo,GoTo(),3,NULL,NULL,50,True,ADD LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,40,1,EndIf,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,EndIf,EndIf(),6,NULL,NULL,0,True,ADD LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,41,1,Add: RG = RG + 0.1,\SystemSteps\SystemSteps.dll,TestExecutive.Math,Add,"Add(Double, Double, Double ByRef)",0,NULL,NULL,0,True,ADD LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,42,1,YAHAB Write $3CFEF: Write D/A RG,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.YahabFunctions,TST_YAHAB,"TST_YAHAB(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,ADD LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,43,1,Wait 0.5s,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,Wait,"Wait(Double, System.String, Byte, TestExecutive.SystemSteps+ProgessTypes, TestExecutive.SystemSteps+CountTypes, Byte)",0,NULL,NULL,0,True,ADD LOOP,0,63,Step failed.,2026-03-29 00:00:00
+106,44,1,YAHAB Read $4058: Read A/D S6 MEASURED,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.YahabFunctions,TST_YAHAB,"TST_YAHAB(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,45,1,GetValue: MEASURED in range 0 to 3V,\SystemSteps\SystemSteps.dll,TestExecutive.Math,GetValue,"GetValue(Double ByRef)",0,NULL,NULL,0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,46,1,If: MEASURED in range exit add loop,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,If,If(),14,NULL,"Locals.3>=0 AND Locals.3<=3",0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,47,1,GoTo L106-3: add converged,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,GoTo,GoTo(),3,NULL,NULL,50,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,48,1,EndIf,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,EndIf,EndIf(),6,NULL,NULL,0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,49,1,GoTo L106-2: loop back add,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,GoTo,GoTo(),3,NULL,NULL,36,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00
+106,50,1,YAHAB Write $1194: Final config write,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.YahabFunctions,TST_YAHAB,"TST_YAHAB(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,Write to EL,0,63,Step failed.,2026-03-29 00:00:00
+106,51,1,YAHAB Read $4098: Final A/D read MEASURED,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.YahabFunctions,TST_YAHAB,"TST_YAHAB(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,Read A/D S6,0,63,Step failed.,2026-03-29 00:00:00

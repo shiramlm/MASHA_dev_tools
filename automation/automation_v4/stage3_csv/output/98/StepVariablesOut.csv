@@ -1,0 +1,28 @@
+TestNumber,StepPos,OutputPos,Name,DisplayName,VarTypeName,VarMins,VarMaxs,VarComparisonTypes,MinPhrase,MaxPhrase,MinPhraseCompilationFileName,MaxPhraseCompilationFileName,VarMinsCriteriaVars,VarMaxsCriteriaVars,Record,CompactReport,StatusReport,VarVisible,VarPrecision,VariableBase,IsReturnValue,RecordOnFailure,ArgOutVarId,LoopCondition,VarDescription,VarUnit,GlobalVarId,LocalVarId,LocalVarPos,UpdateDate
+98,5,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-28 00:00:00
+98,5,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,5,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,6,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-28 00:00:00
+98,6,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,6,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,7,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-28 00:00:00
+98,7,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,7,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,11,0,<-- RetVal,AZ POS ERR OUT,Double,-0.1,0.1,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,,0,2026-03-28 00:00:00
+98,20,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-28 00:00:00
+98,20,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,20,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,21,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-28 00:00:00
+98,21,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,21,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,23,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-28 00:00:00
+98,23,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,23,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,24,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-28 00:00:00
+98,24,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,24,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,36,0,<-- RetVal,Resolver positive,Double,5,7,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,,,2026-03-28 00:00:00
+98,43,0,<-- RetVal,Resolver negative,Double,-7,-5,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,,,2026-03-28 00:00:00
+98,45,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-28 00:00:00
+98,45,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00
+98,45,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-28 00:00:00

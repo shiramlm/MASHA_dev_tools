@@ -1,0 +1,46 @@
+TestNumber,StepPos,InputPos,Name,DisplayName,VarValue,VarTypeName,GlobalVarId,LocalVarId,LocalVarPos,VarUnit,VarPrecision,UpdateDate
+52,1,0,mode,mode,VDC,String,,,,,2,2026-03-30 19:00:00
+52,1,1,range,range,AUTO-DMM,String,,,,,2,2026-03-30 19:00:00
+52,1,2,resolution,resolution,AUTO-DMM,String,,,,,2,2026-03-30 19:00:00
+52,2,0,channel,channel,for MUXT_2,String,,,,,2,2026-03-30 19:00:00
+52,2,1,voltage,voltage,0V,String,,,,,2,2026-03-30 19:00:00
+52,3,0,mux1,mux1,MUXT-2 INP,String,,,,,2,2026-03-30 19:00:00
+52,3,1,mux2,mux2,EMPTY,String,,,,,2,2026-03-30 19:00:00
+52,4,0,command,command,$00C5,String,,,,,2,2026-03-30 19:00:00
+52,4,1,address,address,$1194,String,,,,,2,2026-03-30 19:00:00
+52,4,2,value,value,$8000,String,,,,,2,2026-03-30 19:00:00
+52,4,3,direction,direction,-,String,,,,,2,2026-03-30 19:00:00
+52,5,0,channel,channel,J9-25,String,,,,,2,2026-03-30 19:00:00
+52,5,1,voltage,voltage,0V,String,,,,,2,2026-03-30 19:00:00
+52,6,0,channel,channel,J9-26,String,,,,,2,2026-03-30 19:00:00
+52,6,1,voltage,voltage,0V,String,,,,,2,2026-03-30 19:00:00
+52,7,0,command,command,$00C7,String,,,,,2,2026-03-30 19:00:00
+52,7,1,address,address,$13FBF,String,,,,,2,2026-03-30 19:00:00
+52,7,2,value,value,0V,String,,,,,2,2026-03-30 19:00:00
+52,7,3,direction,direction,-,String,,,,,2,2026-03-30 19:00:00
+52,8,0,command,command,$00C7,String,,,,,2,2026-03-30 19:00:00
+52,8,1,address,address,$2CFEF,String,,,,,2,2026-03-30 19:00:00
+52,8,2,value,value,0,String,,,,,2,2026-03-30 19:00:00
+52,8,3,direction,direction,-,String,,,,,2,2026-03-30 19:00:00
+52,9,0,command,command,$00C5,String,,,,,2,2026-03-30 19:00:00
+52,9,1,address,address,$1194,String,,,,,2,2026-03-30 19:00:00
+52,9,2,value,value,$0000,String,,,,,2,2026-03-30 19:00:00
+52,9,3,direction,direction,-,String,,,,,2,2026-03-30 19:00:00
+52,10,0,intervalSec,intervalSec,2,Double,,,,,2,2026-03-30 19:00:00
+52,10,1,caption,caption,,String,,,,,2,2026-03-30 19:00:00
+52,10,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-30 19:00:00
+52,10,3,progessType,progessType,0,Int32,,,,,2,2026-03-30 19:00:00
+52,10,4,countType,countType,0,Int32,,,,,2,2026-03-30 19:00:00
+52,10,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-30 19:00:00
+52,11,0,device,device,DMM-1,String,,,,,2,2026-03-30 19:00:00
+52,11,1,pin1,pin1,J7-11,String,,,,,2,2026-03-30 19:00:00
+52,11,2,pin2,pin2,J4-28,String,,,,,2,2026-03-30 19:00:00
+52,12,0,intervalSec,intervalSec,0.5,Double,,,,,2,2026-03-30 19:00:00
+52,12,1,caption,caption,,String,,,,,2,2026-03-30 19:00:00
+52,12,2,showProgressBar,showProgressBar,0,Byte,,,,,2,2026-03-30 19:00:00
+52,12,3,progessType,progessType,0,Int32,,,,,2,2026-03-30 19:00:00
+52,12,4,countType,countType,0,Int32,,,,,2,2026-03-30 19:00:00
+52,12,5,showElapsedTime,showElapsedTime,0,Byte,,,,,2,2026-03-30 19:00:00
+52,14,0,device,device,DMM-1,String,,,,,2,2026-03-30 19:00:00
+52,14,1,pin1,pin1,J7-11,String,,,,,2,2026-03-30 19:00:00
+52,14,2,pin2,pin2,J4-28,String,,,,,2,2026-03-30 19:00:00

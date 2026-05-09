@@ -1,0 +1,211 @@
+TestNumber,StepPos,InputPos,Name,DisplayName,VarValue,VarTypeName,GlobalVarId,LocalVarId,LocalVarPos,VarUnit,VarPrecision,UpdateDate
+131,1,0,mode,mode,RESET NO.4,String,,,,,2,2026-03-31 00:00:00
+131,2,0,device,device,+5V(PS-02),String,,,,,2,2026-03-31 00:00:00
+131,3,0,formCaption,formCaption,UUT switch OFF,String,,,,,2,2026-03-31 00:00:00
+131,3,1,message,message,Move UUT power switch to OFF (upper position),String,,,,,2,2026-03-31 00:00:00
+131,3,2,Img,Img,,String,,,,,2,2026-03-31 00:00:00
+131,3,3,font,font,Tahoma,String,,,,,2,2026-03-31 00:00:00
+131,3,4,fontSize,fontSize,16,Double,,,,,2,2026-03-31 00:00:00
+131,3,5,okBtnText,okBtnText,1,Int32,,,,,2,2026-03-31 00:00:00
+131,3,6,btn2,btn2,,String,,,,,2,2026-03-31 00:00:00
+131,3,7,btn2Font,btn2Font,0,Double,,,,,2,2026-03-31 00:00:00
+131,3,8,btn2Text,btn2Text,0,Int32,,,,,2,2026-03-31 00:00:00
+131,3,9,btn3,btn3,,String,,,,,2,2026-03-31 00:00:00
+131,3,10,btn4,btn4,,String,,,,,2,2026-03-31 00:00:00
+131,3,11,btn4Font,btn4Font,0,Double,,,,,2,2026-03-31 00:00:00
+131,3,12,BackColor,BackColor,0,Int32,,,,,2,2026-03-31 00:00:00
+131,3,13,FontColor,FontColor,0,Int32,,,,,2,2026-03-31 00:00:00
+131,3,14,Alignment,Alignment,0,Int32,,,,,2,2026-03-31 00:00:00
+131,3,15,MessageFontBold,MessageFontBold,1,Byte,,,,,2,2026-03-31 00:00:00
+131,3,16,FormWidth,FormWidth,0,Int32,,,,,2,2026-03-31 00:00:00
+131,3,17,FormHeight,FormHeight,0,Int32,,,,,2,2026-03-31 00:00:00
+131,3,18,MessageFontSize,MessageFontSize,0,Int32,,,,,2,2026-03-31 00:00:00
+131,3,19,Image1Path,Image1Path,,String,,,,,2,2026-03-31 00:00:00
+131,3,20,Image2Path,Image2Path,,String,,,,,2,2026-03-31 00:00:00
+131,3,21,Image1Width,Image1Width,0,Int32,,,,,2,2026-03-31 00:00:00
+131,3,22,Image1Height,Image1Height,0,Int32,,,,,2,2026-03-31 00:00:00
+131,3,23,Image2Width,Image2Width,0,Int32,,,,,2,2026-03-31 00:00:00
+131,3,24,Image2Height,Image2Height,0,Int32,,,,,2,2026-03-31 00:00:00
+131,3,25,Timer,Timer,0,Double,,,,,2,2026-03-31 00:00:00
+131,4,0,formCaption,formCaption,Burn ~110s,String,,,,,2,2026-03-31 00:00:00
+131,4,1,message,message,"After pressing key, firmware burn will take ~110 seconds",String,,,,,2,2026-03-31 00:00:00
+131,4,2,Img,Img,,String,,,,,2,2026-03-31 00:00:00
+131,4,3,font,font,Tahoma,String,,,,,2,2026-03-31 00:00:00
+131,4,4,fontSize,fontSize,16,Double,,,,,2,2026-03-31 00:00:00
+131,4,5,okBtnText,okBtnText,1,Int32,,,,,2,2026-03-31 00:00:00
+131,4,6,btn2,btn2,,String,,,,,2,2026-03-31 00:00:00
+131,4,7,btn2Font,btn2Font,0,Double,,,,,2,2026-03-31 00:00:00
+131,4,8,btn2Text,btn2Text,0,Int32,,,,,2,2026-03-31 00:00:00
+131,4,9,btn3,btn3,,String,,,,,2,2026-03-31 00:00:00
+131,4,10,btn4,btn4,,String,,,,,2,2026-03-31 00:00:00
+131,4,11,btn4Font,btn4Font,0,Double,,,,,2,2026-03-31 00:00:00
+131,4,12,BackColor,BackColor,0,Int32,,,,,2,2026-03-31 00:00:00
+131,4,13,FontColor,FontColor,0,Int32,,,,,2,2026-03-31 00:00:00
+131,4,14,Alignment,Alignment,0,Int32,,,,,2,2026-03-31 00:00:00
+131,4,15,MessageFontBold,MessageFontBold,1,Byte,,,,,2,2026-03-31 00:00:00
+131,4,16,FormWidth,FormWidth,0,Int32,,,,,2,2026-03-31 00:00:00
+131,4,17,FormHeight,FormHeight,0,Int32,,,,,2,2026-03-31 00:00:00
+131,4,18,MessageFontSize,MessageFontSize,0,Int32,,,,,2,2026-03-31 00:00:00
+131,4,19,Image1Path,Image1Path,,String,,,,,2,2026-03-31 00:00:00
+131,4,20,Image2Path,Image2Path,,String,,,,,2,2026-03-31 00:00:00
+131,4,21,Image1Width,Image1Width,0,Int32,,,,,2,2026-03-31 00:00:00
+131,4,22,Image1Height,Image1Height,0,Int32,,,,,2,2026-03-31 00:00:00
+131,4,23,Image2Width,Image2Width,0,Int32,,,,,2,2026-03-31 00:00:00
+131,4,24,Image2Height,Image2Height,0,Int32,,,,,2,2026-03-31 00:00:00
+131,4,25,Timer,Timer,0,Double,,,,,2,2026-03-31 00:00:00
+131,5,0,device,device,J7-21,String,,,,,2,2026-03-31 00:00:00
+131,6,0,device,device,J7-33,String,,,,,2,2026-03-31 00:00:00
+131,7,0,device,device,J7-47,String,,,,,2,2026-03-31 00:00:00
+131,8,0,voltage,voltage,24V,String,,,,,2,2026-03-31 00:00:00
+131,8,1,connection,connection,V-4Hi/4Lo,String,,,,,2,2026-03-31 00:00:00
+131,8,2,reference,reference,V/GND,String,,,,,2,2026-03-31 00:00:00
+131,8,3,currentLimit,currentLimit,4A,String,,,,,2,2026-03-31 00:00:00
+131,9,0,param1,param1,elomanak,String,,,,,2,2026-03-31 00:00:00
+131,9,1,param2,param2,0,String,,,,,2,2026-03-31 00:00:00
+131,9,2,param3,param3,0,String,,,,,2,2026-03-31 00:00:00
+131,9,3,param4,param4,0,String,,,,,2,2026-03-31 00:00:00
+131,10,0,formCaption,formCaption,UUT switch ON,String,,,,,2,2026-03-31 00:00:00
+131,10,1,message,message,Move UUT power switch to ON (lower position),String,,,,,2,2026-03-31 00:00:00
+131,10,2,Img,Img,,String,,,,,2,2026-03-31 00:00:00
+131,10,3,font,font,Tahoma,String,,,,,2,2026-03-31 00:00:00
+131,10,4,fontSize,fontSize,16,Double,,,,,2,2026-03-31 00:00:00
+131,10,5,okBtnText,okBtnText,1,Int32,,,,,2,2026-03-31 00:00:00
+131,10,6,btn2,btn2,,String,,,,,2,2026-03-31 00:00:00
+131,10,7,btn2Font,btn2Font,0,Double,,,,,2,2026-03-31 00:00:00
+131,10,8,btn2Text,btn2Text,0,Int32,,,,,2,2026-03-31 00:00:00
+131,10,9,btn3,btn3,,String,,,,,2,2026-03-31 00:00:00
+131,10,10,btn4,btn4,,String,,,,,2,2026-03-31 00:00:00
+131,10,11,btn4Font,btn4Font,0,Double,,,,,2,2026-03-31 00:00:00
+131,10,12,BackColor,BackColor,0,Int32,,,,,2,2026-03-31 00:00:00
+131,10,13,FontColor,FontColor,0,Int32,,,,,2,2026-03-31 00:00:00
+131,10,14,Alignment,Alignment,0,Int32,,,,,2,2026-03-31 00:00:00
+131,10,15,MessageFontBold,MessageFontBold,1,Byte,,,,,2,2026-03-31 00:00:00
+131,10,16,FormWidth,FormWidth,0,Int32,,,,,2,2026-03-31 00:00:00
+131,10,17,FormHeight,FormHeight,0,Int32,,,,,2,2026-03-31 00:00:00
+131,10,18,MessageFontSize,MessageFontSize,0,Int32,,,,,2,2026-03-31 00:00:00
+131,10,19,Image1Path,Image1Path,,String,,,,,2,2026-03-31 00:00:00
+131,10,20,Image2Path,Image2Path,,String,,,,,2,2026-03-31 00:00:00
+131,10,21,Image1Width,Image1Width,0,Int32,,,,,2,2026-03-31 00:00:00
+131,10,22,Image1Height,Image1Height,0,Int32,,,,,2,2026-03-31 00:00:00
+131,10,23,Image2Width,Image2Width,0,Int32,,,,,2,2026-03-31 00:00:00
+131,10,24,Image2Height,Image2Height,0,Int32,,,,,2,2026-03-31 00:00:00
+131,10,25,Timer,Timer,0,Double,,,,,2,2026-03-31 00:00:00
+131,12,0,mode,mode,RESET NO.4,String,,,,,2,2026-03-31 00:00:00
+131,13,0,device,device,+5V(PS-02),String,,,,,2,2026-03-31 00:00:00
+131,14,0,label,label,Exit from Voltage,String,,,,,2,2026-03-31 00:00:00
+131,14,1,param2,param2,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,14,2,param3,param3,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,14,3,param4,param4,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,15,0,label,label,A: Init,String,,,,,2,2026-03-31 00:00:00
+131,15,1,param2,param2,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,15,2,param3,param3,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,15,3,param4,param4,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,16,0,label,label,B: Init,String,,,,,2,2026-03-31 00:00:00
+131,16,1,param2,param2,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,16,2,param3,param3,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,16,3,param4,param4,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,17,0,mode,mode,RESET NO.4,String,,,,,2,2026-03-31 00:00:00
+131,18,0,device,device,+5V(PS-02),String,,,,,2,2026-03-31 00:00:00
+131,19,0,formCaption,formCaption,UUT switch OFF,String,,,,,2,2026-03-31 00:00:00
+131,19,1,message,message,Move UUT power switch to OFF (upper position),String,,,,,2,2026-03-31 00:00:00
+131,19,2,Img,Img,,String,,,,,2,2026-03-31 00:00:00
+131,19,3,font,font,Tahoma,String,,,,,2,2026-03-31 00:00:00
+131,19,4,fontSize,fontSize,16,Double,,,,,2,2026-03-31 00:00:00
+131,19,5,okBtnText,okBtnText,1,Int32,,,,,2,2026-03-31 00:00:00
+131,19,6,btn2,btn2,,String,,,,,2,2026-03-31 00:00:00
+131,19,7,btn2Font,btn2Font,0,Double,,,,,2,2026-03-31 00:00:00
+131,19,8,btn2Text,btn2Text,0,Int32,,,,,2,2026-03-31 00:00:00
+131,19,9,btn3,btn3,,String,,,,,2,2026-03-31 00:00:00
+131,19,10,btn4,btn4,,String,,,,,2,2026-03-31 00:00:00
+131,19,11,btn4Font,btn4Font,0,Double,,,,,2,2026-03-31 00:00:00
+131,19,12,BackColor,BackColor,0,Int32,,,,,2,2026-03-31 00:00:00
+131,19,13,FontColor,FontColor,0,Int32,,,,,2,2026-03-31 00:00:00
+131,19,14,Alignment,Alignment,0,Int32,,,,,2,2026-03-31 00:00:00
+131,19,15,MessageFontBold,MessageFontBold,1,Byte,,,,,2,2026-03-31 00:00:00
+131,19,16,FormWidth,FormWidth,0,Int32,,,,,2,2026-03-31 00:00:00
+131,19,17,FormHeight,FormHeight,0,Int32,,,,,2,2026-03-31 00:00:00
+131,19,18,MessageFontSize,MessageFontSize,0,Int32,,,,,2,2026-03-31 00:00:00
+131,19,19,Image1Path,Image1Path,,String,,,,,2,2026-03-31 00:00:00
+131,19,20,Image2Path,Image2Path,,String,,,,,2,2026-03-31 00:00:00
+131,19,21,Image1Width,Image1Width,0,Int32,,,,,2,2026-03-31 00:00:00
+131,19,22,Image1Height,Image1Height,0,Int32,,,,,2,2026-03-31 00:00:00
+131,19,23,Image2Width,Image2Width,0,Int32,,,,,2,2026-03-31 00:00:00
+131,19,24,Image2Height,Image2Height,0,Int32,,,,,2,2026-03-31 00:00:00
+131,19,25,Timer,Timer,0,Double,,,,,2,2026-03-31 00:00:00
+131,20,0,formCaption,formCaption,Burn ~270s,String,,,,,2,2026-03-31 00:00:00
+131,20,1,message,message,"After pressing key, firmware burn will take ~270 seconds",String,,,,,2,2026-03-31 00:00:00
+131,20,2,Img,Img,,String,,,,,2,2026-03-31 00:00:00
+131,20,3,font,font,Tahoma,String,,,,,2,2026-03-31 00:00:00
+131,20,4,fontSize,fontSize,16,Double,,,,,2,2026-03-31 00:00:00
+131,20,5,okBtnText,okBtnText,1,Int32,,,,,2,2026-03-31 00:00:00
+131,20,6,btn2,btn2,,String,,,,,2,2026-03-31 00:00:00
+131,20,7,btn2Font,btn2Font,0,Double,,,,,2,2026-03-31 00:00:00
+131,20,8,btn2Text,btn2Text,0,Int32,,,,,2,2026-03-31 00:00:00
+131,20,9,btn3,btn3,,String,,,,,2,2026-03-31 00:00:00
+131,20,10,btn4,btn4,,String,,,,,2,2026-03-31 00:00:00
+131,20,11,btn4Font,btn4Font,0,Double,,,,,2,2026-03-31 00:00:00
+131,20,12,BackColor,BackColor,0,Int32,,,,,2,2026-03-31 00:00:00
+131,20,13,FontColor,FontColor,0,Int32,,,,,2,2026-03-31 00:00:00
+131,20,14,Alignment,Alignment,0,Int32,,,,,2,2026-03-31 00:00:00
+131,20,15,MessageFontBold,MessageFontBold,1,Byte,,,,,2,2026-03-31 00:00:00
+131,20,16,FormWidth,FormWidth,0,Int32,,,,,2,2026-03-31 00:00:00
+131,20,17,FormHeight,FormHeight,0,Int32,,,,,2,2026-03-31 00:00:00
+131,20,18,MessageFontSize,MessageFontSize,0,Int32,,,,,2,2026-03-31 00:00:00
+131,20,19,Image1Path,Image1Path,,String,,,,,2,2026-03-31 00:00:00
+131,20,20,Image2Path,Image2Path,,String,,,,,2,2026-03-31 00:00:00
+131,20,21,Image1Width,Image1Width,0,Int32,,,,,2,2026-03-31 00:00:00
+131,20,22,Image1Height,Image1Height,0,Int32,,,,,2,2026-03-31 00:00:00
+131,20,23,Image2Width,Image2Width,0,Int32,,,,,2,2026-03-31 00:00:00
+131,20,24,Image2Height,Image2Height,0,Int32,,,,,2,2026-03-31 00:00:00
+131,20,25,Timer,Timer,0,Double,,,,,2,2026-03-31 00:00:00
+131,21,0,device,device,J7-22,String,,,,,2,2026-03-31 00:00:00
+131,22,0,device,device,J1-27,String,,,,,2,2026-03-31 00:00:00
+131,23,0,device,device,J1-28,String,,,,,2,2026-03-31 00:00:00
+131,24,0,voltage,voltage,24V,String,,,,,2,2026-03-31 00:00:00
+131,24,1,connection,connection,V-4Hi/4Lo,String,,,,,2,2026-03-31 00:00:00
+131,24,2,reference,reference,V/GND,String,,,,,2,2026-03-31 00:00:00
+131,24,3,currentLimit,currentLimit,4A,String,,,,,2,2026-03-31 00:00:00
+131,25,0,param1,param1,han_el_2,String,,,,,2,2026-03-31 00:00:00
+131,25,1,param2,param2,0,String,,,,,2,2026-03-31 00:00:00
+131,25,2,param3,param3,0,String,,,,,2,2026-03-31 00:00:00
+131,25,3,param4,param4,0,String,,,,,2,2026-03-31 00:00:00
+131,26,0,formCaption,formCaption,UUT switch ON,String,,,,,2,2026-03-31 00:00:00
+131,26,1,message,message,Move UUT power switch to ON (lower position),String,,,,,2,2026-03-31 00:00:00
+131,26,2,Img,Img,,String,,,,,2,2026-03-31 00:00:00
+131,26,3,font,font,Tahoma,String,,,,,2,2026-03-31 00:00:00
+131,26,4,fontSize,fontSize,16,Double,,,,,2,2026-03-31 00:00:00
+131,26,5,okBtnText,okBtnText,1,Int32,,,,,2,2026-03-31 00:00:00
+131,26,6,btn2,btn2,,String,,,,,2,2026-03-31 00:00:00
+131,26,7,btn2Font,btn2Font,0,Double,,,,,2,2026-03-31 00:00:00
+131,26,8,btn2Text,btn2Text,0,Int32,,,,,2,2026-03-31 00:00:00
+131,26,9,btn3,btn3,,String,,,,,2,2026-03-31 00:00:00
+131,26,10,btn4,btn4,,String,,,,,2,2026-03-31 00:00:00
+131,26,11,btn4Font,btn4Font,0,Double,,,,,2,2026-03-31 00:00:00
+131,26,12,BackColor,BackColor,0,Int32,,,,,2,2026-03-31 00:00:00
+131,26,13,FontColor,FontColor,0,Int32,,,,,2,2026-03-31 00:00:00
+131,26,14,Alignment,Alignment,0,Int32,,,,,2,2026-03-31 00:00:00
+131,26,15,MessageFontBold,MessageFontBold,1,Byte,,,,,2,2026-03-31 00:00:00
+131,26,16,FormWidth,FormWidth,0,Int32,,,,,2,2026-03-31 00:00:00
+131,26,17,FormHeight,FormHeight,0,Int32,,,,,2,2026-03-31 00:00:00
+131,26,18,MessageFontSize,MessageFontSize,0,Int32,,,,,2,2026-03-31 00:00:00
+131,26,19,Image1Path,Image1Path,,String,,,,,2,2026-03-31 00:00:00
+131,26,20,Image2Path,Image2Path,,String,,,,,2,2026-03-31 00:00:00
+131,26,21,Image1Width,Image1Width,0,Int32,,,,,2,2026-03-31 00:00:00
+131,26,22,Image1Height,Image1Height,0,Int32,,,,,2,2026-03-31 00:00:00
+131,26,23,Image2Width,Image2Width,0,Int32,,,,,2,2026-03-31 00:00:00
+131,26,24,Image2Height,Image2Height,0,Int32,,,,,2,2026-03-31 00:00:00
+131,26,25,Timer,Timer,0,Double,,,,,2,2026-03-31 00:00:00
+131,28,0,mode,mode,RESET NO.4,String,,,,,2,2026-03-31 00:00:00
+131,29,0,device,device,+5V(PS-02),String,,,,,2,2026-03-31 00:00:00
+131,30,0,label,label,Exit from Voltage,String,,,,,2,2026-03-31 00:00:00
+131,30,1,param2,param2,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,30,2,param3,param3,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,30,3,param4,param4,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,31,0,label,label,A: Init,String,,,,,2,2026-03-31 00:00:00
+131,31,1,param2,param2,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,31,2,param3,param3,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,31,3,param4,param4,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,32,0,label,label,B: Init,String,,,,,2,2026-03-31 00:00:00
+131,32,1,param2,param2,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,32,2,param3,param3,EMPTY,String,,,,,2,2026-03-31 00:00:00
+131,32,3,param4,param4,EMPTY,String,,,,,2,2026-03-31 00:00:00

@@ -1,0 +1,4 @@
+TestNumber,Name,VarType,VarValue,Pos,VarPrecision,UpdateDate
+88,OFFSET1,1,0.0,0,2,2026-03-28 00:00:00
+88,RG-RESULT,1,0.0,1,2,2026-03-28 00:00:00
+88,RESULT-END,1,0.0,2,2,2026-03-28 00:00:00

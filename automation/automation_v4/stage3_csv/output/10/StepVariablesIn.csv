@@ -1,0 +1,13 @@
+TestNumber,StepPos,InputPos,Name,DisplayName,VarValue,VarTypeName,GlobalVarId,LocalVarId,LocalVarPos,VarUnit,VarPrecision,UpdateDate
+10,3,0,mode,mode,4,String,,,,,2,2026-03-30 02:26:24
+10,4,0,device,device,+5V(PS-02),String,,,,,2,2026-03-30 02:26:24
+10,5,0,channel,channel,A,String,,,,,2,2026-03-30 02:26:24
+10,5,1,flag1,flag1,Init,String,,,,,2,2026-03-30 02:26:24
+10,5,2,flag2,flag2,EMPTY,String,,,,,2,2026-03-30 02:26:24
+10,5,3,flag3,flag3,EMPTY,String,,,,,2,2026-03-30 02:26:24
+10,5,4,flag4,flag4,EMPTY,String,,,,,2,2026-03-30 02:26:24
+10,6,0,channel,channel,B,String,,,,,2,2026-03-30 02:26:24
+10,6,1,flag1,flag1,Init,String,,,,,2,2026-03-30 02:26:24
+10,6,2,flag2,flag2,EMPTY,String,,,,,2,2026-03-30 02:26:24
+10,6,3,flag3,flag3,EMPTY,String,,,,,2,2026-03-30 02:26:24
+10,6,4,flag4,flag4,EMPTY,String,,,,,2,2026-03-30 02:26:24

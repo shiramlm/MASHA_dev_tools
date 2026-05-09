@@ -1,0 +1,7 @@
+TestNumber,Pos,StepActive,StepName,DllPath,ClassName,FunctionName,FullFunctionName,StepType,StepPhase,Condition,SubTestNum,DiagnosticRemarkActive,DiagnosticRemark,AddCaption2Report,ManualFailureAction,FailureMessage,UpdateDate
+13,1,1,RESET_COMM,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SystemFunctions,RESET_COMM,RESET_COMM(),0,NULL,NULL,0,True,Reset communication,0,63,Step failed.,2026-03-30 02:27:27
+13,2,1,DCON_PS_HP,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.PowerSupplyFunctions,DCON_PS_HP,DCON_PS_HP(),0,NULL,NULL,0,True,Disconnect power supply,0,63,Step failed.,2026-03-30 02:27:27
+13,3,1,RESET mode 4,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SystemFunctions,RESET,RESET(System.String),0,NULL,NULL,0,True,Reset mode 4,0,63,Step failed.,2026-03-30 02:27:27
+13,4,1,DISCON: +5V(PS-02),\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.MatrixFunctions,DISCON,DISCON(System.String),0,NULL,NULL,0,True,Disconnect +5V(PS-02),0,63,Step failed.,2026-03-30 02:27:27
+13,5,1,IdrClrFlg: A Init,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SystemFunctions,IdrClrFlg,"IdrClrFlg(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,IdrClrFlg channel A Init,0,63,Step failed.,2026-03-30 02:27:27
+13,6,1,IdrClrFlg: B Init,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.SystemFunctions,IdrClrFlg,"IdrClrFlg(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,IdrClrFlg channel B Init,0,63,Step failed.,2026-03-30 02:27:27

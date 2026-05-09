@@ -1,0 +1,22 @@
+TestNumber,StepPos,OutputPos,Name,DisplayName,VarTypeName,VarMins,VarMaxs,VarComparisonTypes,MinPhrase,MaxPhrase,MinPhraseCompilationFileName,MaxPhraseCompilationFileName,VarMinsCriteriaVars,VarMaxsCriteriaVars,Record,CompactReport,StatusReport,VarVisible,VarPrecision,VariableBase,IsReturnValue,RecordOnFailure,ArgOutVarId,LoopCondition,VarDescription,VarUnit,GlobalVarId,LocalVarId,LocalVarPos,UpdateDate
+48,5,0,result,MEASURED,Double&,,,0,NA,NA,NA,NA,0,0,0,0,0,1,2,10,1,0,0,0,,0,,,0,2026-03-30 13:51:38
+48,12,0,<-- RetVal,YahabResult,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 13:51:38
+48,12,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 13:51:38
+48,12,2,<-- RetVal/Value,MEASURED,Double,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,0,2026-03-30 13:51:38
+48,14,0,<-- RetVal,YahabResult,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 13:51:38
+48,14,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 13:51:38
+48,14,2,<-- RetVal/Value,MEASURED,Double,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,0,2026-03-30 13:51:38
+48,26,0,<-- RetVal,YahabResult,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 13:51:38
+48,26,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 13:51:38
+48,26,2,<-- RetVal/Value,MEASURED,Double,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,0,2026-03-30 13:51:38
+48,28,0,<-- RetVal,YahabResult,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 13:51:38
+48,28,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 13:51:38
+48,28,2,<-- RetVal/Value,MEASURED,Double,5.95,6.05,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,0,2026-03-30 13:51:38
+48,66,0,result,MEASURED,Double&,,,0,NA,NA,NA,NA,0,0,0,0,0,1,2,10,1,0,0,0,,0,,,0,2026-03-30 13:51:38
+48,76,0,<-- RetVal,SIN 30deg,Double,5.4,6.2,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,,1,2026-03-30 13:51:38
+48,81,0,<-- RetVal,COS 30deg,Double,9.7,10.5,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,,1,2026-03-30 13:51:38
+48,88,0,<-- RetVal,SIN 45deg,Double,7.8,8.6,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,,1,2026-03-30 13:51:38
+48,93,0,<-- RetVal,COS 45deg,Double,7.8,8.6,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,,1,2026-03-30 13:51:38
+48,99,0,<-- RetVal,YahabResult,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 13:51:38
+48,99,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 13:51:38
+48,99,2,<-- RetVal/Value,MEASURED,Double,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,0,2026-03-30 13:51:38

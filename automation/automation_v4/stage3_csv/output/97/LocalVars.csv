@@ -1,0 +1,4 @@
+TestNumber,Name,VarType,VarValue,Pos,VarPrecision,UpdateDate
+97,OFFSET2,1,0.0,0,2,2026-03-28 00:00:00
+97,MEASURED,1,0.0,1,2,2026-03-28 00:00:00
+97,RESULT-END,1,0.0,2,2,2026-03-28 00:00:00

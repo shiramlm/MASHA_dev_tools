@@ -1,0 +1,76 @@
+TestNumber,StepPos,OutputPos,Name,DisplayName,VarTypeName,VarMins,VarMaxs,VarComparisonTypes,MinPhrase,MaxPhrase,MinPhraseCompilationFileName,MaxPhraseCompilationFileName,VarMinsCriteriaVars,VarMaxsCriteriaVars,Record,CompactReport,StatusReport,VarVisible,VarPrecision,VariableBase,IsReturnValue,RecordOnFailure,ArgOutVarId,LoopCondition,VarDescription,VarUnit,GlobalVarId,LocalVarId,LocalVarPos,UpdateDate
+54,9,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,9,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,9,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,10,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,10,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,10,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,14,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,14,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,14,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,25,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,25,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,25,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,29,0,<-- RetVal,result,Double,1,1,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,33,0,<-- RetVal,result,Double,1,1,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,35,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,35,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,35,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,39,0,<-- RetVal,result,Double,1,1,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,41,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,41,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,41,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,45,0,<-- RetVal,result,Double,1,1,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,47,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,47,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,47,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,51,0,<-- RetVal,result,Double,1,1,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,57,0,<-- RetVal,result,Double,1,1,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,61,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,61,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,61,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,66,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,66,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,66,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,69,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,69,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,69,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,70,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,70,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,70,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,71,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,71,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,71,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,76,0,<-- RetVal,OFFSET1,Double,-0.1,0.1,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,0,0,2026-03-30 18:42:28
+54,79,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,79,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,79,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,81,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,81,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,81,2,<-- RetVal/Value,OFFSET1,Double,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,0,0,2026-03-30 18:42:28
+54,84,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,84,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,84,2,<-- RetVal/Value,MEASURED,Double,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,1,1,2026-03-30 18:42:28
+54,85,0,result,RESULT-END,Double&,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,2,2,2026-03-30 18:42:28
+54,86,0,result,RESULT-END,Double&,1.55,1.75,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,2,2,2026-03-30 18:42:28
+54,89,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,89,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,89,2,<-- RetVal/Value,MEASURED,Double,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,1,1,2026-03-30 18:42:28
+54,90,0,result,RESULT-END,Double&,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,2,2,2026-03-30 18:42:28
+54,91,0,result,RESULT-END,Double&,-1.75,-1.55,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,2,2,2026-03-30 18:42:28
+54,93,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,93,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,93,2,<-- RetVal/Value,Value,Double,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,95,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,95,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,95,2,<-- RetVal/Value,OFFSET1,Double,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,0,0,2026-03-30 18:42:28
+54,98,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,98,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,98,2,<-- RetVal/Value,MEASURED,Double,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,1,1,2026-03-30 18:42:28
+54,99,0,result,RESULT-END,Double&,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,2,2,2026-03-30 18:42:28
+54,100,0,result,RESULT-END,Double&,-1.42,-1.32,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,2,2,2026-03-30 18:42:28
+54,103,0,<-- RetVal,Result,YahabResult,,,0,NA,NA,NA,NA,0,0,0,0,0,0,2,10,1,0,0,0,,0,,,,2026-03-30 18:42:28
+54,103,1,<-- RetVal/Status,Status,String,OK,OK,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,,,2026-03-30 18:42:28
+54,103,2,<-- RetVal/Value,MEASURED,Double,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,0,0,0,0,,0,,1,1,2026-03-30 18:42:28
+54,104,0,result,RESULT-END,Double&,,,0,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,2,2,2026-03-30 18:42:28
+54,105,0,result,RESULT-END,Double&,1.32,1.42,1,NA,NA,NA,NA,0,0,1,1,0,1,2,10,1,0,0,0,,1,,2,2,2026-03-30 18:42:28

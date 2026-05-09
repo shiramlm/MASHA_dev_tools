@@ -56,3 +56,12 @@ sequence_names_mapping.json
 compare_dbs.ps1
 deploy.bat
 MASHA.sln
+
+# COABAZ binary artifacts
+COABAZ/*.xlsx
+COABAZ/*.data
+
+# automation_v4 DB artifacts (large binary files)
+automation/automation_v4/db_input/
+automation/automation_v4/db_output/
+automation/automation_v4/Reports/

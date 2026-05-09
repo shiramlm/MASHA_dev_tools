@@ -1,0 +1,17 @@
+TestNumber,Pos,StepActive,StepName,DllPath,ClassName,FunctionName,FullFunctionName,StepType,StepPhase,Condition,SubTestNum,DiagnosticRemarkActive,DiagnosticRemark,AddCaption2Report,ManualFailureAction,FailureMessage,UpdateDate
+6,1,1,DISCON_RO,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.ResolverFunctions,DISCON_RO,DISCON_RO(),0,NULL,NULL,0,True,Disconnect resolver,0,63,Step failed.,2026-03-29 00:00:00
+6,2,1,beep,\SystemSteps\SystemSteps.dll,TestExecutive.SystemSteps,InfoMessage,"InfoMessage(System.String, System.String, System.String, System.String, Double, Int32, System.String, Double, Int32, System.String, System.String, Double, Int32, Int32, Int32, Byte, Int32, Int32, Int32, System.String, System.String, Int32, Int32, Int32, Int32, Double)",0,NULL,NULL,0,False,,0,63,Step failed.,2026-03-29 00:00:00
+6,3,1,WR: L-11,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.DigitalFunctions,WR_DIGITAL,"WR_DIGITAL(System.String, System.String, System.String)",0,NULL,NULL,0,True,WR_DIGITAL L-11,0,63,Step failed.,2026-03-29 00:00:00
+6,4,1,SET_DG_PLS LD-01-06,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.CounterFunctions,SET_DG_PLS,"SET_DG_PLS(System.String, System.String, System.String, System.String)",0,NULL,NULL,0,True,SET_DG_PLS LD-01-06,0,63,Step failed.,2026-03-29 00:00:00
+6,5,1,CON_RO L-01-02,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.ResolverFunctions,CON_RO,CON_RO(System.String),0,NULL,NULL,0,True,CON_RO L-01-02,0,63,Step failed.,2026-03-29 00:00:00
+6,6,1,CON_RO,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.ResolverFunctions,CON_RO,CON_RO(System.String),0,NULL,NULL,0,True,CON_RO,0,63,Step failed.,2026-03-29 00:00:00
+6,7,1,CON_RO L-01-02,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.ResolverFunctions,CON_RO,CON_RO(System.String),0,NULL,NULL,0,True,CON_RO L-01-02,0,63,Step failed.,2026-03-29 00:00:00
+6,8,1,CON_RO,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.ResolverFunctions,CON_RO,CON_RO(System.String),0,NULL,NULL,0,True,CON_RO,0,63,Step failed.,2026-03-29 00:00:00
+6,9,1,CON_RO,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.ResolverFunctions,CON_RO,CON_RO(System.String),0,NULL,NULL,0,True,CON_RO,0,63,Step failed.,2026-03-29 00:00:00
+6,10,1,CON_RO L-01-02,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.ResolverFunctions,CON_RO,CON_RO(System.String),0,NULL,NULL,0,True,CON_RO L-01-02,0,63,Step failed.,2026-03-29 00:00:00
+6,11,1,CON_RO,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.ResolverFunctions,CON_RO,CON_RO(System.String),0,NULL,NULL,0,True,CON_RO,0,63,Step failed.,2026-03-29 00:00:00
+6,12,1,CON_RO L-01-02,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.ResolverFunctions,CON_RO,CON_RO(System.String),0,NULL,NULL,0,True,CON_RO L-01-02,0,63,Step failed.,2026-03-29 00:00:00
+6,13,1,CON_RO L-01-02,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.ResolverFunctions,CON_RO,CON_RO(System.String),0,NULL,NULL,0,True,CON_RO L-01-02,0,63,Step failed.,2026-03-29 00:00:00
+6,14,1,CON_VREF,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.PowerSupplyFunctions,CON_VREF,"CON_VREF(System.String, System.String, System.String)",0,NULL,NULL,0,True,CON_VREF,0,63,Step failed.,2026-03-29 00:00:00
+6,15,1,DISCON,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.MatrixFunctions,DISCON,DISCON(System.String),0,NULL,NULL,0,True,DISCON,0,63,Step failed.,2026-03-29 00:00:00
+6,16,1,CON_RO L-02-01,\MASHA\MASHA_Wrapper.dll,MASHA_Wrapper.ResolverFunctions,CON_RO,CON_RO(System.String),0,NULL,NULL,0,True,CON_RO L-02-01,0,63,Step failed.,2026-03-29 00:00:00
