@@ -14,6 +14,7 @@ Sequence number IS the OTM TestNumber.
 import sys
 import re
 import os
+import csv
 import json
 import subprocess
 import tempfile
@@ -31,21 +32,21 @@ SEQ_ID   = 3   # Atp_v0 sequence in COABAZ DB
 TOL = json.load(open(TOL_F, encoding="utf-8"))
 FN  = json.load(open(FN_F,  encoding="utf-8"))
 
-# ── Load sequence names from TXT source file ──
+# ── Load sequence names from CSV "Proposed English Name" column ──
 def _load_seq_names():
-    txt_file = BASE / "COABAZ" / "רצפים כחב''ז.txt"
-    if not txt_file.exists():
+    csv_file = BASE / "COABAZ" / "coabaz_sequences.csv"
+    if not csv_file.exists():
         return {}
-    content = txt_file.read_bytes().decode("cp1255", errors="replace")
     names = {}
-    seqs = [(int(m.group(1)), m.start()) for m in
-            re.finditer(r'===== (\d+)\.TXT', content)]
-    for i, (seq, start) in enumerate(seqs):
-        end = seqs[i+1][1] if i+1 < len(seqs) else len(content)
-        block = content[start:end]
-        tm = re.search(r'^test\s*\|\s*\d+\s*\|\s*(\S+)', block, re.MULTILINE)
-        if tm:
-            names[seq] = tm.group(1).strip()
+    with open(csv_file, encoding="utf-8-sig") as f:
+        for row in csv.DictReader(f):
+            try:
+                seq  = int(row["Seq"].strip())
+                name = row.get("Proposed English Name", "").strip().strip('"')
+                if name:
+                    names[seq] = name
+            except (ValueError, KeyError):
+                pass
     return names
 
 SEQ_NAMES = _load_seq_names()
@@ -61,7 +62,7 @@ for _entry in FN.values():
 
 # ── DMM mode normalization (COABAZ TXT → MASHA_Wrapper expected) ──
 MODE_MAP  = {"R-2-WIRE": "R-2-WIRES", "R-4-WIRE": "R-4-WIRES"}
-RANGE_MAP = {"AUTO": "AUTO-DMM"}
+RANGE_MAP = {}   # COABAZ uses "AUTO" as-is; YAHAB used "AUTO-DMM"
 
 # ── OTM class/dll lookup ──
 def get_class_dll(fn_name):
@@ -280,10 +281,10 @@ def _insert_out_row(lines, pos, out, *, mins_str=None, maxs_str=None):
 def _insert_ceu_result_rows(lines, pos, out):
     """Insert 3 StepVariablesOut rows for CeuResult — same pattern as YahabResult."""
     val_out = out["ceu_subrows"][0]
-    # Row 0: CeuResult class object (hidden, IsReturnValue=1)
+    # Row 0: CeuResult class object (hidden, IsReturnValue=1, record=1 compact=1)
     _insert_out_row(lines, pos, {
         "name": "<-- RetVal", "display": "Result", "type": "CeuResult",
-        "is_ret": 1, "comp": 0, "record": 0, "compact": 0, "visible": 0,
+        "is_ret": 1, "comp": 0, "record": 1, "compact": 1, "visible": 0,
         "mins": None, "maxs": None, "unit_id": 0, "precision": 2,
     })
     # Row 1: Status string — always "OK" == "OK"
@@ -493,40 +494,108 @@ def _full_fn(fn):
         "RESET_COMM": "RESET_COMM()",
         "PS_V_SET":    "PS_V_SET(System.String)",
         "TSTCEU_COM":  "TSTCEU_COM(System.String, System.String, System.String, System.String)",
+        "AO_VDC_SET":  "AO_VDC_SET(System.String, System.String)",
+        "WR_DIGITAL":  "WR_DIGITAL(System.String, System.String, System.String)",
+        "RD_DIGITAL":  "RD_DIGITAL(System.String, System.String)",
     }
     return SIGS.get(fn, f"{fn}()")
 
 
 def _step_name(fn, step):
     inputs = dict(step.get("inputs", []))
+    remark = step.get("remark", "")
+
+    def _r(fallback=""):
+        return remark if remark else fallback
+
+    if fn == "idr":
+        return f"Init: {_r(inputs.get('label', 'IDR'))}"
+    if fn == "IdrClrFlg":
+        return f"IDR Clear: {_r(inputs.get('label', 'Flags'))}"
     if fn == "CON_MAT":
-        p1 = inputs.get("pin1", "")
-        p2 = inputs.get("pin2", "")
-        return f"Matrix ON: {p1} to {p2}"
+        return f"Matrix ON: {inputs.get('pin1','')} to {inputs.get('pin2','')}"
     if fn == "DISCON_MAT":
-        p1 = inputs.get("pin1", "")
-        p2 = inputs.get("pin2", "")
-        return f"Matrix OFF: {p1} to {p2}"
+        return f"Matrix OFF: {inputs.get('pin1','')} to {inputs.get('pin2','')}"
     if fn == "DMM_SETUP":
-        mode = inputs.get("mode", "VDC")
-        return f"DMM Setup: {mode}"
+        return f"DMM Setup: {inputs.get('mode', 'VDC')}"
     if fn == "DMM_READ":
-        return f"DMM Read: {step.get('remark', '')}"
-    if fn in ("idr", "IdrClrFlg"):
-        return f"{fn}: {inputs.get('label', 'Init')}"
-    if fn in ("CON", "DISCON"):
-        return f"{'ON' if fn=='CON' else 'OFF'}: {inputs.get('device','')}"
+        return f"DMM Read: {_r()}"
+    if fn == "WR_DIGITAL":
+        pin = inputs.get("pin", "")
+        val = inputs.get("value", "")
+        state = "ON" if val == "1" else ("OFF" if val == "0" else val)
+        return f"Digital Write: {pin} {state}"
+    if fn == "RD_DIGITAL":
+        return f"Digital Read: {_r(inputs.get('pin', ''))}"
+    if fn == "CON":
+        return f"Connect: {inputs.get('device', '')}"
+    if fn == "DISCON":
+        return f"Disconnect: {inputs.get('device', '')}"
     if fn == "RESET":
         return "Reset"
     if fn == "RESET_COMM":
         return "Reset Comm"
+    if fn == "Wait":
+        return f"Wait: {inputs.get('duration','')} {inputs.get('unit','SEC')}"
     if fn == "PS_V_SET":
         return f"PS Set: {inputs.get('voltage','')}V"
+    if fn == "PS_I_SET":
+        return f"PS Set I: {inputs.get('current','')}A"
+    if fn == "PS_READ":
+        return f"PS Read: {_r()}"
+    if fn == "CON_PS_HP":
+        return f"Connect PS HP: {inputs.get('voltage','')}V"
+    if fn == "CON_AO_DC":
+        return f"Connect AO DC: {inputs.get('channel','')}"
+    if fn == "DCON_AO_DC":
+        return f"Disconnect AO DC: {inputs.get('channel','')}"
+    if fn == "AO_VDC_SET":
+        pin = inputs.get("pin", "")
+        v   = inputs.get("voltage", "")
+        return f"AO Set: {pin} = {v}V" if v else f"AO Set: {pin}"
+    if fn == "AO_CAL_DC":
+        return f"AO Cal DC: {inputs.get('pin','')}"
+    if fn == "TC_SETUP":
+        return f"TC Setup: {inputs.get('mode','')}"
+    if fn == "TC_READ":
+        return f"TC Read: {_r()}"
+    if fn == "BODE_GAL":
+        return f"Bode Gal: {_r(inputs.get('channel',''))}"
+    if fn == "INIT_GAL":
+        return f"Init Gal: {_r()}"
+    if fn == "SPEC_INIT":
+        return f"Spec Init: {inputs.get('param1','')}"
+    if fn == "INIT_SLOOP":
+        return "Init S-Loop"
+    if fn == "SERVO_MUX":
+        return f"Servo Mux: {inputs.get('mux1','')}"
+    if fn == "SERVO_GAIN":
+        return f"Servo Gain: {inputs.get('channel','')}"
+    if fn == "SERVO_CAL":
+        return f"Servo Cal: {inputs.get('channel','')}"
+    if fn == "CMP_RD_MSK":
+        return f"Read Mask: {_r()}"
+    if fn == "CON_VREF":
+        return f"Connect Vref: {inputs.get('resolver','')}"
+    if fn == "DISCON_RSL":
+        return "Disconnect Resolver"
+    if fn == "CON_RO":
+        return f"Connect RO: {inputs.get('sim_channel','')}"
+    if fn == "MEAS_UNTIL":
+        return f"Meas Until: {inputs.get('condition','')}"
     if fn == "TSTCEU_COM":
         op   = inputs.get("op", "")
         addr = inputs.get("addr", "")
-        return f"CEU: {op} @ {addr}" if addr else f"CEU: {op}"
-    return fn
+        base = f"CEU {op} ${addr}" if addr else f"CEU {op}"
+        return f"{base}: {remark}" if remark else base
+    if fn == "RS422_TXD":
+        return f"RS422 TX: {inputs.get('command','')}"
+    if fn == "ATP_SCR":
+        return f"ATP Screen: {inputs.get('screen','')}"
+    if fn == "CON_DO_10":
+        return f"Connect DO10: {inputs.get('param1','')}"
+    desc = _r()
+    return f"{fn}: {desc}" if desc else fn
 
 
 def _normalize_input(fn, param, val):

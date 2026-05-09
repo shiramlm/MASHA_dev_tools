@@ -30,7 +30,7 @@
     "dll": "/MASHA/MASHA_Wrapper.dll"
   },
   "AoVdcSet": {
-    "fn": "AO_SET",
+    "fn": "AO_VDC_SET",
     "class": "MASHA_Wrapper.AnalogOutputFunctions",
     "dll": "/MASHA/MASHA_Wrapper.dll"
   },

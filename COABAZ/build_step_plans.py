@@ -392,7 +392,7 @@ def build_plan(seq_num):
 
         elif fn == "AoVdcSet":
             steps.append({
-                "fn": "AO_SET", "remark": remark_txt,
+                "fn": map_fn(fn), "remark": remark_txt,
                 "inputs": [("pin", col(parts, 1)), ("voltage", col(parts, 2))],
                 "outputs": []
             })
@@ -487,17 +487,23 @@ def build_plan(seq_num):
             })
 
         elif fn == "RdDigital":
-            tol_name = col(parts, 5)
-            display  = remark_txt or tol_name
+            tol_name  = col(parts, 5)
+            display   = remark_txt or tol_name
+            exp_str   = col(parts, 2)
+            try:
+                ev       = float(exp_str)
+                out_comp = 1; out_mins = ev; out_maxs = ev; out_prec = 0
+            except (ValueError, AttributeError):
+                out_comp = 0; out_mins = ""; out_maxs = ""; out_prec = 2
             steps.append({
                 "fn": "RD_DIGITAL", "remark": display,
                 "inputs": [("pin",           clean_pin(col(parts, 1))),
-                           ("expectedValue", col(parts, 2))],
+                           ("expectedValue", exp_str)],
                 "outputs": [{
                     "name": "<-- RetVal", "type": "Double", "is_ret": 1,
                     "record": 1, "compact": 1, "visible": 1,
-                    "mins": "", "maxs": "", "comp": 0, "unit_id": 0,
-                    "precision": 2, "display": display,
+                    "mins": out_mins, "maxs": out_maxs, "comp": out_comp,
+                    "unit_id": 0, "precision": out_prec, "display": display,
                 }]
             })
 
