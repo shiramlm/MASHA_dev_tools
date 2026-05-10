@@ -372,11 +372,11 @@ def _insert_ceu_result_rows(lines, pos, out):
 
 
 def _insert_tc_result_rows(lines, pos, out):
-    """Insert 3 StepVariablesOut rows for TcResult — Status (String) + Value (Double)."""
+    """Insert 3 StepVariablesOut rows for TC_READ — reuses CeuResult type (OTM already knows it)."""
     val_out = out["tc_subrows"][0]
-    # Row 0: TcResult class object (hidden)
+    # Row 0: CeuResult class object (hidden) — same type as TSTCEU_COM so OTM recognises it
     _insert_out_row(lines, pos, {
-        "name": "<-- RetVal", "display": "Result", "type": "TcResult",
+        "name": "<-- RetVal", "display": "Result", "type": "CeuResult",
         "is_ret": 1, "comp": 0, "record": 1, "compact": 1, "visible": 0,
         "mins": None, "maxs": None, "unit_id": 0, "precision": 2,
     })
@@ -500,7 +500,7 @@ def generate_ps(seq_num, name, otm_id, steps, force=False):
         fn   = step["fn"]
         otm_fn, cls, dll = get_class_dll(fn)
         remark = step.get("remark", "")
-        full_fn = _full_fn(otm_fn)
+        full_fn = _full_fn(otm_fn, step.get("inputs", []))
 
         lines += [
             f"  # --- Step {pos}: {otm_fn} ---",
@@ -577,7 +577,7 @@ def generate_ps(seq_num, name, otm_id, steps, force=False):
     return "\n".join(lines)
 
 
-def _full_fn(fn):
+def _full_fn(fn, inputs=None):
     """Map OTM function name to FullFunctionName signature."""
     SIGS = {
         "CON_MAT":    "CON_MAT(System.String, System.String, System.String)",
@@ -596,7 +596,18 @@ def _full_fn(fn):
         "WR_DIGITAL":  "WR_DIGITAL(System.String, System.String, System.String)",
         "RD_DIGITAL":  "RD_DIGITAL(System.String, System.String)",
         "TC_READ":     "TC_READ()",
+        "TC_SETUP":    "TC_SETUP(System.String, System.String, System.String, System.String)",
+        "CON_RO":      "CON_RO(System.String, System.String)",
+        "DISCON_RO":   "DISCON_RO(System.String, System.String)",
     }
+    # Overloaded functions: select signature by actual input count
+    n = len(inputs) if inputs else 0
+    if fn == "BODE_GAL":
+        params = ", ".join(["System.String"] * max(n, 2))
+        return f"BODE_GAL({params})"
+    if fn == "SERVO_CAL":
+        params = ", ".join(["System.String"] * max(n, 3))
+        return f"SERVO_CAL({params})"
     return SIGS.get(fn, f"{fn}()")
 
 
